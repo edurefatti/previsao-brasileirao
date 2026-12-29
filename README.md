@@ -66,6 +66,7 @@ Caíram Remo, Internacional, Botafogo e Chapecoense. Nenhum dos três modelos da
 - **O Elo foi o maior avanço.** Na avaliação final, usá-lo sozinho foi tão bom quanto somar saldo e mando (0,9998 contra 1,0013).
 - **Descanso entre jogos** não trouxe um ganho consistente e ficou de fora.
 - **A Série B quase não ajuda** a prever quem acabou de subir: em 40 times, a pontuação nela teve pouca relação com a do ano seguinte.
+- **Dar menos nota a clubes com pouca presença recente na Série A** melhorou a previsão de queda de 2015 a 2022 (erro de 0,432 para 0,422), mas não a de 2023 e 2024 (0,431 para 0,433). Ficou de fora.
 - **A primeira simulação era confiante demais.** Entre 2015 e 2024, o favorito antes da estreia só foi campeão em 2 de 10 anos. Por isso incluí a incerteza na força dos times.
 
 ## Limites
