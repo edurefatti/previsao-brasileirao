@@ -1,0 +1,10 @@
+# dados: o programa baixa de novo. Só a Série B vai junto, porque é difícil de baixar
+data/*
+!data/serie_b.csv
+
+__pycache__/
+.pytest_cache/
+.venv/
+
+# arquivo vazio criado sem querer no terminal
+/python

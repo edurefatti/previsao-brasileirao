@@ -1,0 +1,5160 @@
+temporada,mandante,visitante,gols_mandante,gols_visitante
+2012,ABC,America MG,0,2
+2012,ABC,América de Natal,2,2
+2012,ABC,ASA,1,1
+2012,ABC,Athletico-PR,0,1
+2012,ABC,Avai,1,2
+2012,ABC,Barueri,2,1
+2012,ABC,Boa Esporte,1,2
+2012,ABC,Bragantino,1,0
+2012,ABC,Ceara,0,1
+2012,ABC,CRB,4,2
+2012,ABC,Criciuma,2,2
+2012,ABC,Goias,3,2
+2012,ABC,Guarani,3,1
+2012,ABC,Guaratinguetá,3,0
+2012,ABC,Ipatinga,2,2
+2012,ABC,Joinville,0,0
+2012,ABC,Parana,2,0
+2012,ABC,São Caetano,0,1
+2012,ABC,Vitoria,0,1
+2012,America MG,ABC,3,3
+2012,America MG,América de Natal,1,1
+2012,America MG,ASA,0,1
+2012,America MG,Athletico-PR,3,2
+2012,America MG,Avai,1,0
+2012,America MG,Barueri,1,2
+2012,America MG,Boa Esporte,3,2
+2012,America MG,Bragantino,3,2
+2012,America MG,Ceara,1,3
+2012,America MG,CRB,4,0
+2012,America MG,Criciuma,3,0
+2012,America MG,Goias,1,2
+2012,America MG,Guarani,1,1
+2012,America MG,Guaratinguetá,2,1
+2012,America MG,Ipatinga,3,1
+2012,America MG,Joinville,0,2
+2012,America MG,Parana,0,0
+2012,America MG,São Caetano,2,5
+2012,America MG,Vitoria,1,2
+2012,América de Natal,ABC,1,0
+2012,América de Natal,America MG,1,1
+2012,América de Natal,ASA,2,0
+2012,América de Natal,Athletico-PR,0,2
+2012,América de Natal,Avai,1,0
+2012,América de Natal,Barueri,2,1
+2012,América de Natal,Boa Esporte,4,4
+2012,América de Natal,Bragantino,2,1
+2012,América de Natal,Ceara,1,1
+2012,América de Natal,CRB,3,3
+2012,América de Natal,Criciuma,1,4
+2012,América de Natal,Goias,5,2
+2012,América de Natal,Guarani,1,0
+2012,América de Natal,Guaratinguetá,4,1
+2012,América de Natal,Ipatinga,2,1
+2012,América de Natal,Joinville,3,1
+2012,América de Natal,Parana,2,1
+2012,América de Natal,São Caetano,0,2
+2012,América de Natal,Vitoria,2,2
+2012,ASA,ABC,3,1
+2012,ASA,America MG,3,2
+2012,ASA,América de Natal,0,2
+2012,ASA,Athletico-PR,2,3
+2012,ASA,Avai,1,0
+2012,ASA,Barueri,1,1
+2012,ASA,Boa Esporte,3,2
+2012,ASA,Bragantino,1,1
+2012,ASA,Ceara,3,0
+2012,ASA,CRB,2,4
+2012,ASA,Criciuma,1,2
+2012,ASA,Goias,0,1
+2012,ASA,Guarani,1,0
+2012,ASA,Guaratinguetá,3,1
+2012,ASA,Ipatinga,3,0
+2012,ASA,Joinville,1,0
+2012,ASA,Parana,1,1
+2012,ASA,São Caetano,4,1
+2012,ASA,Vitoria,2,3
+2012,Athletico-PR,ABC,2,1
+2012,Athletico-PR,America MG,5,4
+2012,Athletico-PR,América de Natal,1,1
+2012,Athletico-PR,ASA,1,0
+2012,Athletico-PR,Avai,3,1
+2012,Athletico-PR,Barueri,3,0
+2012,Athletico-PR,Boa Esporte,2,1
+2012,Athletico-PR,Bragantino,0,0
+2012,Athletico-PR,Ceara,2,1
+2012,Athletico-PR,CRB,4,1
+2012,Athletico-PR,Criciuma,1,0
+2012,Athletico-PR,Goias,0,0
+2012,Athletico-PR,Guarani,1,1
+2012,Athletico-PR,Guaratinguetá,3,0
+2012,Athletico-PR,Ipatinga,1,0
+2012,Athletico-PR,Joinville,1,1
+2012,Athletico-PR,Parana,1,1
+2012,Athletico-PR,São Caetano,0,1
+2012,Athletico-PR,Vitoria,0,1
+2012,Avai,ABC,3,1
+2012,Avai,America MG,2,0
+2012,Avai,América de Natal,2,2
+2012,Avai,ASA,2,0
+2012,Avai,Athletico-PR,1,2
+2012,Avai,Barueri,2,1
+2012,Avai,Boa Esporte,2,1
+2012,Avai,Bragantino,1,0
+2012,Avai,Ceara,2,1
+2012,Avai,CRB,1,0
+2012,Avai,Criciuma,1,1
+2012,Avai,Goias,1,4
+2012,Avai,Guarani,1,0
+2012,Avai,Guaratinguetá,2,0
+2012,Avai,Ipatinga,2,1
+2012,Avai,Joinville,1,2
+2012,Avai,Parana,3,1
+2012,Avai,São Caetano,1,0
+2012,Avai,Vitoria,2,0
+2012,Barueri,ABC,0,3
+2012,Barueri,America MG,0,1
+2012,Barueri,América de Natal,2,3
+2012,Barueri,ASA,1,0
+2012,Barueri,Athletico-PR,0,6
+2012,Barueri,Avai,2,0
+2012,Barueri,Boa Esporte,1,2
+2012,Barueri,Bragantino,0,0
+2012,Barueri,Ceara,0,0
+2012,Barueri,CRB,0,0
+2012,Barueri,Criciuma,1,4
+2012,Barueri,Goias,2,0
+2012,Barueri,Guarani,2,2
+2012,Barueri,Guaratinguetá,2,3
+2012,Barueri,Ipatinga,2,0
+2012,Barueri,Joinville,1,1
+2012,Barueri,Parana,1,2
+2012,Barueri,São Caetano,2,2
+2012,Barueri,Vitoria,0,1
+2012,Boa Esporte,ABC,0,0
+2012,Boa Esporte,America MG,2,1
+2012,Boa Esporte,América de Natal,1,1
+2012,Boa Esporte,ASA,3,2
+2012,Boa Esporte,Athletico-PR,2,1
+2012,Boa Esporte,Avai,2,2
+2012,Boa Esporte,Barueri,4,1
+2012,Boa Esporte,Bragantino,3,0
+2012,Boa Esporte,Ceara,1,0
+2012,Boa Esporte,CRB,0,0
+2012,Boa Esporte,Criciuma,0,4
+2012,Boa Esporte,Goias,2,2
+2012,Boa Esporte,Guarani,1,2
+2012,Boa Esporte,Guaratinguetá,0,1
+2012,Boa Esporte,Ipatinga,2,1
+2012,Boa Esporte,Joinville,0,0
+2012,Boa Esporte,Parana,2,1
+2012,Boa Esporte,São Caetano,1,3
+2012,Boa Esporte,Vitoria,1,2
+2012,Bragantino,ABC,1,2
+2012,Bragantino,America MG,2,0
+2012,Bragantino,América de Natal,1,0
+2012,Bragantino,ASA,2,2
+2012,Bragantino,Athletico-PR,2,1
+2012,Bragantino,Avai,1,0
+2012,Bragantino,Barueri,2,2
+2012,Bragantino,Boa Esporte,3,0
+2012,Bragantino,Ceara,1,3
+2012,Bragantino,CRB,0,2
+2012,Bragantino,Criciuma,3,4
+2012,Bragantino,Goias,3,3
+2012,Bragantino,Guarani,0,0
+2012,Bragantino,Guaratinguetá,1,0
+2012,Bragantino,Ipatinga,0,2
+2012,Bragantino,Joinville,1,0
+2012,Bragantino,Parana,3,3
+2012,Bragantino,São Caetano,2,3
+2012,Bragantino,Vitoria,3,0
+2012,Ceara,ABC,4,2
+2012,Ceara,America MG,1,2
+2012,Ceara,América de Natal,4,0
+2012,Ceara,ASA,3,2
+2012,Ceara,Athletico-PR,1,0
+2012,Ceara,Avai,0,1
+2012,Ceara,Barueri,2,0
+2012,Ceara,Boa Esporte,1,1
+2012,Ceara,Bragantino,1,2
+2012,Ceara,CRB,1,2
+2012,Ceara,Criciuma,2,2
+2012,Ceara,Goias,2,2
+2012,Ceara,Guarani,1,0
+2012,Ceara,Guaratinguetá,1,1
+2012,Ceara,Ipatinga,1,1
+2012,Ceara,Joinville,4,3
+2012,Ceara,Parana,0,1
+2012,Ceara,São Caetano,2,2
+2012,Ceara,Vitoria,1,3
+2012,CRB,ABC,3,3
+2012,CRB,America MG,0,1
+2012,CRB,América de Natal,4,2
+2012,CRB,ASA,0,1
+2012,CRB,Athletico-PR,2,0
+2012,CRB,Avai,2,0
+2012,CRB,Barueri,2,1
+2012,CRB,Boa Esporte,0,0
+2012,CRB,Bragantino,0,2
+2012,CRB,Ceara,0,2
+2012,CRB,Criciuma,0,2
+2012,CRB,Goias,0,2
+2012,CRB,Guarani,2,1
+2012,CRB,Guaratinguetá,3,1
+2012,CRB,Ipatinga,2,0
+2012,CRB,Joinville,4,3
+2012,CRB,Parana,0,2
+2012,CRB,São Caetano,2,2
+2012,CRB,Vitoria,0,1
+2012,Criciuma,ABC,2,0
+2012,Criciuma,America MG,0,4
+2012,Criciuma,América de Natal,4,3
+2012,Criciuma,ASA,2,1
+2012,Criciuma,Athletico-PR,0,0
+2012,Criciuma,Avai,2,0
+2012,Criciuma,Barueri,3,4
+2012,Criciuma,Boa Esporte,4,3
+2012,Criciuma,Bragantino,3,2
+2012,Criciuma,Ceara,2,1
+2012,Criciuma,CRB,2,0
+2012,Criciuma,Goias,3,0
+2012,Criciuma,Guarani,2,1
+2012,Criciuma,Guaratinguetá,4,1
+2012,Criciuma,Ipatinga,3,2
+2012,Criciuma,Joinville,2,3
+2012,Criciuma,Parana,2,1
+2012,Criciuma,São Caetano,0,2
+2012,Criciuma,Vitoria,2,1
+2012,Goias,ABC,1,1
+2012,Goias,America MG,2,0
+2012,Goias,América de Natal,1,0
+2012,Goias,ASA,4,0
+2012,Goias,Athletico-PR,3,2
+2012,Goias,Avai,2,0
+2012,Goias,Barueri,3,0
+2012,Goias,Boa Esporte,2,0
+2012,Goias,Bragantino,1,0
+2012,Goias,Ceara,0,0
+2012,Goias,CRB,1,0
+2012,Goias,Criciuma,1,0
+2012,Goias,Guarani,5,0
+2012,Goias,Guaratinguetá,1,1
+2012,Goias,Ipatinga,4,0
+2012,Goias,Joinville,2,1
+2012,Goias,Parana,2,0
+2012,Goias,São Caetano,0,0
+2012,Goias,Vitoria,4,3
+2012,Guarani,ABC,1,1
+2012,Guarani,America MG,0,3
+2012,Guarani,América de Natal,0,0
+2012,Guarani,ASA,2,1
+2012,Guarani,Athletico-PR,2,1
+2012,Guarani,Avai,0,2
+2012,Guarani,Barueri,1,0
+2012,Guarani,Boa Esporte,0,0
+2012,Guarani,Bragantino,1,2
+2012,Guarani,Ceara,4,1
+2012,Guarani,CRB,4,0
+2012,Guarani,Criciuma,1,2
+2012,Guarani,Goias,1,2
+2012,Guarani,Guaratinguetá,2,1
+2012,Guarani,Ipatinga,1,0
+2012,Guarani,Joinville,2,1
+2012,Guarani,Parana,0,0
+2012,Guarani,São Caetano,1,2
+2012,Guarani,Vitoria,0,0
+2012,Guaratinguetá,ABC,2,1
+2012,Guaratinguetá,America MG,1,2
+2012,Guaratinguetá,América de Natal,0,2
+2012,Guaratinguetá,ASA,2,1
+2012,Guaratinguetá,Athletico-PR,0,1
+2012,Guaratinguetá,Avai,1,1
+2012,Guaratinguetá,Barueri,2,1
+2012,Guaratinguetá,Boa Esporte,0,0
+2012,Guaratinguetá,Bragantino,2,0
+2012,Guaratinguetá,Ceara,2,1
+2012,Guaratinguetá,CRB,1,2
+2012,Guaratinguetá,Criciuma,2,1
+2012,Guaratinguetá,Goias,0,3
+2012,Guaratinguetá,Guarani,2,1
+2012,Guaratinguetá,Ipatinga,3,1
+2012,Guaratinguetá,Joinville,0,3
+2012,Guaratinguetá,Parana,2,0
+2012,Guaratinguetá,São Caetano,0,1
+2012,Guaratinguetá,Vitoria,1,0
+2012,Ipatinga,ABC,1,1
+2012,Ipatinga,America MG,1,0
+2012,Ipatinga,América de Natal,4,0
+2012,Ipatinga,ASA,1,0
+2012,Ipatinga,Athletico-PR,1,1
+2012,Ipatinga,Avai,1,2
+2012,Ipatinga,Barueri,0,3
+2012,Ipatinga,Boa Esporte,1,2
+2012,Ipatinga,Bragantino,2,1
+2012,Ipatinga,Ceara,1,2
+2012,Ipatinga,CRB,3,2
+2012,Ipatinga,Criciuma,2,3
+2012,Ipatinga,Goias,0,6
+2012,Ipatinga,Guarani,0,0
+2012,Ipatinga,Guaratinguetá,2,3
+2012,Ipatinga,Joinville,1,0
+2012,Ipatinga,Parana,2,0
+2012,Ipatinga,São Caetano,1,2
+2012,Ipatinga,Vitoria,1,1
+2012,Joinville,ABC,0,0
+2012,Joinville,America MG,2,2
+2012,Joinville,América de Natal,1,0
+2012,Joinville,ASA,1,0
+2012,Joinville,Athletico-PR,1,4
+2012,Joinville,Avai,1,0
+2012,Joinville,Barueri,4,0
+2012,Joinville,Boa Esporte,3,0
+2012,Joinville,Bragantino,1,0
+2012,Joinville,Ceara,1,1
+2012,Joinville,CRB,3,1
+2012,Joinville,Criciuma,3,1
+2012,Joinville,Goias,1,0
+2012,Joinville,Guarani,2,0
+2012,Joinville,Guaratinguetá,2,1
+2012,Joinville,Ipatinga,6,0
+2012,Joinville,Parana,3,1
+2012,Joinville,São Caetano,0,0
+2012,Joinville,Vitoria,1,1
+2012,Parana,ABC,1,2
+2012,Parana,America MG,0,1
+2012,Parana,América de Natal,1,0
+2012,Parana,ASA,2,0
+2012,Parana,Athletico-PR,1,2
+2012,Parana,Avai,1,1
+2012,Parana,Barueri,1,1
+2012,Parana,Boa Esporte,2,0
+2012,Parana,Bragantino,2,0
+2012,Parana,Ceara,1,0
+2012,Parana,CRB,4,0
+2012,Parana,Criciuma,1,1
+2012,Parana,Goias,1,3
+2012,Parana,Guarani,1,1
+2012,Parana,Guaratinguetá,3,2
+2012,Parana,Ipatinga,2,0
+2012,Parana,Joinville,2,0
+2012,Parana,São Caetano,2,1
+2012,Parana,Vitoria,3,1
+2012,São Caetano,ABC,0,1
+2012,São Caetano,America MG,1,1
+2012,São Caetano,América de Natal,3,2
+2012,São Caetano,ASA,0,1
+2012,São Caetano,Athletico-PR,1,3
+2012,São Caetano,Avai,1,0
+2012,São Caetano,Barueri,3,0
+2012,São Caetano,Boa Esporte,4,2
+2012,São Caetano,Bragantino,2,0
+2012,São Caetano,Ceara,2,0
+2012,São Caetano,CRB,3,2
+2012,São Caetano,Criciuma,1,1
+2012,São Caetano,Goias,1,1
+2012,São Caetano,Guarani,1,2
+2012,São Caetano,Guaratinguetá,1,0
+2012,São Caetano,Ipatinga,1,1
+2012,São Caetano,Joinville,1,0
+2012,São Caetano,Parana,1,1
+2012,São Caetano,Vitoria,0,0
+2012,Vitoria,ABC,1,0
+2012,Vitoria,America MG,5,3
+2012,Vitoria,América de Natal,2,2
+2012,Vitoria,ASA,2,0
+2012,Vitoria,Athletico-PR,0,2
+2012,Vitoria,Avai,2,0
+2012,Vitoria,Barueri,1,0
+2012,Vitoria,Boa Esporte,3,2
+2012,Vitoria,Bragantino,0,1
+2012,Vitoria,Ceara,1,1
+2012,Vitoria,CRB,1,0
+2012,Vitoria,Criciuma,2,2
+2012,Vitoria,Goias,3,1
+2012,Vitoria,Guarani,1,0
+2012,Vitoria,Guaratinguetá,2,0
+2012,Vitoria,Ipatinga,4,0
+2012,Vitoria,Joinville,2,1
+2012,Vitoria,Parana,4,3
+2012,Vitoria,São Caetano,0,1
+2013,ABC,América-MG,2,1
+2013,ABC,América-RN,3,3
+2013,ABC,ASA,4,1
+2013,ABC,Atletico GO,0,1
+2013,ABC,Avai,1,0
+2013,ABC,Boa Esporte,3,1
+2013,ABC,Bragantino,1,1
+2013,ABC,Ceara,1,1
+2013,ABC,Chapecoense-SC,2,0
+2013,ABC,Figueirense,3,2
+2013,ABC,Guaratinguetá,2,4
+2013,ABC,Icasa,1,0
+2013,ABC,Joinville,0,0
+2013,ABC,Oeste,0,0
+2013,ABC,Palmeiras,3,2
+2013,ABC,Parana,0,2
+2013,ABC,Paysandu,3,0
+2013,ABC,São Caetano,2,0
+2013,ABC,Sport Recife,4,2
+2013,América-MG,ABC,0,0
+2013,América-MG,América-RN,1,1
+2013,América-MG,ASA,1,0
+2013,América-MG,Atletico GO,3,0
+2013,América-MG,Avai,0,0
+2013,América-MG,Boa Esporte,0,0
+2013,América-MG,Bragantino,2,2
+2013,América-MG,Ceara,2,2
+2013,América-MG,Chapecoense-SC,1,1
+2013,América-MG,Figueirense,2,4
+2013,América-MG,Guaratinguetá,1,0
+2013,América-MG,Icasa,1,2
+2013,América-MG,Joinville,0,2
+2013,América-MG,Oeste,4,3
+2013,América-MG,Palmeiras,1,1
+2013,América-MG,Parana,2,2
+2013,América-MG,Paysandu,0,1
+2013,América-MG,São Caetano,2,1
+2013,América-MG,Sport Recife,5,0
+2013,América-RN,ABC,0,0
+2013,América-RN,América-MG,2,2
+2013,América-RN,ASA,2,0
+2013,América-RN,Atletico GO,2,1
+2013,América-RN,Avai,2,3
+2013,América-RN,Boa Esporte,0,0
+2013,América-RN,Bragantino,0,2
+2013,América-RN,Ceara,1,0
+2013,América-RN,Chapecoense-SC,0,1
+2013,América-RN,Figueirense,2,0
+2013,América-RN,Guaratinguetá,2,2
+2013,América-RN,Icasa,1,1
+2013,América-RN,Joinville,1,1
+2013,América-RN,Oeste,2,2
+2013,América-RN,Palmeiras,0,2
+2013,América-RN,Parana,4,1
+2013,América-RN,Paysandu,3,0
+2013,América-RN,São Caetano,2,1
+2013,América-RN,Sport Recife,2,4
+2013,ASA,ABC,4,0
+2013,ASA,América-MG,2,0
+2013,ASA,América-RN,1,2
+2013,ASA,Atletico GO,0,1
+2013,ASA,Avai,1,0
+2013,ASA,Boa Esporte,0,1
+2013,ASA,Bragantino,2,1
+2013,ASA,Ceara,2,3
+2013,ASA,Chapecoense-SC,0,2
+2013,ASA,Figueirense,3,1
+2013,ASA,Guaratinguetá,2,1
+2013,ASA,Icasa,3,1
+2013,ASA,Joinville,0,1
+2013,ASA,Oeste,3,0
+2013,ASA,Palmeiras,0,3
+2013,ASA,Parana,1,4
+2013,ASA,Paysandu,1,1
+2013,ASA,São Caetano,1,0
+2013,ASA,Sport Recife,2,4
+2013,Atletico GO,ABC,0,1
+2013,Atletico GO,América-MG,1,1
+2013,Atletico GO,América-RN,0,1
+2013,Atletico GO,ASA,5,1
+2013,Atletico GO,Avai,2,1
+2013,Atletico GO,Boa Esporte,3,1
+2013,Atletico GO,Bragantino,0,1
+2013,Atletico GO,Ceara,1,3
+2013,Atletico GO,Chapecoense-SC,0,0
+2013,Atletico GO,Figueirense,2,3
+2013,Atletico GO,Guaratinguetá,2,0
+2013,Atletico GO,Icasa,0,3
+2013,Atletico GO,Joinville,2,1
+2013,Atletico GO,Oeste,4,0
+2013,Atletico GO,Palmeiras,1,3
+2013,Atletico GO,Parana,0,2
+2013,Atletico GO,Paysandu,1,0
+2013,Atletico GO,São Caetano,1,1
+2013,Atletico GO,Sport Recife,2,1
+2013,Avai,ABC,2,0
+2013,Avai,América-MG,1,2
+2013,Avai,América-RN,0,1
+2013,Avai,ASA,2,0
+2013,Avai,Atletico GO,1,0
+2013,Avai,Boa Esporte,1,0
+2013,Avai,Bragantino,3,0
+2013,Avai,Ceara,1,1
+2013,Avai,Chapecoense-SC,1,2
+2013,Avai,Figueirense,0,4
+2013,Avai,Guaratinguetá,2,1
+2013,Avai,Icasa,3,1
+2013,Avai,Joinville,0,2
+2013,Avai,Oeste,2,2
+2013,Avai,Palmeiras,2,4
+2013,Avai,Parana,2,2
+2013,Avai,Paysandu,2,0
+2013,Avai,São Caetano,2,1
+2013,Avai,Sport Recife,1,0
+2013,Boa Esporte,ABC,1,0
+2013,Boa Esporte,América-MG,1,1
+2013,Boa Esporte,América-RN,3,2
+2013,Boa Esporte,ASA,1,2
+2013,Boa Esporte,Atletico GO,0,0
+2013,Boa Esporte,Avai,0,0
+2013,Boa Esporte,Bragantino,0,0
+2013,Boa Esporte,Ceara,1,2
+2013,Boa Esporte,Chapecoense-SC,1,4
+2013,Boa Esporte,Figueirense,0,2
+2013,Boa Esporte,Guaratinguetá,2,0
+2013,Boa Esporte,Icasa,1,0
+2013,Boa Esporte,Joinville,1,0
+2013,Boa Esporte,Oeste,0,4
+2013,Boa Esporte,Palmeiras,1,0
+2013,Boa Esporte,Parana,3,2
+2013,Boa Esporte,Paysandu,1,0
+2013,Boa Esporte,São Caetano,1,0
+2013,Boa Esporte,Sport Recife,2,3
+2013,Bragantino,ABC,2,1
+2013,Bragantino,América-MG,0,1
+2013,Bragantino,América-RN,0,1
+2013,Bragantino,ASA,2,0
+2013,Bragantino,Atletico GO,2,0
+2013,Bragantino,Avai,1,1
+2013,Bragantino,Boa Esporte,0,1
+2013,Bragantino,Ceara,2,0
+2013,Bragantino,Chapecoense-SC,1,0
+2013,Bragantino,Figueirense,1,1
+2013,Bragantino,Guaratinguetá,2,0
+2013,Bragantino,Icasa,1,2
+2013,Bragantino,Joinville,1,2
+2013,Bragantino,Oeste,2,0
+2013,Bragantino,Palmeiras,0,2
+2013,Bragantino,Parana,0,0
+2013,Bragantino,Paysandu,0,0
+2013,Bragantino,São Caetano,1,0
+2013,Bragantino,Sport Recife,1,2
+2013,Ceara,ABC,4,0
+2013,Ceara,América-MG,1,1
+2013,Ceara,América-RN,2,1
+2013,Ceara,ASA,4,1
+2013,Ceara,Atletico GO,0,1
+2013,Ceara,Avai,2,1
+2013,Ceara,Boa Esporte,2,2
+2013,Ceara,Bragantino,5,3
+2013,Ceara,Chapecoense-SC,3,1
+2013,Ceara,Figueirense,1,1
+2013,Ceara,Guaratinguetá,2,0
+2013,Ceara,Icasa,1,0
+2013,Ceara,Joinville,0,3
+2013,Ceara,Oeste,1,0
+2013,Ceara,Palmeiras,2,2
+2013,Ceara,Parana,1,1
+2013,Ceara,Paysandu,1,0
+2013,Ceara,São Caetano,4,2
+2013,Ceara,Sport Recife,4,1
+2013,Chapecoense-SC,ABC,5,1
+2013,Chapecoense-SC,América-MG,2,0
+2013,Chapecoense-SC,América-RN,0,0
+2013,Chapecoense-SC,ASA,4,0
+2013,Chapecoense-SC,Atletico GO,3,0
+2013,Chapecoense-SC,Avai,3,1
+2013,Chapecoense-SC,Boa Esporte,1,0
+2013,Chapecoense-SC,Bragantino,1,1
+2013,Chapecoense-SC,Ceara,1,1
+2013,Chapecoense-SC,Figueirense,1,1
+2013,Chapecoense-SC,Guaratinguetá,1,0
+2013,Chapecoense-SC,Icasa,1,2
+2013,Chapecoense-SC,Joinville,2,1
+2013,Chapecoense-SC,Oeste,1,1
+2013,Chapecoense-SC,Palmeiras,1,0
+2013,Chapecoense-SC,Parana,2,2
+2013,Chapecoense-SC,Paysandu,3,2
+2013,Chapecoense-SC,São Caetano,6,2
+2013,Chapecoense-SC,Sport Recife,0,0
+2013,Figueirense,ABC,2,0
+2013,Figueirense,América-MG,1,2
+2013,Figueirense,América-RN,3,2
+2013,Figueirense,ASA,2,0
+2013,Figueirense,Atletico GO,1,1
+2013,Figueirense,Avai,1,3
+2013,Figueirense,Boa Esporte,3,0
+2013,Figueirense,Bragantino,2,1
+2013,Figueirense,Ceara,2,1
+2013,Figueirense,Chapecoense-SC,0,2
+2013,Figueirense,Guaratinguetá,2,1
+2013,Figueirense,Icasa,3,0
+2013,Figueirense,Joinville,0,1
+2013,Figueirense,Oeste,3,0
+2013,Figueirense,Palmeiras,2,3
+2013,Figueirense,Parana,1,0
+2013,Figueirense,Paysandu,3,2
+2013,Figueirense,São Caetano,3,1
+2013,Figueirense,Sport Recife,3,2
+2013,Guaratinguetá,ABC,3,1
+2013,Guaratinguetá,América-MG,1,0
+2013,Guaratinguetá,América-RN,2,0
+2013,Guaratinguetá,ASA,2,1
+2013,Guaratinguetá,Atletico GO,2,0
+2013,Guaratinguetá,Avai,1,0
+2013,Guaratinguetá,Boa Esporte,0,0
+2013,Guaratinguetá,Bragantino,1,0
+2013,Guaratinguetá,Ceara,0,1
+2013,Guaratinguetá,Chapecoense-SC,0,0
+2013,Guaratinguetá,Figueirense,1,1
+2013,Guaratinguetá,Icasa,3,0
+2013,Guaratinguetá,Joinville,1,3
+2013,Guaratinguetá,Oeste,0,0
+2013,Guaratinguetá,Palmeiras,1,1
+2013,Guaratinguetá,Parana,3,4
+2013,Guaratinguetá,Paysandu,1,1
+2013,Guaratinguetá,São Caetano,3,2
+2013,Guaratinguetá,Sport Recife,1,4
+2013,Icasa,ABC,2,1
+2013,Icasa,América-MG,1,2
+2013,Icasa,América-RN,1,1
+2013,Icasa,ASA,5,2
+2013,Icasa,Atletico GO,0,0
+2013,Icasa,Avai,3,4
+2013,Icasa,Boa Esporte,1,0
+2013,Icasa,Bragantino,4,1
+2013,Icasa,Ceara,1,0
+2013,Icasa,Chapecoense-SC,1,2
+2013,Icasa,Figueirense,1,0
+2013,Icasa,Guaratinguetá,3,2
+2013,Icasa,Joinville,2,1
+2013,Icasa,Oeste,0,3
+2013,Icasa,Palmeiras,1,0
+2013,Icasa,Parana,0,3
+2013,Icasa,Paysandu,2,1
+2013,Icasa,São Caetano,3,2
+2013,Icasa,Sport Recife,2,1
+2013,Joinville,ABC,1,2
+2013,Joinville,América-MG,2,1
+2013,Joinville,América-RN,3,1
+2013,Joinville,ASA,2,0
+2013,Joinville,Atletico GO,2,1
+2013,Joinville,Avai,1,2
+2013,Joinville,Boa Esporte,2,3
+2013,Joinville,Bragantino,3,0
+2013,Joinville,Ceara,1,1
+2013,Joinville,Chapecoense-SC,2,2
+2013,Joinville,Figueirense,3,1
+2013,Joinville,Guaratinguetá,1,1
+2013,Joinville,Icasa,0,0
+2013,Joinville,Oeste,1,1
+2013,Joinville,Palmeiras,0,1
+2013,Joinville,Parana,1,0
+2013,Joinville,Paysandu,4,2
+2013,Joinville,São Caetano,1,0
+2013,Joinville,Sport Recife,2,3
+2013,Oeste,ABC,2,1
+2013,Oeste,América-MG,1,1
+2013,Oeste,América-RN,4,1
+2013,Oeste,ASA,1,2
+2013,Oeste,Atletico GO,2,4
+2013,Oeste,Avai,1,1
+2013,Oeste,Boa Esporte,0,0
+2013,Oeste,Bragantino,2,0
+2013,Oeste,Ceara,2,1
+2013,Oeste,Chapecoense-SC,1,0
+2013,Oeste,Figueirense,2,2
+2013,Oeste,Guaratinguetá,1,0
+2013,Oeste,Icasa,0,0
+2013,Oeste,Joinville,0,2
+2013,Oeste,Palmeiras,0,2
+2013,Oeste,Parana,1,0
+2013,Oeste,Paysandu,1,0
+2013,Oeste,São Caetano,0,3
+2013,Oeste,Sport Recife,0,3
+2013,Palmeiras,ABC,4,1
+2013,Palmeiras,América-MG,0,1
+2013,Palmeiras,América-RN,0,0
+2013,Palmeiras,ASA,3,0
+2013,Palmeiras,Atletico GO,1,0
+2013,Palmeiras,Avai,2,1
+2013,Palmeiras,Boa Esporte,3,0
+2013,Palmeiras,Bragantino,2,1
+2013,Palmeiras,Ceara,4,1
+2013,Palmeiras,Chapecoense-SC,0,0
+2013,Palmeiras,Figueirense,4,0
+2013,Palmeiras,Guaratinguetá,1,0
+2013,Palmeiras,Icasa,4,0
+2013,Palmeiras,Joinville,3,0
+2013,Palmeiras,Oeste,4,0
+2013,Palmeiras,Parana,2,1
+2013,Palmeiras,Paysandu,3,2
+2013,Palmeiras,São Caetano,0,0
+2013,Palmeiras,Sport Recife,2,1
+2013,Parana,ABC,1,0
+2013,Parana,América-MG,0,1
+2013,Parana,América-RN,4,0
+2013,Parana,ASA,1,0
+2013,Parana,Atletico GO,1,1
+2013,Parana,Avai,0,1
+2013,Parana,Boa Esporte,3,1
+2013,Parana,Bragantino,1,0
+2013,Parana,Ceara,3,0
+2013,Parana,Chapecoense-SC,0,1
+2013,Parana,Figueirense,1,0
+2013,Parana,Guaratinguetá,4,0
+2013,Parana,Icasa,2,0
+2013,Parana,Joinville,1,1
+2013,Parana,Oeste,1,2
+2013,Parana,Palmeiras,1,1
+2013,Parana,Paysandu,3,1
+2013,Parana,São Caetano,0,0
+2013,Parana,Sport Recife,1,0
+2013,Paysandu,ABC,1,0
+2013,Paysandu,América-MG,0,2
+2013,Paysandu,América-RN,1,1
+2013,Paysandu,ASA,1,1
+2013,Paysandu,Atletico GO,0,0
+2013,Paysandu,Avai,0,2
+2013,Paysandu,Boa Esporte,0,0
+2013,Paysandu,Bragantino,0,1
+2013,Paysandu,Ceara,2,1
+2013,Paysandu,Chapecoense-SC,2,1
+2013,Paysandu,Figueirense,2,1
+2013,Paysandu,Guaratinguetá,4,3
+2013,Paysandu,Icasa,1,2
+2013,Paysandu,Joinville,2,1
+2013,Paysandu,Oeste,3,3
+2013,Paysandu,Palmeiras,1,0
+2013,Paysandu,Parana,2,0
+2013,Paysandu,São Caetano,2,2
+2013,Paysandu,Sport Recife,2,0
+2013,São Caetano,ABC,2,1
+2013,São Caetano,América-MG,1,1
+2013,São Caetano,América-RN,2,2
+2013,São Caetano,ASA,3,0
+2013,São Caetano,Atletico GO,4,2
+2013,São Caetano,Avai,0,0
+2013,São Caetano,Boa Esporte,0,1
+2013,São Caetano,Bragantino,0,1
+2013,São Caetano,Ceara,0,0
+2013,São Caetano,Chapecoense-SC,0,1
+2013,São Caetano,Figueirense,0,2
+2013,São Caetano,Guaratinguetá,0,1
+2013,São Caetano,Icasa,2,1
+2013,São Caetano,Joinville,3,2
+2013,São Caetano,Oeste,2,2
+2013,São Caetano,Palmeiras,1,2
+2013,São Caetano,Parana,2,1
+2013,São Caetano,Paysandu,3,1
+2013,São Caetano,Sport Recife,2,1
+2013,Sport Recife,ABC,1,0
+2013,Sport Recife,América-MG,1,3
+2013,Sport Recife,América-RN,3,0
+2013,Sport Recife,ASA,4,2
+2013,Sport Recife,Atletico GO,3,2
+2013,Sport Recife,Avai,2,0
+2013,Sport Recife,Boa Esporte,2,2
+2013,Sport Recife,Bragantino,0,2
+2013,Sport Recife,Ceara,2,1
+2013,Sport Recife,Chapecoense-SC,1,2
+2013,Sport Recife,Figueirense,1,0
+2013,Sport Recife,Guaratinguetá,1,0
+2013,Sport Recife,Icasa,0,2
+2013,Sport Recife,Joinville,3,2
+2013,Sport Recife,Oeste,2,0
+2013,Sport Recife,Palmeiras,1,0
+2013,Sport Recife,Parana,2,0
+2013,Sport Recife,Paysandu,0,0
+2013,Sport Recife,São Caetano,3,0
+2014,ABC,América-RN,0,0
+2014,ABC,Boa Esporte,1,0
+2014,ABC,Icasa,3,0
+2014,ABC,Joinville,2,1
+2014,ABC,Nautico,1,1
+2014,ABC,Oeste,0,1
+2014,ABC,Portuguesa,0,0
+2014,ABC,Sampaio Corrêa,1,0
+2014,ABC,Santa Cruz,2,1
+2014,ABC,Vasco,1,2
+2014,ABC,Vila Nova,0,2
+2014,América-MG,ABC,1,0
+2014,América-MG,Boa Esporte,0,2
+2014,América-MG,Ceara,3,0
+2014,América-MG,Joinville,3,1
+2014,América-MG,Luverdense,2,0
+2014,América-MG,Nautico,1,3
+2014,América-MG,Oeste,3,0
+2014,América-MG,Parana,1,0
+2014,América-MG,Ponte Preta,3,0
+2014,América-MG,Vasco,2,3
+2014,América-MG,Vila Nova,2,0
+2014,América-RN,ABC,0,2
+2014,América-RN,América-MG,1,0
+2014,América-RN,Atletico GO,3,3
+2014,América-RN,Avai,3,1
+2014,América-RN,Bragantino,4,2
+2014,América-RN,Ceara,0,1
+2014,América-RN,Luverdense,2,0
+2014,América-RN,Oeste,0,1
+2014,América-RN,Parana,2,3
+2014,América-RN,Ponte Preta,0,2
+2014,América-RN,Santa Cruz,0,1
+2014,Atletico GO,ABC,2,0
+2014,Atletico GO,América-MG,3,0
+2014,Atletico GO,Boa Esporte,0,3
+2014,Atletico GO,Ceara,0,2
+2014,Atletico GO,Joinville,0,0
+2014,Atletico GO,Nautico,2,0
+2014,Atletico GO,Oeste,4,2
+2014,Atletico GO,Parana,2,1
+2014,Atletico GO,Ponte Preta,2,2
+2014,Atletico GO,Sampaio Corrêa,2,4
+2014,Atletico GO,Vasco,1,1
+2014,Avai,ABC,0,1
+2014,Avai,América-MG,2,0
+2014,Avai,América-RN,0,0
+2014,Avai,Atletico GO,2,1
+2014,Avai,Bragantino,1,2
+2014,Avai,Ceara,1,1
+2014,Avai,Luverdense,1,2
+2014,Avai,Parana,2,1
+2014,Avai,Ponte Preta,1,0
+2014,Avai,Santa Cruz,0,0
+2014,Avai,Vila Nova,2,1
+2014,Boa Esporte,ABC,0,0
+2014,Boa Esporte,América-MG,1,3
+2014,Boa Esporte,América-RN,3,2
+2014,Boa Esporte,Atletico GO,1,1
+2014,Boa Esporte,Avai,2,0
+2014,Boa Esporte,Bragantino,2,1
+2014,Boa Esporte,Icasa,2,0
+2014,Boa Esporte,Portuguesa,2,1
+2014,Boa Esporte,Sampaio Corrêa,2,1
+2014,Boa Esporte,Santa Cruz,0,2
+2014,Boa Esporte,Vasco,0,2
+2014,Bragantino,ABC,1,0
+2014,Bragantino,América-MG,0,2
+2014,Bragantino,Atletico GO,2,1
+2014,Bragantino,Avai,1,4
+2014,Bragantino,Ceara,1,2
+2014,Bragantino,Joinville,1,0
+2014,Bragantino,Nautico,2,2
+2014,Bragantino,Oeste,3,0
+2014,Bragantino,Portuguesa,2,2
+2014,Bragantino,Sampaio Corrêa,0,1
+2014,Bragantino,Vasco,1,1
+2014,Ceara,ABC,1,2
+2014,Ceara,América-MG,5,2
+2014,Ceara,Boa Esporte,2,2
+2014,Ceara,Icasa,2,1
+2014,Ceara,Joinville,1,3
+2014,Ceara,Luverdense,3,1
+2014,Ceara,Nautico,2,2
+2014,Ceara,Oeste,1,0
+2014,Ceara,Parana,2,1
+2014,Ceara,Ponte Preta,3,2
+2014,Ceara,Vila Nova,4,0
+2014,Icasa,América-MG,2,0
+2014,Icasa,América-RN,0,2
+2014,Icasa,Atletico GO,1,0
+2014,Icasa,Avai,0,2
+2014,Icasa,Bragantino,3,0
+2014,Icasa,Joinville,1,1
+2014,Icasa,Ponte Preta,0,1
+2014,Icasa,Portuguesa,2,0
+2014,Icasa,Sampaio Corrêa,0,3
+2014,Icasa,Santa Cruz,1,1
+2014,Icasa,Vasco,1,1
+2014,Joinville,América-RN,1,0
+2014,Joinville,Avai,0,1
+2014,Joinville,Boa Esporte,2,1
+2014,Joinville,Icasa,2,1
+2014,Joinville,Nautico,1,0
+2014,Joinville,Oeste,2,1
+2014,Joinville,Parana,3,0
+2014,Joinville,Portuguesa,3,0
+2014,Joinville,Sampaio Corrêa,3,1
+2014,Joinville,Vasco,0,0
+2014,Joinville,Vila Nova,1,0
+2014,Luverdense,ABC,3,1
+2014,Luverdense,Atletico GO,0,2
+2014,Luverdense,Boa Esporte,4,2
+2014,Luverdense,Bragantino,2,0
+2014,Luverdense,Icasa,1,0
+2014,Luverdense,Joinville,2,2
+2014,Luverdense,Nautico,0,2
+2014,Luverdense,Ponte Preta,0,1
+2014,Luverdense,Portuguesa,3,1
+2014,Luverdense,Vasco,2,1
+2014,Luverdense,Vila Nova,2,0
+2014,Nautico,América-RN,2,1
+2014,Nautico,Avai,0,1
+2014,Nautico,Boa Esporte,1,3
+2014,Nautico,Bragantino,0,0
+2014,Nautico,Ceara,2,1
+2014,Nautico,Icasa,1,0
+2014,Nautico,Oeste,3,2
+2014,Nautico,Portuguesa,2,1
+2014,Nautico,Sampaio Corrêa,1,0
+2014,Nautico,Vasco,0,1
+2014,Nautico,Vila Nova,2,0
+2014,Oeste,América-RN,2,1
+2014,Oeste,Avai,0,0
+2014,Oeste,Boa Esporte,2,1
+2014,Oeste,Ceara,3,1
+2014,Oeste,Icasa,0,0
+2014,Oeste,Luverdense,2,1
+2014,Oeste,Parana,2,2
+2014,Oeste,Ponte Preta,1,1
+2014,Oeste,Sampaio Corrêa,0,0
+2014,Oeste,Santa Cruz,1,1
+2014,Oeste,Vila Nova,1,3
+2014,Parana,ABC,1,0
+2014,Parana,Boa Esporte,0,0
+2014,Parana,Bragantino,1,0
+2014,Parana,Icasa,1,0
+2014,Parana,Joinville,2,3
+2014,Parana,Luverdense,0,2
+2014,Parana,Nautico,2,0
+2014,Parana,Ponte Preta,1,2
+2014,Parana,Sampaio Corrêa,0,0
+2014,Parana,Santa Cruz,3,2
+2014,Parana,Vila Nova,3,1
+2014,Ponte Preta,ABC,2,1
+2014,Ponte Preta,Atletico GO,3,4
+2014,Ponte Preta,Boa Esporte,1,0
+2014,Ponte Preta,Bragantino,1,0
+2014,Ponte Preta,Icasa,1,1
+2014,Ponte Preta,Joinville,2,0
+2014,Ponte Preta,Luverdense,2,2
+2014,Ponte Preta,Nautico,2,0
+2014,Ponte Preta,Portuguesa,0,0
+2014,Ponte Preta,Vasco,0,0
+2014,Ponte Preta,Vila Nova,1,0
+2014,Portuguesa,América-MG,2,1
+2014,Portuguesa,América-RN,1,2
+2014,Portuguesa,Atletico GO,2,0
+2014,Portuguesa,Avai,1,3
+2014,Portuguesa,Bragantino,1,3
+2014,Portuguesa,Ceara,1,1
+2014,Portuguesa,Joinville,1,2
+2014,Portuguesa,Oeste,0,0
+2014,Portuguesa,Parana,1,1
+2014,Portuguesa,Sampaio Corrêa,1,4
+2014,Portuguesa,Santa Cruz,1,1
+2014,Sampaio Corrêa,América-MG,0,0
+2014,Sampaio Corrêa,América-RN,3,0
+2014,Sampaio Corrêa,Avai,1,1
+2014,Sampaio Corrêa,Ceara,2,2
+2014,Sampaio Corrêa,Icasa,3,2
+2014,Sampaio Corrêa,Luverdense,1,0
+2014,Sampaio Corrêa,Oeste,2,2
+2014,Sampaio Corrêa,Parana,0,2
+2014,Sampaio Corrêa,Ponte Preta,3,3
+2014,Sampaio Corrêa,Santa Cruz,0,0
+2014,Sampaio Corrêa,Vila Nova,2,0
+2014,Santa Cruz,ABC,1,1
+2014,Santa Cruz,América-MG,1,1
+2014,Santa Cruz,Atletico GO,2,0
+2014,Santa Cruz,Ceara,2,3
+2014,Santa Cruz,Joinville,2,0
+2014,Santa Cruz,Luverdense,0,0
+2014,Santa Cruz,Nautico,3,0
+2014,Santa Cruz,Parana,1,1
+2014,Santa Cruz,Ponte Preta,2,1
+2014,Santa Cruz,Portuguesa,1,0
+2014,Vasco,América-MG,1,1
+2014,Vasco,América-RN,1,1
+2014,Vasco,Atletico GO,3,0
+2014,Vasco,Avai,0,5
+2014,Vasco,Ceara,2,0
+2014,Vasco,Luverdense,2,0
+2014,Vasco,Oeste,2,0
+2014,Vasco,Parana,1,0
+2014,Vasco,Portuguesa,1,1
+2014,Vasco,Sampaio Corrêa,1,1
+2014,Vasco,Santa Cruz,4,1
+2014,Vila Nova,América-RN,1,3
+2014,Vila Nova,Atletico GO,0,2
+2014,Vila Nova,Avai,0,1
+2014,Vila Nova,Boa Esporte,0,2
+2014,Vila Nova,Bragantino,1,1
+2014,Vila Nova,Icasa,0,1
+2014,Vila Nova,Luverdense,0,0
+2014,Vila Nova,Nautico,0,1
+2014,Vila Nova,Portuguesa,1,2
+2014,Vila Nova,Santa Cruz,3,2
+2014,Vila Nova,Vasco,2,1
+2016,Atletico GO,Avai,3,0
+2016,Atletico GO,Bahia,2,1
+2016,Atletico GO,Bragantino,1,0
+2016,Atletico GO,Brasil de Pelotas,1,0
+2016,Atletico GO,Ceara,2,2
+2016,Atletico GO,CRB,1,2
+2016,Atletico GO,Criciuma,1,0
+2016,Atletico GO,Goias,4,2
+2016,Atletico GO,Joinville,1,1
+2016,Atletico GO,Londrina,1,2
+2016,Atletico GO,Luverdense,2,0
+2016,Atletico GO,Nautico,3,0
+2016,Atletico GO,Oeste,1,1
+2016,Atletico GO,Parana,2,0
+2016,Atletico GO,Paysandu,2,1
+2016,Atletico GO,Sampaio Corrêa,4,1
+2016,Atletico GO,Tupi,5,3
+2016,Atletico GO,Vasco,2,1
+2016,Atletico GO,Vila Nova,2,1
+2016,Avai,Atletico GO,1,1
+2016,Avai,Bahia,0,3
+2016,Avai,Bragantino,2,0
+2016,Avai,Brasil de Pelotas,1,1
+2016,Avai,Ceara,4,2
+2016,Avai,CRB,2,1
+2016,Avai,Criciuma,3,0
+2016,Avai,Goias,2,0
+2016,Avai,Joinville,0,1
+2016,Avai,Londrina,1,0
+2016,Avai,Luverdense,2,1
+2016,Avai,Nautico,3,0
+2016,Avai,Oeste,1,1
+2016,Avai,Parana,1,0
+2016,Avai,Paysandu,2,0
+2016,Avai,Sampaio Corrêa,2,0
+2016,Avai,Tupi,1,0
+2016,Avai,Vasco,2,1
+2016,Avai,Vila Nova,3,1
+2016,Bahia,Atletico GO,1,1
+2016,Bahia,Avai,2,1
+2016,Bahia,Bragantino,3,2
+2016,Bahia,Brasil de Pelotas,1,0
+2016,Bahia,Ceara,3,1
+2016,Bahia,CRB,3,0
+2016,Bahia,Criciuma,2,0
+2016,Bahia,Goias,4,2
+2016,Bahia,Joinville,1,0
+2016,Bahia,Londrina,1,2
+2016,Bahia,Luverdense,1,0
+2016,Bahia,Nautico,0,0
+2016,Bahia,Oeste,2,0
+2016,Bahia,Parana,3,0
+2016,Bahia,Paysandu,3,0
+2016,Bahia,Sampaio Corrêa,1,0
+2016,Bahia,Tupi,4,0
+2016,Bahia,Vasco,1,0
+2016,Bahia,Vila Nova,0,1
+2016,Bragantino,Atletico GO,1,2
+2016,Bragantino,Avai,1,0
+2016,Bragantino,Bahia,1,0
+2016,Bragantino,Brasil de Pelotas,0,2
+2016,Bragantino,Ceara,1,1
+2016,Bragantino,CRB,1,2
+2016,Bragantino,Criciuma,2,0
+2016,Bragantino,Goias,0,1
+2016,Bragantino,Joinville,2,0
+2016,Bragantino,Londrina,0,1
+2016,Bragantino,Luverdense,0,1
+2016,Bragantino,Nautico,0,1
+2016,Bragantino,Oeste,0,0
+2016,Bragantino,Parana,0,1
+2016,Bragantino,Paysandu,0,0
+2016,Bragantino,Sampaio Corrêa,2,1
+2016,Bragantino,Tupi,2,1
+2016,Bragantino,Vasco,1,2
+2016,Bragantino,Vila Nova,2,2
+2016,Brasil de Pelotas,Atletico GO,0,1
+2016,Brasil de Pelotas,Avai,3,0
+2016,Brasil de Pelotas,Bahia,2,1
+2016,Brasil de Pelotas,Bragantino,2,0
+2016,Brasil de Pelotas,Ceara,2,1
+2016,Brasil de Pelotas,CRB,1,0
+2016,Brasil de Pelotas,Criciuma,1,2
+2016,Brasil de Pelotas,Goias,2,1
+2016,Brasil de Pelotas,Joinville,2,0
+2016,Brasil de Pelotas,Londrina,0,1
+2016,Brasil de Pelotas,Luverdense,1,1
+2016,Brasil de Pelotas,Nautico,0,0
+2016,Brasil de Pelotas,Oeste,1,1
+2016,Brasil de Pelotas,Parana,2,0
+2016,Brasil de Pelotas,Paysandu,1,0
+2016,Brasil de Pelotas,Sampaio Corrêa,1,1
+2016,Brasil de Pelotas,Tupi,1,0
+2016,Brasil de Pelotas,Vasco,2,1
+2016,Brasil de Pelotas,Vila Nova,2,2
+2016,Ceara,Atletico GO,0,1
+2016,Ceara,Avai,0,0
+2016,Ceara,Bahia,1,0
+2016,Ceara,Bragantino,2,0
+2016,Ceara,Brasil de Pelotas,3,0
+2016,Ceara,CRB,1,1
+2016,Ceara,Criciuma,1,0
+2016,Ceara,Goias,2,1
+2016,Ceara,Joinville,2,1
+2016,Ceara,Londrina,1,0
+2016,Ceara,Luverdense,0,0
+2016,Ceara,Nautico,2,1
+2016,Ceara,Oeste,1,0
+2016,Ceara,Parana,1,1
+2016,Ceara,Paysandu,2,2
+2016,Ceara,Sampaio Corrêa,0,1
+2016,Ceara,Tupi,2,1
+2016,Ceara,Vasco,0,0
+2016,Ceara,Vila Nova,2,3
+2016,CRB,Atletico GO,1,2
+2016,CRB,Avai,1,2
+2016,CRB,Bahia,2,2
+2016,CRB,Bragantino,2,1
+2016,CRB,Brasil de Pelotas,1,2
+2016,CRB,Ceara,0,3
+2016,CRB,Criciuma,2,1
+2016,CRB,Goias,2,1
+2016,CRB,Joinville,2,1
+2016,CRB,Londrina,0,1
+2016,CRB,Luverdense,3,0
+2016,CRB,Nautico,1,0
+2016,CRB,Oeste,3,1
+2016,CRB,Parana,1,1
+2016,CRB,Paysandu,0,1
+2016,CRB,Sampaio Corrêa,2,1
+2016,CRB,Tupi,3,0
+2016,CRB,Vasco,1,2
+2016,CRB,Vila Nova,1,2
+2016,Criciuma,Atletico GO,1,2
+2016,Criciuma,Avai,1,0
+2016,Criciuma,Bahia,3,2
+2016,Criciuma,Bragantino,1,1
+2016,Criciuma,Brasil de Pelotas,3,0
+2016,Criciuma,Ceara,2,3
+2016,Criciuma,CRB,1,1
+2016,Criciuma,Goias,3,1
+2016,Criciuma,Joinville,0,1
+2016,Criciuma,Londrina,1,1
+2016,Criciuma,Luverdense,2,2
+2016,Criciuma,Nautico,1,0
+2016,Criciuma,Oeste,4,0
+2016,Criciuma,Parana,3,2
+2016,Criciuma,Paysandu,0,3
+2016,Criciuma,Sampaio Corrêa,1,0
+2016,Criciuma,Tupi,2,2
+2016,Criciuma,Vasco,1,0
+2016,Criciuma,Vila Nova,1,0
+2016,Goias,Atletico GO,2,2
+2016,Goias,Avai,2,0
+2016,Goias,Bahia,0,2
+2016,Goias,Bragantino,2,1
+2016,Goias,Brasil de Pelotas,1,1
+2016,Goias,Ceara,2,0
+2016,Goias,CRB,3,0
+2016,Goias,Criciuma,1,1
+2016,Goias,Joinville,3,2
+2016,Goias,Londrina,1,1
+2016,Goias,Luverdense,1,1
+2016,Goias,Nautico,4,2
+2016,Goias,Oeste,1,1
+2016,Goias,Parana,4,0
+2016,Goias,Paysandu,0,0
+2016,Goias,Sampaio Corrêa,2,1
+2016,Goias,Tupi,2,1
+2016,Goias,Vasco,1,1
+2016,Goias,Vila Nova,1,2
+2016,Joinville,Atletico GO,0,0
+2016,Joinville,Avai,0,1
+2016,Joinville,Bahia,1,1
+2016,Joinville,Bragantino,1,1
+2016,Joinville,Brasil de Pelotas,1,1
+2016,Joinville,Ceara,1,1
+2016,Joinville,CRB,1,3
+2016,Joinville,Criciuma,0,0
+2016,Joinville,Goias,2,1
+2016,Joinville,Londrina,1,1
+2016,Joinville,Luverdense,1,1
+2016,Joinville,Nautico,0,0
+2016,Joinville,Oeste,0,1
+2016,Joinville,Parana,1,0
+2016,Joinville,Paysandu,0,0
+2016,Joinville,Sampaio Corrêa,2,0
+2016,Joinville,Tupi,1,1
+2016,Joinville,Vasco,0,2
+2016,Joinville,Vila Nova,4,2
+2016,Londrina,Atletico GO,2,3
+2016,Londrina,Avai,0,1
+2016,Londrina,Bahia,1,0
+2016,Londrina,Bragantino,2,0
+2016,Londrina,Brasil de Pelotas,1,0
+2016,Londrina,Ceara,1,1
+2016,Londrina,CRB,0,1
+2016,Londrina,Criciuma,2,2
+2016,Londrina,Goias,0,1
+2016,Londrina,Joinville,1,0
+2016,Londrina,Luverdense,1,1
+2016,Londrina,Nautico,1,0
+2016,Londrina,Oeste,3,0
+2016,Londrina,Parana,1,1
+2016,Londrina,Paysandu,0,0
+2016,Londrina,Sampaio Corrêa,1,1
+2016,Londrina,Tupi,1,0
+2016,Londrina,Vasco,0,1
+2016,Londrina,Vila Nova,1,0
+2016,Luverdense,Atletico GO,3,2
+2016,Luverdense,Avai,1,1
+2016,Luverdense,Bahia,2,2
+2016,Luverdense,Bragantino,4,0
+2016,Luverdense,Brasil de Pelotas,1,0
+2016,Luverdense,Ceara,2,0
+2016,Luverdense,CRB,0,0
+2016,Luverdense,Criciuma,2,1
+2016,Luverdense,Goias,1,0
+2016,Luverdense,Joinville,1,1
+2016,Luverdense,Londrina,2,1
+2016,Luverdense,Nautico,2,1
+2016,Luverdense,Oeste,0,1
+2016,Luverdense,Parana,3,2
+2016,Luverdense,Paysandu,3,1
+2016,Luverdense,Sampaio Corrêa,0,0
+2016,Luverdense,Tupi,2,1
+2016,Luverdense,Vasco,1,1
+2016,Luverdense,Vila Nova,0,2
+2016,Nautico,Atletico GO,2,1
+2016,Nautico,Avai,3,1
+2016,Nautico,Bahia,0,0
+2016,Nautico,Bragantino,1,1
+2016,Nautico,Brasil de Pelotas,2,0
+2016,Nautico,Ceara,1,0
+2016,Nautico,CRB,1,3
+2016,Nautico,Criciuma,0,1
+2016,Nautico,Goias,1,0
+2016,Nautico,Joinville,2,0
+2016,Nautico,Londrina,0,2
+2016,Nautico,Luverdense,1,0
+2016,Nautico,Oeste,0,2
+2016,Nautico,Parana,5,1
+2016,Nautico,Paysandu,2,1
+2016,Nautico,Sampaio Corrêa,5,0
+2016,Nautico,Tupi,1,0
+2016,Nautico,Vasco,3,1
+2016,Nautico,Vila Nova,3,2
+2016,Oeste,Atletico GO,0,1
+2016,Oeste,Avai,0,0
+2016,Oeste,Bahia,1,1
+2016,Oeste,Bragantino,1,3
+2016,Oeste,Brasil de Pelotas,1,1
+2016,Oeste,Ceara,1,1
+2016,Oeste,CRB,2,1
+2016,Oeste,Criciuma,1,0
+2016,Oeste,Goias,1,2
+2016,Oeste,Joinville,0,2
+2016,Oeste,Londrina,1,1
+2016,Oeste,Luverdense,1,1
+2016,Oeste,Nautico,0,0
+2016,Oeste,Parana,3,3
+2016,Oeste,Paysandu,1,0
+2016,Oeste,Sampaio Corrêa,1,0
+2016,Oeste,Tupi,0,0
+2016,Oeste,Vasco,1,1
+2016,Oeste,Vila Nova,1,3
+2016,Parana,Atletico GO,0,0
+2016,Parana,Avai,0,0
+2016,Parana,Bahia,0,0
+2016,Parana,Bragantino,4,1
+2016,Parana,Brasil de Pelotas,0,2
+2016,Parana,Ceara,1,1
+2016,Parana,CRB,5,3
+2016,Parana,Criciuma,1,2
+2016,Parana,Goias,2,0
+2016,Parana,Joinville,1,0
+2016,Parana,Londrina,2,1
+2016,Parana,Luverdense,1,2
+2016,Parana,Nautico,1,2
+2016,Parana,Oeste,2,1
+2016,Parana,Paysandu,0,0
+2016,Parana,Sampaio Corrêa,1,0
+2016,Parana,Tupi,0,2
+2016,Parana,Vasco,0,1
+2016,Parana,Vila Nova,1,2
+2016,Paysandu,Atletico GO,0,0
+2016,Paysandu,Avai,1,0
+2016,Paysandu,Bahia,2,1
+2016,Paysandu,Bragantino,3,0
+2016,Paysandu,Brasil de Pelotas,1,1
+2016,Paysandu,Ceara,2,0
+2016,Paysandu,CRB,2,2
+2016,Paysandu,Criciuma,1,2
+2016,Paysandu,Goias,1,1
+2016,Paysandu,Joinville,1,0
+2016,Paysandu,Londrina,0,0
+2016,Paysandu,Luverdense,2,1
+2016,Paysandu,Nautico,1,3
+2016,Paysandu,Oeste,1,1
+2016,Paysandu,Parana,1,1
+2016,Paysandu,Sampaio Corrêa,2,1
+2016,Paysandu,Tupi,0,3
+2016,Paysandu,Vasco,3,1
+2016,Paysandu,Vila Nova,2,2
+2016,Sampaio Corrêa,Atletico GO,0,1
+2016,Sampaio Corrêa,Avai,1,2
+2016,Sampaio Corrêa,Bahia,0,0
+2016,Sampaio Corrêa,Bragantino,0,0
+2016,Sampaio Corrêa,Brasil de Pelotas,1,1
+2016,Sampaio Corrêa,Ceara,2,3
+2016,Sampaio Corrêa,CRB,1,1
+2016,Sampaio Corrêa,Criciuma,1,0
+2016,Sampaio Corrêa,Goias,0,0
+2016,Sampaio Corrêa,Joinville,1,2
+2016,Sampaio Corrêa,Londrina,1,3
+2016,Sampaio Corrêa,Luverdense,2,0
+2016,Sampaio Corrêa,Nautico,4,3
+2016,Sampaio Corrêa,Oeste,1,1
+2016,Sampaio Corrêa,Parana,1,2
+2016,Sampaio Corrêa,Paysandu,0,0
+2016,Sampaio Corrêa,Tupi,3,1
+2016,Sampaio Corrêa,Vasco,0,4
+2016,Sampaio Corrêa,Vila Nova,0,3
+2016,Tupi,Atletico GO,1,0
+2016,Tupi,Avai,1,1
+2016,Tupi,Bahia,2,1
+2016,Tupi,Bragantino,0,1
+2016,Tupi,Brasil de Pelotas,1,1
+2016,Tupi,Ceara,2,1
+2016,Tupi,CRB,3,4
+2016,Tupi,Criciuma,0,2
+2016,Tupi,Goias,0,1
+2016,Tupi,Joinville,1,2
+2016,Tupi,Londrina,1,1
+2016,Tupi,Luverdense,0,0
+2016,Tupi,Nautico,1,4
+2016,Tupi,Oeste,0,1
+2016,Tupi,Parana,2,0
+2016,Tupi,Paysandu,5,1
+2016,Tupi,Sampaio Corrêa,1,1
+2016,Tupi,Vasco,2,2
+2016,Tupi,Vila Nova,1,0
+2016,Vasco,Atletico GO,2,0
+2016,Vasco,Avai,0,0
+2016,Vasco,Bahia,4,3
+2016,Vasco,Bragantino,2,1
+2016,Vasco,Brasil de Pelotas,2,0
+2016,Vasco,Ceara,2,1
+2016,Vasco,CRB,1,2
+2016,Vasco,Criciuma,2,1
+2016,Vasco,Goias,1,0
+2016,Vasco,Joinville,2,0
+2016,Vasco,Londrina,1,0
+2016,Vasco,Luverdense,1,1
+2016,Vasco,Nautico,3,2
+2016,Vasco,Oeste,3,2
+2016,Vasco,Parana,1,2
+2016,Vasco,Paysandu,0,2
+2016,Vasco,Sampaio Corrêa,1,1
+2016,Vasco,Tupi,1,0
+2016,Vasco,Vila Nova,1,2
+2016,Vila Nova,Atletico GO,0,0
+2016,Vila Nova,Avai,1,2
+2016,Vila Nova,Bahia,0,1
+2016,Vila Nova,Bragantino,3,1
+2016,Vila Nova,Brasil de Pelotas,3,1
+2016,Vila Nova,Ceara,3,4
+2016,Vila Nova,CRB,1,2
+2016,Vila Nova,Criciuma,2,3
+2016,Vila Nova,Goias,1,1
+2016,Vila Nova,Joinville,2,1
+2016,Vila Nova,Londrina,1,2
+2016,Vila Nova,Luverdense,0,0
+2016,Vila Nova,Nautico,0,2
+2016,Vila Nova,Oeste,1,0
+2016,Vila Nova,Parana,0,0
+2016,Vila Nova,Paysandu,2,2
+2016,Vila Nova,Sampaio Corrêa,1,0
+2016,Vila Nova,Tupi,1,0
+2016,Vila Nova,Vasco,0,2
+2017,ABC,America MG,0,1
+2017,ABC,Boa Esporte,1,0
+2017,ABC,Brasil de Pelotas,1,0
+2017,ABC,Ceara,0,1
+2017,ABC,CRB,1,3
+2017,ABC,Criciuma,3,1
+2017,ABC,Figueirense,2,2
+2017,ABC,Goias,0,1
+2017,ABC,Guarani,0,1
+2017,ABC,Internacional,0,3
+2017,ABC,Juventude,1,1
+2017,ABC,Londrina,3,0
+2017,ABC,Luverdense,0,1
+2017,ABC,Nautico,0,1
+2017,ABC,Oeste,2,0
+2017,ABC,Parana,0,0
+2017,ABC,Paysandu,2,1
+2017,ABC,Santa Cruz,0,0
+2017,ABC,Vila Nova,1,0
+2017,America MG,ABC,2,0
+2017,America MG,Boa Esporte,2,0
+2017,America MG,Brasil de Pelotas,3,0
+2017,America MG,Ceara,1,0
+2017,America MG,CRB,1,0
+2017,America MG,Criciuma,0,0
+2017,America MG,Figueirense,4,2
+2017,America MG,Goias,1,1
+2017,America MG,Guarani,0,0
+2017,America MG,Internacional,1,1
+2017,America MG,Juventude,1,0
+2017,America MG,Londrina,3,2
+2017,America MG,Luverdense,2,1
+2017,America MG,Nautico,1,0
+2017,America MG,Oeste,1,2
+2017,America MG,Parana,1,1
+2017,America MG,Paysandu,0,2
+2017,America MG,Santa Cruz,1,0
+2017,America MG,Vila Nova,1,0
+2017,Boa Esporte,ABC,2,1
+2017,Boa Esporte,America MG,2,2
+2017,Boa Esporte,Brasil de Pelotas,2,1
+2017,Boa Esporte,Ceara,4,1
+2017,Boa Esporte,CRB,0,0
+2017,Boa Esporte,Criciuma,2,0
+2017,Boa Esporte,Figueirense,1,1
+2017,Boa Esporte,Goias,2,0
+2017,Boa Esporte,Guarani,2,2
+2017,Boa Esporte,Internacional,0,0
+2017,Boa Esporte,Juventude,0,2
+2017,Boa Esporte,Londrina,0,1
+2017,Boa Esporte,Luverdense,1,0
+2017,Boa Esporte,Nautico,2,1
+2017,Boa Esporte,Oeste,1,1
+2017,Boa Esporte,Parana,2,1
+2017,Boa Esporte,Paysandu,1,2
+2017,Boa Esporte,Santa Cruz,4,2
+2017,Boa Esporte,Vila Nova,0,1
+2017,Brasil de Pelotas,ABC,3,0
+2017,Brasil de Pelotas,America MG,0,0
+2017,Brasil de Pelotas,Boa Esporte,0,0
+2017,Brasil de Pelotas,Ceara,2,3
+2017,Brasil de Pelotas,CRB,2,0
+2017,Brasil de Pelotas,Criciuma,3,2
+2017,Brasil de Pelotas,Figueirense,1,2
+2017,Brasil de Pelotas,Goias,2,1
+2017,Brasil de Pelotas,Guarani,1,0
+2017,Brasil de Pelotas,Internacional,0,1
+2017,Brasil de Pelotas,Juventude,1,0
+2017,Brasil de Pelotas,Londrina,1,1
+2017,Brasil de Pelotas,Luverdense,0,1
+2017,Brasil de Pelotas,Nautico,2,0
+2017,Brasil de Pelotas,Oeste,3,1
+2017,Brasil de Pelotas,Parana,2,0
+2017,Brasil de Pelotas,Paysandu,2,1
+2017,Brasil de Pelotas,Santa Cruz,1,1
+2017,Brasil de Pelotas,Vila Nova,3,0
+2017,Ceara,ABC,1,0
+2017,Ceara,America MG,1,1
+2017,Ceara,Boa Esporte,0,0
+2017,Ceara,Brasil de Pelotas,2,1
+2017,Ceara,CRB,1,0
+2017,Ceara,Criciuma,3,1
+2017,Ceara,Figueirense,2,2
+2017,Ceara,Goias,0,1
+2017,Ceara,Guarani,2,2
+2017,Ceara,Internacional,0,2
+2017,Ceara,Juventude,2,0
+2017,Ceara,Londrina,1,0
+2017,Ceara,Luverdense,1,1
+2017,Ceara,Nautico,1,0
+2017,Ceara,Oeste,3,0
+2017,Ceara,Parana,1,0
+2017,Ceara,Paysandu,2,0
+2017,Ceara,Santa Cruz,1,3
+2017,Ceara,Vila Nova,2,0
+2017,CRB,ABC,1,0
+2017,CRB,America MG,2,1
+2017,CRB,Boa Esporte,1,1
+2017,CRB,Brasil de Pelotas,0,1
+2017,CRB,Ceara,1,0
+2017,CRB,Criciuma,1,2
+2017,CRB,Figueirense,2,1
+2017,CRB,Goias,1,1
+2017,CRB,Guarani,1,1
+2017,CRB,Internacional,2,0
+2017,CRB,Juventude,2,0
+2017,CRB,Londrina,0,3
+2017,CRB,Luverdense,2,2
+2017,CRB,Nautico,2,2
+2017,CRB,Oeste,0,1
+2017,CRB,Parana,0,1
+2017,CRB,Paysandu,2,1
+2017,CRB,Santa Cruz,1,0
+2017,CRB,Vila Nova,1,2
+2017,Criciuma,ABC,2,1
+2017,Criciuma,America MG,1,3
+2017,Criciuma,Boa Esporte,2,0
+2017,Criciuma,Brasil de Pelotas,1,2
+2017,Criciuma,Ceara,1,1
+2017,Criciuma,CRB,1,0
+2017,Criciuma,Figueirense,1,1
+2017,Criciuma,Goias,1,0
+2017,Criciuma,Guarani,3,2
+2017,Criciuma,Internacional,2,3
+2017,Criciuma,Juventude,1,2
+2017,Criciuma,Londrina,2,1
+2017,Criciuma,Luverdense,2,1
+2017,Criciuma,Nautico,0,0
+2017,Criciuma,Oeste,1,1
+2017,Criciuma,Parana,2,1
+2017,Criciuma,Paysandu,1,1
+2017,Criciuma,Santa Cruz,1,2
+2017,Criciuma,Vila Nova,0,1
+2017,Figueirense,ABC,2,0
+2017,Figueirense,America MG,1,2
+2017,Figueirense,Boa Esporte,0,2
+2017,Figueirense,Brasil de Pelotas,2,0
+2017,Figueirense,Ceara,0,2
+2017,Figueirense,CRB,3,1
+2017,Figueirense,Criciuma,2,2
+2017,Figueirense,Goias,1,1
+2017,Figueirense,Guarani,2,1
+2017,Figueirense,Internacional,1,2
+2017,Figueirense,Juventude,2,2
+2017,Figueirense,Londrina,3,1
+2017,Figueirense,Luverdense,2,3
+2017,Figueirense,Nautico,3,0
+2017,Figueirense,Oeste,0,0
+2017,Figueirense,Parana,1,0
+2017,Figueirense,Paysandu,1,0
+2017,Figueirense,Santa Cruz,2,1
+2017,Figueirense,Vila Nova,0,1
+2017,Goias,ABC,1,2
+2017,Goias,America MG,1,1
+2017,Goias,Boa Esporte,4,1
+2017,Goias,Brasil de Pelotas,1,1
+2017,Goias,Ceara,0,0
+2017,Goias,CRB,3,0
+2017,Goias,Criciuma,1,1
+2017,Goias,Figueirense,0,1
+2017,Goias,Guarani,1,1
+2017,Goias,Internacional,0,2
+2017,Goias,Juventude,1,0
+2017,Goias,Londrina,0,1
+2017,Goias,Luverdense,3,1
+2017,Goias,Nautico,2,0
+2017,Goias,Oeste,0,2
+2017,Goias,Parana,0,1
+2017,Goias,Paysandu,2,1
+2017,Goias,Santa Cruz,2,1
+2017,Goias,Vila Nova,0,2
+2017,Guarani,ABC,1,1
+2017,Guarani,America MG,0,1
+2017,Guarani,Boa Esporte,2,1
+2017,Guarani,Brasil de Pelotas,2,0
+2017,Guarani,Ceara,2,2
+2017,Guarani,CRB,2,1
+2017,Guarani,Criciuma,0,0
+2017,Guarani,Figueirense,2,0
+2017,Guarani,Goias,1,0
+2017,Guarani,Internacional,0,2
+2017,Guarani,Juventude,2,0
+2017,Guarani,Londrina,2,3
+2017,Guarani,Luverdense,0,0
+2017,Guarani,Nautico,2,1
+2017,Guarani,Oeste,0,0
+2017,Guarani,Parana,0,4
+2017,Guarani,Paysandu,2,0
+2017,Guarani,Santa Cruz,2,0
+2017,Guarani,Vila Nova,0,0
+2017,Internacional,ABC,1,1
+2017,Internacional,America MG,2,1
+2017,Internacional,Boa Esporte,0,1
+2017,Internacional,Brasil de Pelotas,1,0
+2017,Internacional,Ceara,0,1
+2017,Internacional,CRB,0,0
+2017,Internacional,Criciuma,1,1
+2017,Internacional,Figueirense,3,0
+2017,Internacional,Goias,3,0
+2017,Internacional,Guarani,2,0
+2017,Internacional,Juventude,1,1
+2017,Internacional,Londrina,3,1
+2017,Internacional,Luverdense,1,0
+2017,Internacional,Nautico,4,2
+2017,Internacional,Oeste,2,0
+2017,Internacional,Parana,0,0
+2017,Internacional,Paysandu,3,2
+2017,Internacional,Santa Cruz,2,0
+2017,Internacional,Vila Nova,1,1
+2017,Juventude,ABC,3,0
+2017,Juventude,America MG,0,1
+2017,Juventude,Boa Esporte,0,0
+2017,Juventude,Brasil de Pelotas,1,2
+2017,Juventude,Ceara,1,0
+2017,Juventude,CRB,1,1
+2017,Juventude,Criciuma,1,0
+2017,Juventude,Figueirense,0,0
+2017,Juventude,Goias,3,0
+2017,Juventude,Guarani,2,0
+2017,Juventude,Internacional,2,1
+2017,Juventude,Londrina,0,2
+2017,Juventude,Luverdense,2,1
+2017,Juventude,Nautico,0,0
+2017,Juventude,Oeste,0,0
+2017,Juventude,Parana,2,1
+2017,Juventude,Paysandu,1,0
+2017,Juventude,Santa Cruz,2,1
+2017,Juventude,Vila Nova,1,0
+2017,Londrina,ABC,3,1
+2017,Londrina,America MG,0,0
+2017,Londrina,Boa Esporte,2,2
+2017,Londrina,Brasil de Pelotas,4,1
+2017,Londrina,Ceara,3,2
+2017,Londrina,CRB,4,1
+2017,Londrina,Criciuma,0,1
+2017,Londrina,Figueirense,1,0
+2017,Londrina,Goias,2,0
+2017,Londrina,Guarani,1,0
+2017,Londrina,Internacional,0,3
+2017,Londrina,Juventude,2,2
+2017,Londrina,Luverdense,3,1
+2017,Londrina,Nautico,0,0
+2017,Londrina,Oeste,1,1
+2017,Londrina,Parana,1,1
+2017,Londrina,Paysandu,2,0
+2017,Londrina,Santa Cruz,1,1
+2017,Londrina,Vila Nova,0,1
+2017,Luverdense,ABC,1,0
+2017,Luverdense,America MG,0,3
+2017,Luverdense,Boa Esporte,0,1
+2017,Luverdense,Brasil de Pelotas,4,0
+2017,Luverdense,Ceara,0,1
+2017,Luverdense,CRB,1,1
+2017,Luverdense,Criciuma,0,0
+2017,Luverdense,Figueirense,3,0
+2017,Luverdense,Goias,1,2
+2017,Luverdense,Guarani,1,0
+2017,Luverdense,Internacional,2,2
+2017,Luverdense,Juventude,1,0
+2017,Luverdense,Londrina,1,0
+2017,Luverdense,Nautico,3,0
+2017,Luverdense,Oeste,0,0
+2017,Luverdense,Parana,1,1
+2017,Luverdense,Paysandu,1,1
+2017,Luverdense,Santa Cruz,2,2
+2017,Luverdense,Vila Nova,1,1
+2017,Nautico,ABC,1,2
+2017,Nautico,America MG,0,0
+2017,Nautico,Boa Esporte,2,0
+2017,Nautico,Brasil de Pelotas,1,0
+2017,Nautico,Ceara,0,2
+2017,Nautico,CRB,0,1
+2017,Nautico,Criciuma,1,2
+2017,Nautico,Figueirense,2,0
+2017,Nautico,Goias,2,3
+2017,Nautico,Guarani,2,0
+2017,Nautico,Internacional,0,1
+2017,Nautico,Juventude,1,1
+2017,Nautico,Londrina,1,2
+2017,Nautico,Luverdense,1,0
+2017,Nautico,Oeste,1,1
+2017,Nautico,Parana,1,2
+2017,Nautico,Paysandu,1,3
+2017,Nautico,Santa Cruz,0,0
+2017,Nautico,Vila Nova,1,2
+2017,Oeste,ABC,1,1
+2017,Oeste,America MG,0,0
+2017,Oeste,Boa Esporte,4,1
+2017,Oeste,Brasil de Pelotas,1,0
+2017,Oeste,Ceara,0,1
+2017,Oeste,CRB,2,0
+2017,Oeste,Criciuma,1,0
+2017,Oeste,Figueirense,1,1
+2017,Oeste,Goias,1,1
+2017,Oeste,Guarani,3,0
+2017,Oeste,Internacional,0,0
+2017,Oeste,Juventude,3,0
+2017,Oeste,Londrina,4,1
+2017,Oeste,Luverdense,0,0
+2017,Oeste,Nautico,1,0
+2017,Oeste,Parana,2,0
+2017,Oeste,Paysandu,1,3
+2017,Oeste,Santa Cruz,2,0
+2017,Oeste,Vila Nova,2,2
+2017,Parana,ABC,1,0
+2017,Parana,America MG,1,1
+2017,Parana,Boa Esporte,1,1
+2017,Parana,Brasil de Pelotas,4,1
+2017,Parana,Ceara,1,0
+2017,Parana,CRB,4,1
+2017,Parana,Criciuma,2,1
+2017,Parana,Figueirense,1,0
+2017,Parana,Goias,2,0
+2017,Parana,Guarani,0,1
+2017,Parana,Internacional,1,0
+2017,Parana,Juventude,2,0
+2017,Parana,Londrina,2,1
+2017,Parana,Luverdense,2,0
+2017,Parana,Nautico,3,0
+2017,Parana,Oeste,1,2
+2017,Parana,Paysandu,0,0
+2017,Parana,Santa Cruz,4,0
+2017,Parana,Vila Nova,1,0
+2017,Paysandu,ABC,2,0
+2017,Paysandu,America MG,0,1
+2017,Paysandu,Boa Esporte,0,0
+2017,Paysandu,Brasil de Pelotas,2,3
+2017,Paysandu,Ceara,1,2
+2017,Paysandu,CRB,0,0
+2017,Paysandu,Criciuma,1,0
+2017,Paysandu,Figueirense,0,1
+2017,Paysandu,Goias,0,1
+2017,Paysandu,Guarani,1,1
+2017,Paysandu,Internacional,1,0
+2017,Paysandu,Juventude,0,0
+2017,Paysandu,Londrina,1,2
+2017,Paysandu,Luverdense,1,1
+2017,Paysandu,Nautico,1,0
+2017,Paysandu,Oeste,2,0
+2017,Paysandu,Parana,0,0
+2017,Paysandu,Santa Cruz,4,2
+2017,Paysandu,Vila Nova,1,1
+2017,Santa Cruz,ABC,2,1
+2017,Santa Cruz,America MG,0,1
+2017,Santa Cruz,Boa Esporte,1,1
+2017,Santa Cruz,Brasil de Pelotas,3,0
+2017,Santa Cruz,Ceara,0,0
+2017,Santa Cruz,CRB,1,2
+2017,Santa Cruz,Criciuma,1,2
+2017,Santa Cruz,Figueirense,1,1
+2017,Santa Cruz,Goias,3,0
+2017,Santa Cruz,Guarani,2,1
+2017,Santa Cruz,Internacional,0,0
+2017,Santa Cruz,Juventude,5,2
+2017,Santa Cruz,Londrina,1,3
+2017,Santa Cruz,Luverdense,0,0
+2017,Santa Cruz,Nautico,2,3
+2017,Santa Cruz,Oeste,2,2
+2017,Santa Cruz,Parana,0,0
+2017,Santa Cruz,Paysandu,1,2
+2017,Santa Cruz,Vila Nova,1,0
+2017,Vila Nova,ABC,2,0
+2017,Vila Nova,America MG,2,0
+2017,Vila Nova,Boa Esporte,1,0
+2017,Vila Nova,Brasil de Pelotas,1,1
+2017,Vila Nova,Ceara,1,1
+2017,Vila Nova,CRB,3,0
+2017,Vila Nova,Criciuma,0,0
+2017,Vila Nova,Figueirense,1,1
+2017,Vila Nova,Goias,0,0
+2017,Vila Nova,Guarani,3,1
+2017,Vila Nova,Internacional,2,1
+2017,Vila Nova,Juventude,0,0
+2017,Vila Nova,Londrina,0,1
+2017,Vila Nova,Luverdense,2,1
+2017,Vila Nova,Nautico,0,1
+2017,Vila Nova,Oeste,0,0
+2017,Vila Nova,Parana,3,2
+2017,Vila Nova,Paysandu,1,2
+2017,Vila Nova,Santa Cruz,1,1
+2018,Atletico GO,Avai,2,2
+2018,Atletico GO,Boa Esporte,2,0
+2018,Atletico GO,Brasil de Pelotas,2,1
+2018,Atletico GO,Coritiba,1,0
+2018,Atletico GO,CRB,1,0
+2018,Atletico GO,Criciuma,3,2
+2018,Atletico GO,CSA,2,2
+2018,Atletico GO,Figueirense,3,4
+2018,Atletico GO,Fortaleza,1,2
+2018,Atletico GO,Goias,1,3
+2018,Atletico GO,Guarani,3,2
+2018,Atletico GO,Juventude,0,1
+2018,Atletico GO,Londrina,0,0
+2018,Atletico GO,Oeste,2,2
+2018,Atletico GO,Paysandu,1,0
+2018,Atletico GO,Ponte Preta,2,0
+2018,Atletico GO,Sampaio Corrêa,1,2
+2018,Atletico GO,São Bento,1,0
+2018,Atletico GO,Vila Nova,2,2
+2018,Avai,Atletico GO,0,0
+2018,Avai,Boa Esporte,2,0
+2018,Avai,Brasil de Pelotas,2,2
+2018,Avai,Coritiba,2,0
+2018,Avai,CRB,1,0
+2018,Avai,Criciuma,0,1
+2018,Avai,CSA,0,0
+2018,Avai,Figueirense,0,1
+2018,Avai,Fortaleza,0,1
+2018,Avai,Goias,0,1
+2018,Avai,Guarani,3,3
+2018,Avai,Juventude,1,0
+2018,Avai,Londrina,1,1
+2018,Avai,Oeste,1,1
+2018,Avai,Paysandu,3,1
+2018,Avai,Ponte Preta,0,0
+2018,Avai,Sampaio Corrêa,3,1
+2018,Avai,São Bento,1,1
+2018,Avai,Vila Nova,1,0
+2018,Boa Esporte,Atletico GO,0,2
+2018,Boa Esporte,Avai,0,2
+2018,Boa Esporte,Brasil de Pelotas,0,1
+2018,Boa Esporte,Coritiba,1,1
+2018,Boa Esporte,CRB,0,1
+2018,Boa Esporte,Criciuma,1,2
+2018,Boa Esporte,CSA,2,0
+2018,Boa Esporte,Figueirense,0,2
+2018,Boa Esporte,Fortaleza,0,2
+2018,Boa Esporte,Goias,1,0
+2018,Boa Esporte,Guarani,2,1
+2018,Boa Esporte,Juventude,1,2
+2018,Boa Esporte,Londrina,1,0
+2018,Boa Esporte,Oeste,0,0
+2018,Boa Esporte,Paysandu,1,1
+2018,Boa Esporte,Ponte Preta,2,1
+2018,Boa Esporte,Sampaio Corrêa,3,1
+2018,Boa Esporte,São Bento,2,2
+2018,Boa Esporte,Vila Nova,0,2
+2018,Brasil de Pelotas,Atletico GO,1,2
+2018,Brasil de Pelotas,Avai,1,1
+2018,Brasil de Pelotas,Boa Esporte,2,0
+2018,Brasil de Pelotas,Coritiba,0,1
+2018,Brasil de Pelotas,CRB,1,0
+2018,Brasil de Pelotas,Criciuma,1,0
+2018,Brasil de Pelotas,CSA,0,2
+2018,Brasil de Pelotas,Figueirense,1,0
+2018,Brasil de Pelotas,Fortaleza,0,1
+2018,Brasil de Pelotas,Goias,1,0
+2018,Brasil de Pelotas,Guarani,1,1
+2018,Brasil de Pelotas,Juventude,1,1
+2018,Brasil de Pelotas,Londrina,3,0
+2018,Brasil de Pelotas,Oeste,1,3
+2018,Brasil de Pelotas,Paysandu,0,0
+2018,Brasil de Pelotas,Ponte Preta,0,2
+2018,Brasil de Pelotas,Sampaio Corrêa,1,2
+2018,Brasil de Pelotas,São Bento,1,1
+2018,Brasil de Pelotas,Vila Nova,5,0
+2018,Coritiba,Atletico GO,1,0
+2018,Coritiba,Avai,1,0
+2018,Coritiba,Boa Esporte,2,1
+2018,Coritiba,Brasil de Pelotas,1,0
+2018,Coritiba,CRB,1,0
+2018,Coritiba,Criciuma,2,1
+2018,Coritiba,CSA,1,1
+2018,Coritiba,Figueirense,1,1
+2018,Coritiba,Fortaleza,1,0
+2018,Coritiba,Goias,1,0
+2018,Coritiba,Guarani,0,2
+2018,Coritiba,Juventude,2,1
+2018,Coritiba,Londrina,0,1
+2018,Coritiba,Oeste,0,2
+2018,Coritiba,Paysandu,2,0
+2018,Coritiba,Ponte Preta,0,0
+2018,Coritiba,Sampaio Corrêa,0,0
+2018,Coritiba,São Bento,2,2
+2018,Coritiba,Vila Nova,2,0
+2018,CRB,Atletico GO,3,1
+2018,CRB,Avai,0,4
+2018,CRB,Boa Esporte,2,1
+2018,CRB,Brasil de Pelotas,1,1
+2018,CRB,Coritiba,1,1
+2018,CRB,Criciuma,0,0
+2018,CRB,CSA,0,0
+2018,CRB,Figueirense,2,1
+2018,CRB,Fortaleza,2,1
+2018,CRB,Goias,2,0
+2018,CRB,Guarani,1,1
+2018,CRB,Juventude,2,0
+2018,CRB,Londrina,1,1
+2018,CRB,Oeste,0,1
+2018,CRB,Paysandu,1,1
+2018,CRB,Ponte Preta,2,0
+2018,CRB,Sampaio Corrêa,2,1
+2018,CRB,São Bento,1,0
+2018,CRB,Vila Nova,0,1
+2018,Criciuma,Atletico GO,1,1
+2018,Criciuma,Avai,3,2
+2018,Criciuma,Boa Esporte,1,1
+2018,Criciuma,Brasil de Pelotas,0,1
+2018,Criciuma,Coritiba,2,2
+2018,Criciuma,CRB,3,3
+2018,Criciuma,CSA,1,3
+2018,Criciuma,Figueirense,1,1
+2018,Criciuma,Fortaleza,2,0
+2018,Criciuma,Goias,2,2
+2018,Criciuma,Guarani,0,0
+2018,Criciuma,Juventude,0,0
+2018,Criciuma,Londrina,2,1
+2018,Criciuma,Oeste,0,0
+2018,Criciuma,Paysandu,4,1
+2018,Criciuma,Ponte Preta,0,1
+2018,Criciuma,Sampaio Corrêa,2,0
+2018,Criciuma,São Bento,1,0
+2018,Criciuma,Vila Nova,1,0
+2018,CSA,Atletico GO,0,0
+2018,CSA,Avai,0,1
+2018,CSA,Boa Esporte,1,0
+2018,CSA,Brasil de Pelotas,2,0
+2018,CSA,Coritiba,2,2
+2018,CSA,CRB,0,0
+2018,CSA,Criciuma,3,0
+2018,CSA,Figueirense,1,4
+2018,CSA,Fortaleza,0,0
+2018,CSA,Goias,2,1
+2018,CSA,Guarani,1,2
+2018,CSA,Juventude,1,0
+2018,CSA,Londrina,4,1
+2018,CSA,Oeste,5,1
+2018,CSA,Paysandu,1,0
+2018,CSA,Ponte Preta,1,2
+2018,CSA,Sampaio Corrêa,1,0
+2018,CSA,São Bento,1,0
+2018,CSA,Vila Nova,1,2
+2018,Figueirense,Atletico GO,2,2
+2018,Figueirense,Avai,0,1
+2018,Figueirense,Boa Esporte,2,0
+2018,Figueirense,Brasil de Pelotas,1,1
+2018,Figueirense,Coritiba,2,2
+2018,Figueirense,CRB,0,0
+2018,Figueirense,Criciuma,3,2
+2018,Figueirense,CSA,1,2
+2018,Figueirense,Fortaleza,1,3
+2018,Figueirense,Goias,1,2
+2018,Figueirense,Guarani,0,0
+2018,Figueirense,Juventude,2,1
+2018,Figueirense,Londrina,1,1
+2018,Figueirense,Oeste,1,2
+2018,Figueirense,Paysandu,2,3
+2018,Figueirense,Ponte Preta,0,2
+2018,Figueirense,Sampaio Corrêa,1,0
+2018,Figueirense,São Bento,2,2
+2018,Figueirense,Vila Nova,2,1
+2018,Fortaleza,Atletico GO,0,1
+2018,Fortaleza,Avai,1,1
+2018,Fortaleza,Boa Esporte,2,1
+2018,Fortaleza,Brasil de Pelotas,2,0
+2018,Fortaleza,Coritiba,2,1
+2018,Fortaleza,CRB,3,1
+2018,Fortaleza,Criciuma,2,0
+2018,Fortaleza,CSA,1,1
+2018,Fortaleza,Figueirense,2,2
+2018,Fortaleza,Goias,3,0
+2018,Fortaleza,Guarani,2,1
+2018,Fortaleza,Juventude,4,1
+2018,Fortaleza,Londrina,2,1
+2018,Fortaleza,Oeste,1,2
+2018,Fortaleza,Paysandu,1,0
+2018,Fortaleza,Ponte Preta,1,1
+2018,Fortaleza,Sampaio Corrêa,1,0
+2018,Fortaleza,São Bento,2,1
+2018,Fortaleza,Vila Nova,2,0
+2018,Goias,Atletico GO,2,1
+2018,Goias,Avai,0,3
+2018,Goias,Boa Esporte,1,2
+2018,Goias,Brasil de Pelotas,0,1
+2018,Goias,Coritiba,0,1
+2018,Goias,CRB,2,1
+2018,Goias,Criciuma,2,1
+2018,Goias,CSA,3,0
+2018,Goias,Figueirense,0,2
+2018,Goias,Fortaleza,3,1
+2018,Goias,Guarani,1,1
+2018,Goias,Juventude,1,1
+2018,Goias,Londrina,0,0
+2018,Goias,Oeste,1,0
+2018,Goias,Paysandu,2,1
+2018,Goias,Ponte Preta,2,2
+2018,Goias,Sampaio Corrêa,1,0
+2018,Goias,São Bento,2,1
+2018,Goias,Vila Nova,1,3
+2018,Guarani,Atletico GO,2,0
+2018,Guarani,Avai,1,2
+2018,Guarani,Boa Esporte,1,1
+2018,Guarani,Brasil de Pelotas,2,1
+2018,Guarani,Coritiba,2,1
+2018,Guarani,CRB,2,0
+2018,Guarani,Criciuma,1,0
+2018,Guarani,CSA,1,0
+2018,Guarani,Figueirense,2,3
+2018,Guarani,Fortaleza,2,3
+2018,Guarani,Goias,0,2
+2018,Guarani,Juventude,1,0
+2018,Guarani,Londrina,1,0
+2018,Guarani,Oeste,1,1
+2018,Guarani,Paysandu,0,2
+2018,Guarani,Ponte Preta,2,3
+2018,Guarani,Sampaio Corrêa,2,0
+2018,Guarani,São Bento,0,0
+2018,Guarani,Vila Nova,1,1
+2018,Juventude,Atletico GO,2,2
+2018,Juventude,Avai,1,3
+2018,Juventude,Boa Esporte,0,0
+2018,Juventude,Brasil de Pelotas,0,1
+2018,Juventude,Coritiba,1,1
+2018,Juventude,CRB,1,0
+2018,Juventude,Criciuma,0,1
+2018,Juventude,CSA,0,4
+2018,Juventude,Figueirense,0,0
+2018,Juventude,Fortaleza,0,3
+2018,Juventude,Goias,3,5
+2018,Juventude,Guarani,1,0
+2018,Juventude,Londrina,0,0
+2018,Juventude,Oeste,1,1
+2018,Juventude,Paysandu,1,1
+2018,Juventude,Ponte Preta,0,1
+2018,Juventude,Sampaio Corrêa,1,0
+2018,Juventude,São Bento,0,2
+2018,Juventude,Vila Nova,0,1
+2018,Londrina,Atletico GO,4,1
+2018,Londrina,Avai,1,2
+2018,Londrina,Boa Esporte,1,0
+2018,Londrina,Brasil de Pelotas,1,0
+2018,Londrina,Coritiba,3,2
+2018,Londrina,CRB,1,2
+2018,Londrina,Criciuma,4,2
+2018,Londrina,CSA,1,2
+2018,Londrina,Figueirense,2,0
+2018,Londrina,Fortaleza,1,1
+2018,Londrina,Goias,1,3
+2018,Londrina,Guarani,1,2
+2018,Londrina,Juventude,0,1
+2018,Londrina,Oeste,3,0
+2018,Londrina,Paysandu,2,1
+2018,Londrina,Ponte Preta,1,0
+2018,Londrina,Sampaio Corrêa,1,1
+2018,Londrina,São Bento,2,1
+2018,Londrina,Vila Nova,3,2
+2018,Oeste,Atletico GO,1,2
+2018,Oeste,Avai,1,0
+2018,Oeste,Boa Esporte,1,1
+2018,Oeste,Brasil de Pelotas,0,0
+2018,Oeste,Coritiba,1,1
+2018,Oeste,CRB,2,0
+2018,Oeste,Criciuma,2,2
+2018,Oeste,CSA,2,1
+2018,Oeste,Figueirense,0,0
+2018,Oeste,Fortaleza,0,0
+2018,Oeste,Goias,1,3
+2018,Oeste,Guarani,0,1
+2018,Oeste,Juventude,0,0
+2018,Oeste,Londrina,0,0
+2018,Oeste,Paysandu,2,2
+2018,Oeste,Ponte Preta,0,0
+2018,Oeste,Sampaio Corrêa,0,0
+2018,Oeste,São Bento,0,1
+2018,Oeste,Vila Nova,2,0
+2018,Paysandu,Atletico GO,2,5
+2018,Paysandu,Avai,2,1
+2018,Paysandu,Boa Esporte,2,0
+2018,Paysandu,Brasil de Pelotas,2,1
+2018,Paysandu,Coritiba,1,1
+2018,Paysandu,CRB,1,1
+2018,Paysandu,Criciuma,1,1
+2018,Paysandu,CSA,0,0
+2018,Paysandu,Figueirense,2,0
+2018,Paysandu,Fortaleza,0,1
+2018,Paysandu,Goias,2,3
+2018,Paysandu,Guarani,1,0
+2018,Paysandu,Juventude,3,3
+2018,Paysandu,Londrina,1,0
+2018,Paysandu,Oeste,4,3
+2018,Paysandu,Ponte Preta,0,4
+2018,Paysandu,Sampaio Corrêa,0,1
+2018,Paysandu,São Bento,1,1
+2018,Paysandu,Vila Nova,1,2
+2018,Ponte Preta,Atletico GO,1,3
+2018,Ponte Preta,Avai,2,2
+2018,Ponte Preta,Boa Esporte,1,0
+2018,Ponte Preta,Brasil de Pelotas,0,1
+2018,Ponte Preta,Coritiba,2,0
+2018,Ponte Preta,CRB,1,0
+2018,Ponte Preta,Criciuma,3,1
+2018,Ponte Preta,CSA,1,1
+2018,Ponte Preta,Figueirense,2,1
+2018,Ponte Preta,Fortaleza,2,0
+2018,Ponte Preta,Goias,2,1
+2018,Ponte Preta,Guarani,0,0
+2018,Ponte Preta,Juventude,0,1
+2018,Ponte Preta,Londrina,0,1
+2018,Ponte Preta,Oeste,1,1
+2018,Ponte Preta,Paysandu,0,1
+2018,Ponte Preta,Sampaio Corrêa,0,0
+2018,Ponte Preta,São Bento,2,1
+2018,Ponte Preta,Vila Nova,1,1
+2018,Sampaio Corrêa,Atletico GO,2,3
+2018,Sampaio Corrêa,Avai,1,1
+2018,Sampaio Corrêa,Boa Esporte,1,0
+2018,Sampaio Corrêa,Brasil de Pelotas,1,2
+2018,Sampaio Corrêa,Coritiba,2,0
+2018,Sampaio Corrêa,CRB,2,3
+2018,Sampaio Corrêa,Criciuma,0,1
+2018,Sampaio Corrêa,CSA,2,3
+2018,Sampaio Corrêa,Figueirense,1,0
+2018,Sampaio Corrêa,Fortaleza,1,0
+2018,Sampaio Corrêa,Goias,1,3
+2018,Sampaio Corrêa,Guarani,0,2
+2018,Sampaio Corrêa,Juventude,0,0
+2018,Sampaio Corrêa,Londrina,1,2
+2018,Sampaio Corrêa,Oeste,2,0
+2018,Sampaio Corrêa,Paysandu,1,1
+2018,Sampaio Corrêa,Ponte Preta,1,0
+2018,Sampaio Corrêa,São Bento,2,1
+2018,Sampaio Corrêa,Vila Nova,0,0
+2018,São Bento,Atletico GO,2,1
+2018,São Bento,Avai,0,1
+2018,São Bento,Boa Esporte,0,0
+2018,São Bento,Brasil de Pelotas,1,1
+2018,São Bento,Coritiba,5,2
+2018,São Bento,CRB,1,0
+2018,São Bento,Criciuma,0,0
+2018,São Bento,CSA,2,1
+2018,São Bento,Figueirense,1,1
+2018,São Bento,Fortaleza,2,1
+2018,São Bento,Goias,1,1
+2018,São Bento,Guarani,1,0
+2018,São Bento,Juventude,2,2
+2018,São Bento,Londrina,0,1
+2018,São Bento,Oeste,1,0
+2018,São Bento,Paysandu,1,0
+2018,São Bento,Ponte Preta,0,2
+2018,São Bento,Sampaio Corrêa,2,1
+2018,São Bento,Vila Nova,2,2
+2018,Vila Nova,Atletico GO,0,0
+2018,Vila Nova,Avai,1,0
+2018,Vila Nova,Boa Esporte,2,0
+2018,Vila Nova,Brasil de Pelotas,0,0
+2018,Vila Nova,Coritiba,2,1
+2018,Vila Nova,CRB,0,0
+2018,Vila Nova,Criciuma,2,2
+2018,Vila Nova,CSA,0,1
+2018,Vila Nova,Figueirense,3,1
+2018,Vila Nova,Fortaleza,0,0
+2018,Vila Nova,Goias,3,0
+2018,Vila Nova,Guarani,1,1
+2018,Vila Nova,Juventude,1,0
+2018,Vila Nova,Londrina,1,1
+2018,Vila Nova,Oeste,1,1
+2018,Vila Nova,Paysandu,0,0
+2018,Vila Nova,Ponte Preta,0,0
+2018,Vila Nova,Sampaio Corrêa,3,1
+2018,Vila Nova,São Bento,1,0
+2019,America MG,Atletico GO,0,1
+2019,America MG,Botafogo-SP,0,1
+2019,America MG,Bragantino,2,0
+2019,America MG,Brasil de Pelotas,2,0
+2019,America MG,Coritiba,1,1
+2019,America MG,CRB,1,0
+2019,America MG,Criciuma,2,1
+2019,America MG,Cuiaba,2,1
+2019,America MG,Figueirense,0,4
+2019,America MG,Guarani,3,2
+2019,America MG,Londrina,4,3
+2019,America MG,Oeste,0,0
+2019,America MG,Operário Ferroviário,0,0
+2019,America MG,Parana,0,2
+2019,America MG,Ponte Preta,0,0
+2019,America MG,São Bento,1,2
+2019,America MG,Sport Recife,1,2
+2019,America MG,Vila Nova,2,0
+2019,America MG,Vitoria,2,1
+2019,Atletico GO,America MG,2,2
+2019,Atletico GO,Botafogo-SP,1,2
+2019,Atletico GO,Bragantino,1,1
+2019,Atletico GO,Brasil de Pelotas,0,0
+2019,Atletico GO,Coritiba,1,1
+2019,Atletico GO,CRB,0,1
+2019,Atletico GO,Criciuma,3,1
+2019,Atletico GO,Cuiaba,1,1
+2019,Atletico GO,Figueirense,2,0
+2019,Atletico GO,Guarani,1,0
+2019,Atletico GO,Londrina,2,1
+2019,Atletico GO,Oeste,2,0
+2019,Atletico GO,Operário Ferroviário,4,2
+2019,Atletico GO,Parana,1,0
+2019,Atletico GO,Ponte Preta,0,0
+2019,Atletico GO,São Bento,1,0
+2019,Atletico GO,Sport Recife,0,0
+2019,Atletico GO,Vila Nova,2,0
+2019,Atletico GO,Vitoria,1,1
+2019,Botafogo-SP,America MG,0,0
+2019,Botafogo-SP,Atletico GO,0,0
+2019,Botafogo-SP,Bragantino,2,3
+2019,Botafogo-SP,Brasil de Pelotas,2,3
+2019,Botafogo-SP,Coritiba,0,1
+2019,Botafogo-SP,CRB,0,2
+2019,Botafogo-SP,Criciuma,1,0
+2019,Botafogo-SP,Cuiaba,0,0
+2019,Botafogo-SP,Figueirense,0,0
+2019,Botafogo-SP,Guarani,0,0
+2019,Botafogo-SP,Londrina,2,1
+2019,Botafogo-SP,Oeste,3,2
+2019,Botafogo-SP,Operário Ferroviário,1,1
+2019,Botafogo-SP,Parana,0,1
+2019,Botafogo-SP,Ponte Preta,4,1
+2019,Botafogo-SP,São Bento,1,0
+2019,Botafogo-SP,Sport Recife,0,2
+2019,Botafogo-SP,Vila Nova,0,1
+2019,Botafogo-SP,Vitoria,3,1
+2019,Bragantino,America MG,2,0
+2019,Bragantino,Atletico GO,3,0
+2019,Bragantino,Botafogo-SP,0,0
+2019,Bragantino,Brasil de Pelotas,2,1
+2019,Bragantino,Coritiba,1,1
+2019,Bragantino,CRB,2,0
+2019,Bragantino,Criciuma,1,1
+2019,Bragantino,Cuiaba,2,2
+2019,Bragantino,Figueirense,2,0
+2019,Bragantino,Guarani,3,1
+2019,Bragantino,Londrina,4,1
+2019,Bragantino,Oeste,2,2
+2019,Bragantino,Operário Ferroviário,4,0
+2019,Bragantino,Parana,2,0
+2019,Bragantino,Ponte Preta,2,1
+2019,Bragantino,São Bento,2,0
+2019,Bragantino,Sport Recife,1,1
+2019,Bragantino,Vila Nova,3,1
+2019,Bragantino,Vitoria,2,0
+2019,Brasil de Pelotas,America MG,2,1
+2019,Brasil de Pelotas,Atletico GO,2,2
+2019,Brasil de Pelotas,Botafogo-SP,1,0
+2019,Brasil de Pelotas,Bragantino,0,1
+2019,Brasil de Pelotas,Coritiba,0,2
+2019,Brasil de Pelotas,CRB,0,2
+2019,Brasil de Pelotas,Criciuma,0,1
+2019,Brasil de Pelotas,Cuiaba,0,0
+2019,Brasil de Pelotas,Figueirense,2,2
+2019,Brasil de Pelotas,Guarani,0,0
+2019,Brasil de Pelotas,Londrina,1,0
+2019,Brasil de Pelotas,Oeste,2,2
+2019,Brasil de Pelotas,Operário Ferroviário,1,0
+2019,Brasil de Pelotas,Parana,0,1
+2019,Brasil de Pelotas,Ponte Preta,1,0
+2019,Brasil de Pelotas,São Bento,2,1
+2019,Brasil de Pelotas,Sport Recife,0,0
+2019,Brasil de Pelotas,Vila Nova,0,2
+2019,Brasil de Pelotas,Vitoria,1,0
+2019,Coritiba,America MG,2,1
+2019,Coritiba,Atletico GO,1,2
+2019,Coritiba,Botafogo-SP,3,2
+2019,Coritiba,Bragantino,1,0
+2019,Coritiba,Brasil de Pelotas,2,0
+2019,Coritiba,CRB,0,2
+2019,Coritiba,Criciuma,1,0
+2019,Coritiba,Cuiaba,2,1
+2019,Coritiba,Figueirense,2,0
+2019,Coritiba,Guarani,1,0
+2019,Coritiba,Londrina,0,0
+2019,Coritiba,Oeste,1,0
+2019,Coritiba,Operário Ferroviário,0,0
+2019,Coritiba,Parana,2,3
+2019,Coritiba,Ponte Preta,2,0
+2019,Coritiba,São Bento,2,1
+2019,Coritiba,Sport Recife,0,0
+2019,Coritiba,Vila Nova,2,0
+2019,Coritiba,Vitoria,1,1
+2019,CRB,America MG,1,3
+2019,CRB,Atletico GO,2,1
+2019,CRB,Botafogo-SP,1,0
+2019,CRB,Bragantino,0,3
+2019,CRB,Brasil de Pelotas,3,1
+2019,CRB,Coritiba,1,0
+2019,CRB,Criciuma,2,0
+2019,CRB,Cuiaba,0,1
+2019,CRB,Figueirense,0,0
+2019,CRB,Guarani,2,1
+2019,CRB,Londrina,1,2
+2019,CRB,Oeste,2,2
+2019,CRB,Operário Ferroviário,0,0
+2019,CRB,Parana,1,2
+2019,CRB,Ponte Preta,2,0
+2019,CRB,São Bento,1,1
+2019,CRB,Sport Recife,1,1
+2019,CRB,Vila Nova,1,1
+2019,CRB,Vitoria,0,1
+2019,Criciuma,America MG,0,0
+2019,Criciuma,Atletico GO,0,1
+2019,Criciuma,Botafogo-SP,2,0
+2019,Criciuma,Bragantino,0,2
+2019,Criciuma,Brasil de Pelotas,2,2
+2019,Criciuma,Coritiba,2,1
+2019,Criciuma,CRB,0,1
+2019,Criciuma,Cuiaba,0,1
+2019,Criciuma,Figueirense,1,1
+2019,Criciuma,Guarani,1,0
+2019,Criciuma,Londrina,2,0
+2019,Criciuma,Oeste,3,1
+2019,Criciuma,Operário Ferroviário,1,2
+2019,Criciuma,Parana,1,1
+2019,Criciuma,Ponte Preta,0,0
+2019,Criciuma,São Bento,1,1
+2019,Criciuma,Sport Recife,1,0
+2019,Criciuma,Vila Nova,1,1
+2019,Criciuma,Vitoria,1,1
+2019,Cuiaba,America MG,0,2
+2019,Cuiaba,Atletico GO,0,1
+2019,Cuiaba,Botafogo-SP,2,0
+2019,Cuiaba,Bragantino,2,0
+2019,Cuiaba,Brasil de Pelotas,1,1
+2019,Cuiaba,Coritiba,3,3
+2019,Cuiaba,CRB,5,1
+2019,Cuiaba,Criciuma,0,0
+2019,Cuiaba,Figueirense,3,0
+2019,Cuiaba,Guarani,2,1
+2019,Cuiaba,Londrina,0,1
+2019,Cuiaba,Oeste,2,0
+2019,Cuiaba,Operário Ferroviário,2,1
+2019,Cuiaba,Parana,1,1
+2019,Cuiaba,Ponte Preta,1,3
+2019,Cuiaba,São Bento,3,2
+2019,Cuiaba,Sport Recife,1,1
+2019,Cuiaba,Vila Nova,1,2
+2019,Cuiaba,Vitoria,1,3
+2019,Figueirense,America MG,2,1
+2019,Figueirense,Atletico GO,1,0
+2019,Figueirense,Botafogo-SP,2,1
+2019,Figueirense,Bragantino,0,3
+2019,Figueirense,Brasil de Pelotas,1,0
+2019,Figueirense,Coritiba,1,1
+2019,Figueirense,CRB,2,2
+2019,Figueirense,Criciuma,2,2
+2019,Figueirense,Cuiaba,0,0
+2019,Figueirense,Guarani,0,1
+2019,Figueirense,Londrina,1,1
+2019,Figueirense,Oeste,1,2
+2019,Figueirense,Operário Ferroviário,1,1
+2019,Figueirense,Parana,0,1
+2019,Figueirense,Ponte Preta,0,1
+2019,Figueirense,São Bento,2,2
+2019,Figueirense,Sport Recife,1,2
+2019,Figueirense,Vila Nova,0,0
+2019,Figueirense,Vitoria,1,1
+2019,Guarani,America MG,0,1
+2019,Guarani,Atletico GO,2,0
+2019,Guarani,Botafogo-SP,0,2
+2019,Guarani,Bragantino,1,0
+2019,Guarani,Brasil de Pelotas,1,2
+2019,Guarani,Coritiba,0,1
+2019,Guarani,CRB,1,0
+2019,Guarani,Criciuma,1,0
+2019,Guarani,Cuiaba,0,1
+2019,Guarani,Figueirense,0,0
+2019,Guarani,Londrina,1,0
+2019,Guarani,Oeste,2,3
+2019,Guarani,Operário Ferroviário,1,0
+2019,Guarani,Parana,1,0
+2019,Guarani,Ponte Preta,0,0
+2019,Guarani,São Bento,2,1
+2019,Guarani,Sport Recife,1,0
+2019,Guarani,Vila Nova,0,2
+2019,Guarani,Vitoria,3,2
+2019,Londrina,America MG,0,1
+2019,Londrina,Atletico GO,1,1
+2019,Londrina,Botafogo-SP,1,1
+2019,Londrina,Bragantino,1,0
+2019,Londrina,Brasil de Pelotas,1,0
+2019,Londrina,Coritiba,2,1
+2019,Londrina,CRB,0,1
+2019,Londrina,Criciuma,1,1
+2019,Londrina,Cuiaba,1,0
+2019,Londrina,Figueirense,0,0
+2019,Londrina,Guarani,2,0
+2019,Londrina,Oeste,0,2
+2019,Londrina,Operário Ferroviário,1,2
+2019,Londrina,Parana,3,0
+2019,Londrina,Ponte Preta,1,3
+2019,Londrina,São Bento,2,4
+2019,Londrina,Sport Recife,1,2
+2019,Londrina,Vila Nova,0,1
+2019,Londrina,Vitoria,3,1
+2019,Oeste,America MG,0,1
+2019,Oeste,Atletico GO,0,4
+2019,Oeste,Botafogo-SP,0,2
+2019,Oeste,Bragantino,0,0
+2019,Oeste,Brasil de Pelotas,1,1
+2019,Oeste,Coritiba,0,2
+2019,Oeste,CRB,3,3
+2019,Oeste,Criciuma,1,2
+2019,Oeste,Cuiaba,1,1
+2019,Oeste,Figueirense,0,0
+2019,Oeste,Guarani,2,0
+2019,Oeste,Londrina,1,0
+2019,Oeste,Operário Ferroviário,3,0
+2019,Oeste,Parana,1,1
+2019,Oeste,Ponte Preta,1,1
+2019,Oeste,São Bento,2,1
+2019,Oeste,Sport Recife,0,0
+2019,Oeste,Vila Nova,1,1
+2019,Oeste,Vitoria,3,0
+2019,Operário Ferroviário,America MG,1,0
+2019,Operário Ferroviário,Atletico GO,1,1
+2019,Operário Ferroviário,Botafogo-SP,0,2
+2019,Operário Ferroviário,Bragantino,0,2
+2019,Operário Ferroviário,Brasil de Pelotas,1,2
+2019,Operário Ferroviário,Coritiba,1,1
+2019,Operário Ferroviário,CRB,2,1
+2019,Operário Ferroviário,Criciuma,1,0
+2019,Operário Ferroviário,Cuiaba,2,1
+2019,Operário Ferroviário,Figueirense,1,0
+2019,Operário Ferroviário,Guarani,1,0
+2019,Operário Ferroviário,Londrina,2,0
+2019,Operário Ferroviário,Oeste,0,0
+2019,Operário Ferroviário,Parana,0,1
+2019,Operário Ferroviário,Ponte Preta,2,1
+2019,Operário Ferroviário,São Bento,2,1
+2019,Operário Ferroviário,Sport Recife,2,1
+2019,Operário Ferroviário,Vila Nova,1,0
+2019,Operário Ferroviário,Vitoria,1,2
+2019,Parana,America MG,0,0
+2019,Parana,Atletico GO,0,0
+2019,Parana,Botafogo-SP,3,3
+2019,Parana,Bragantino,2,1
+2019,Parana,Brasil de Pelotas,1,0
+2019,Parana,Coritiba,2,0
+2019,Parana,CRB,1,0
+2019,Parana,Criciuma,0,0
+2019,Parana,Cuiaba,0,0
+2019,Parana,Figueirense,0,1
+2019,Parana,Guarani,0,0
+2019,Parana,Londrina,1,0
+2019,Parana,Oeste,0,0
+2019,Parana,Operário Ferroviário,1,0
+2019,Parana,Ponte Preta,1,1
+2019,Parana,São Bento,2,1
+2019,Parana,Sport Recife,0,1
+2019,Parana,Vila Nova,1,1
+2019,Parana,Vitoria,0,0
+2019,Ponte Preta,America MG,0,1
+2019,Ponte Preta,Atletico GO,0,0
+2019,Ponte Preta,Botafogo-SP,0,0
+2019,Ponte Preta,Bragantino,1,1
+2019,Ponte Preta,Brasil de Pelotas,4,0
+2019,Ponte Preta,Coritiba,1,0
+2019,Ponte Preta,CRB,0,1
+2019,Ponte Preta,Criciuma,1,1
+2019,Ponte Preta,Cuiaba,3,0
+2019,Ponte Preta,Figueirense,1,3
+2019,Ponte Preta,Guarani,1,0
+2019,Ponte Preta,Londrina,3,1
+2019,Ponte Preta,Oeste,3,2
+2019,Ponte Preta,Operário Ferroviário,1,0
+2019,Ponte Preta,Parana,4,2
+2019,Ponte Preta,São Bento,1,1
+2019,Ponte Preta,Sport Recife,2,2
+2019,Ponte Preta,Vila Nova,0,1
+2019,Ponte Preta,Vitoria,1,2
+2019,São Bento,America MG,0,2
+2019,São Bento,Atletico GO,1,3
+2019,São Bento,Botafogo-SP,0,1
+2019,São Bento,Bragantino,0,3
+2019,São Bento,Brasil de Pelotas,3,1
+2019,São Bento,Coritiba,1,2
+2019,São Bento,CRB,1,2
+2019,São Bento,Criciuma,1,0
+2019,São Bento,Cuiaba,1,2
+2019,São Bento,Figueirense,0,0
+2019,São Bento,Guarani,1,1
+2019,São Bento,Londrina,4,1
+2019,São Bento,Oeste,1,0
+2019,São Bento,Operário Ferroviário,1,1
+2019,São Bento,Parana,2,1
+2019,São Bento,Ponte Preta,0,0
+2019,São Bento,Sport Recife,2,2
+2019,São Bento,Vila Nova,3,1
+2019,São Bento,Vitoria,2,0
+2019,Sport Recife,America MG,0,2
+2019,Sport Recife,Atletico GO,1,1
+2019,Sport Recife,Botafogo-SP,3,0
+2019,Sport Recife,Bragantino,2,1
+2019,Sport Recife,Brasil de Pelotas,0,0
+2019,Sport Recife,Coritiba,1,1
+2019,Sport Recife,CRB,1,0
+2019,Sport Recife,Criciuma,1,0
+2019,Sport Recife,Cuiaba,2,0
+2019,Sport Recife,Figueirense,0,0
+2019,Sport Recife,Guarani,1,1
+2019,Sport Recife,Londrina,3,2
+2019,Sport Recife,Oeste,1,1
+2019,Sport Recife,Operário Ferroviário,3,1
+2019,Sport Recife,Parana,2,1
+2019,Sport Recife,Ponte Preta,2,1
+2019,Sport Recife,São Bento,2,0
+2019,Sport Recife,Vila Nova,0,0
+2019,Sport Recife,Vitoria,3,1
+2019,Vila Nova,America MG,1,1
+2019,Vila Nova,Atletico GO,1,1
+2019,Vila Nova,Botafogo-SP,0,2
+2019,Vila Nova,Bragantino,0,1
+2019,Vila Nova,Brasil de Pelotas,0,2
+2019,Vila Nova,Coritiba,2,2
+2019,Vila Nova,CRB,2,2
+2019,Vila Nova,Criciuma,1,1
+2019,Vila Nova,Cuiaba,0,0
+2019,Vila Nova,Figueirense,0,0
+2019,Vila Nova,Guarani,1,1
+2019,Vila Nova,Londrina,0,1
+2019,Vila Nova,Oeste,1,1
+2019,Vila Nova,Operário Ferroviário,0,0
+2019,Vila Nova,Parana,1,1
+2019,Vila Nova,Ponte Preta,0,0
+2019,Vila Nova,São Bento,1,0
+2019,Vila Nova,Sport Recife,0,2
+2019,Vila Nova,Vitoria,0,2
+2019,Vitoria,America MG,0,0
+2019,Vitoria,Atletico GO,0,0
+2019,Vitoria,Botafogo-SP,0,0
+2019,Vitoria,Bragantino,0,2
+2019,Vitoria,Brasil de Pelotas,3,0
+2019,Vitoria,Coritiba,1,2
+2019,Vitoria,CRB,2,2
+2019,Vitoria,Criciuma,2,0
+2019,Vitoria,Cuiaba,0,1
+2019,Vitoria,Figueirense,2,2
+2019,Vitoria,Guarani,0,1
+2019,Vitoria,Londrina,0,1
+2019,Vitoria,Oeste,3,1
+2019,Vitoria,Operário Ferroviário,0,0
+2019,Vitoria,Parana,2,0
+2019,Vitoria,Ponte Preta,2,1
+2019,Vitoria,São Bento,1,3
+2019,Vitoria,Sport Recife,2,2
+2019,Vitoria,Vila Nova,2,1
+2020,America MG,Avai,2,1
+2020,America MG,Botafogo-SP,1,1
+2020,America MG,Brasil de Pelotas,3,1
+2020,America MG,Chapecoense-SC,2,2
+2020,America MG,Confiança,2,1
+2020,America MG,CRB,1,0
+2020,America MG,Cruzeiro,1,2
+2020,America MG,CSA,2,1
+2020,America MG,Cuiaba,0,1
+2020,America MG,Figueirense,0,1
+2020,America MG,Guarani,0,0
+2020,America MG,Juventude,2,1
+2020,America MG,Nautico,2,0
+2020,America MG,Oeste,2,1
+2020,America MG,Operário Ferroviário,1,1
+2020,America MG,Parana,1,0
+2020,America MG,Ponte Preta,1,1
+2020,America MG,Sampaio Corrêa,2,1
+2020,America MG,Vitoria,4,0
+2020,Avai,America MG,1,0
+2020,Avai,Botafogo-SP,0,1
+2020,Avai,Brasil de Pelotas,2,1
+2020,Avai,Chapecoense-SC,0,2
+2020,Avai,Confiança,1,0
+2020,Avai,CRB,0,1
+2020,Avai,Cruzeiro,1,1
+2020,Avai,CSA,1,1
+2020,Avai,Cuiaba,0,2
+2020,Avai,Figueirense,1,0
+2020,Avai,Guarani,2,1
+2020,Avai,Juventude,5,2
+2020,Avai,Nautico,3,1
+2020,Avai,Oeste,0,3
+2020,Avai,Operário Ferroviário,2,0
+2020,Avai,Parana,2,1
+2020,Avai,Ponte Preta,0,1
+2020,Avai,Sampaio Corrêa,2,5
+2020,Avai,Vitoria,2,2
+2020,Botafogo-SP,America MG,1,2
+2020,Botafogo-SP,Avai,0,1
+2020,Botafogo-SP,Brasil de Pelotas,0,1
+2020,Botafogo-SP,Chapecoense-SC,3,0
+2020,Botafogo-SP,Confiança,2,0
+2020,Botafogo-SP,CRB,1,2
+2020,Botafogo-SP,Cruzeiro,0,1
+2020,Botafogo-SP,CSA,1,3
+2020,Botafogo-SP,Cuiaba,1,1
+2020,Botafogo-SP,Figueirense,0,1
+2020,Botafogo-SP,Guarani,0,1
+2020,Botafogo-SP,Juventude,1,1
+2020,Botafogo-SP,Nautico,1,1
+2020,Botafogo-SP,Oeste,1,1
+2020,Botafogo-SP,Operário Ferroviário,0,1
+2020,Botafogo-SP,Parana,1,0
+2020,Botafogo-SP,Ponte Preta,2,1
+2020,Botafogo-SP,Sampaio Corrêa,2,1
+2020,Botafogo-SP,Vitoria,2,1
+2020,Brasil de Pelotas,America MG,0,0
+2020,Brasil de Pelotas,Avai,0,1
+2020,Brasil de Pelotas,Botafogo-SP,0,0
+2020,Brasil de Pelotas,Chapecoense-SC,0,1
+2020,Brasil de Pelotas,Confiança,1,0
+2020,Brasil de Pelotas,CRB,2,1
+2020,Brasil de Pelotas,Cruzeiro,1,0
+2020,Brasil de Pelotas,CSA,1,1
+2020,Brasil de Pelotas,Cuiaba,3,0
+2020,Brasil de Pelotas,Figueirense,0,0
+2020,Brasil de Pelotas,Guarani,3,1
+2020,Brasil de Pelotas,Juventude,2,1
+2020,Brasil de Pelotas,Nautico,2,1
+2020,Brasil de Pelotas,Oeste,1,1
+2020,Brasil de Pelotas,Operário Ferroviário,0,0
+2020,Brasil de Pelotas,Parana,1,1
+2020,Brasil de Pelotas,Ponte Preta,1,1
+2020,Brasil de Pelotas,Sampaio Corrêa,0,0
+2020,Brasil de Pelotas,Vitoria,0,1
+2020,Chapecoense-SC,America MG,0,0
+2020,Chapecoense-SC,Avai,1,0
+2020,Chapecoense-SC,Botafogo-SP,1,0
+2020,Chapecoense-SC,Brasil de Pelotas,0,0
+2020,Chapecoense-SC,Confiança,3,1
+2020,Chapecoense-SC,CRB,3,2
+2020,Chapecoense-SC,Cruzeiro,0,1
+2020,Chapecoense-SC,CSA,0,0
+2020,Chapecoense-SC,Cuiaba,1,0
+2020,Chapecoense-SC,Figueirense,2,1
+2020,Chapecoense-SC,Guarani,2,0
+2020,Chapecoense-SC,Juventude,1,0
+2020,Chapecoense-SC,Nautico,0,0
+2020,Chapecoense-SC,Oeste,0,0
+2020,Chapecoense-SC,Operário Ferroviário,1,0
+2020,Chapecoense-SC,Parana,2,0
+2020,Chapecoense-SC,Ponte Preta,1,0
+2020,Chapecoense-SC,Sampaio Corrêa,1,0
+2020,Chapecoense-SC,Vitoria,1,1
+2020,Confiança,America MG,0,0
+2020,Confiança,Avai,2,2
+2020,Confiança,Botafogo-SP,1,0
+2020,Confiança,Brasil de Pelotas,1,1
+2020,Confiança,Chapecoense-SC,0,2
+2020,Confiança,CRB,1,0
+2020,Confiança,Cruzeiro,1,1
+2020,Confiança,CSA,1,5
+2020,Confiança,Cuiaba,2,0
+2020,Confiança,Figueirense,1,1
+2020,Confiança,Guarani,1,0
+2020,Confiança,Juventude,0,1
+2020,Confiança,Nautico,2,0
+2020,Confiança,Oeste,3,1
+2020,Confiança,Operário Ferroviário,1,2
+2020,Confiança,Parana,2,2
+2020,Confiança,Ponte Preta,1,2
+2020,Confiança,Sampaio Corrêa,0,1
+2020,Confiança,Vitoria,1,0
+2020,CRB,America MG,0,0
+2020,CRB,Avai,3,1
+2020,CRB,Botafogo-SP,1,0
+2020,CRB,Brasil de Pelotas,1,0
+2020,CRB,Chapecoense-SC,0,1
+2020,CRB,Confiança,2,0
+2020,CRB,Cruzeiro,0,0
+2020,CRB,CSA,0,0
+2020,CRB,Cuiaba,4,1
+2020,CRB,Figueirense,5,1
+2020,CRB,Guarani,2,0
+2020,CRB,Juventude,0,1
+2020,CRB,Nautico,2,1
+2020,CRB,Oeste,1,0
+2020,CRB,Operário Ferroviário,4,1
+2020,CRB,Parana,0,2
+2020,CRB,Ponte Preta,1,0
+2020,CRB,Sampaio Corrêa,2,2
+2020,CRB,Vitoria,2,2
+2020,Cruzeiro,America MG,1,2
+2020,Cruzeiro,Avai,0,1
+2020,Cruzeiro,Botafogo-SP,2,1
+2020,Cruzeiro,Brasil de Pelotas,4,1
+2020,Cruzeiro,Chapecoense-SC,0,1
+2020,Cruzeiro,Confiança,1,2
+2020,Cruzeiro,CRB,1,1
+2020,Cruzeiro,CSA,1,1
+2020,Cruzeiro,Cuiaba,0,0
+2020,Cruzeiro,Figueirense,1,1
+2020,Cruzeiro,Guarani,3,3
+2020,Cruzeiro,Juventude,0,0
+2020,Cruzeiro,Nautico,0,0
+2020,Cruzeiro,Oeste,0,1
+2020,Cruzeiro,Operário Ferroviário,2,1
+2020,Cruzeiro,Parana,2,0
+2020,Cruzeiro,Ponte Preta,3,0
+2020,Cruzeiro,Sampaio Corrêa,1,2
+2020,Cruzeiro,Vitoria,1,0
+2020,CSA,America MG,0,1
+2020,CSA,Avai,1,1
+2020,CSA,Botafogo-SP,1,0
+2020,CSA,Brasil de Pelotas,1,1
+2020,CSA,Chapecoense-SC,0,1
+2020,CSA,Confiança,1,1
+2020,CSA,CRB,0,2
+2020,CSA,Cruzeiro,3,1
+2020,CSA,Cuiaba,1,2
+2020,CSA,Figueirense,3,0
+2020,CSA,Guarani,1,0
+2020,CSA,Juventude,3,2
+2020,CSA,Nautico,3,1
+2020,CSA,Oeste,2,1
+2020,CSA,Operário Ferroviário,1,0
+2020,CSA,Parana,4,0
+2020,CSA,Ponte Preta,2,1
+2020,CSA,Sampaio Corrêa,2,1
+2020,CSA,Vitoria,3,0
+2020,Cuiaba,America MG,0,0
+2020,Cuiaba,Avai,2,1
+2020,Cuiaba,Botafogo-SP,2,0
+2020,Cuiaba,Brasil de Pelotas,0,0
+2020,Cuiaba,Chapecoense-SC,2,1
+2020,Cuiaba,Confiança,1,0
+2020,Cuiaba,CRB,3,0
+2020,Cuiaba,Cruzeiro,1,0
+2020,Cuiaba,CSA,0,1
+2020,Cuiaba,Figueirense,0,0
+2020,Cuiaba,Guarani,4,0
+2020,Cuiaba,Juventude,1,0
+2020,Cuiaba,Nautico,1,0
+2020,Cuiaba,Oeste,3,0
+2020,Cuiaba,Operário Ferroviário,2,0
+2020,Cuiaba,Parana,3,3
+2020,Cuiaba,Ponte Preta,2,1
+2020,Cuiaba,Sampaio Corrêa,1,3
+2020,Cuiaba,Vitoria,3,3
+2020,Figueirense,America MG,1,2
+2020,Figueirense,Avai,2,0
+2020,Figueirense,Botafogo-SP,0,0
+2020,Figueirense,Brasil de Pelotas,3,0
+2020,Figueirense,Chapecoense-SC,0,0
+2020,Figueirense,Confiança,0,0
+2020,Figueirense,CRB,2,0
+2020,Figueirense,Cruzeiro,0,1
+2020,Figueirense,CSA,0,0
+2020,Figueirense,Cuiaba,1,0
+2020,Figueirense,Guarani,2,2
+2020,Figueirense,Juventude,1,1
+2020,Figueirense,Nautico,2,0
+2020,Figueirense,Oeste,4,1
+2020,Figueirense,Operário Ferroviário,0,1
+2020,Figueirense,Parana,0,1
+2020,Figueirense,Ponte Preta,2,7
+2020,Figueirense,Sampaio Corrêa,1,2
+2020,Figueirense,Vitoria,0,0
+2020,Guarani,America MG,0,1
+2020,Guarani,Avai,2,1
+2020,Guarani,Botafogo-SP,2,1
+2020,Guarani,Brasil de Pelotas,0,0
+2020,Guarani,Chapecoense-SC,2,0
+2020,Guarani,Confiança,1,0
+2020,Guarani,CRB,3,1
+2020,Guarani,Cruzeiro,2,3
+2020,Guarani,CSA,2,1
+2020,Guarani,Cuiaba,1,0
+2020,Guarani,Figueirense,2,2
+2020,Guarani,Juventude,0,1
+2020,Guarani,Nautico,1,2
+2020,Guarani,Oeste,1,1
+2020,Guarani,Operário Ferroviário,3,0
+2020,Guarani,Parana,1,2
+2020,Guarani,Ponte Preta,1,1
+2020,Guarani,Sampaio Corrêa,1,1
+2020,Guarani,Vitoria,1,2
+2020,Juventude,America MG,0,0
+2020,Juventude,Avai,3,0
+2020,Juventude,Botafogo-SP,0,0
+2020,Juventude,Brasil de Pelotas,1,2
+2020,Juventude,Chapecoense-SC,1,1
+2020,Juventude,Confiança,3,1
+2020,Juventude,CRB,2,1
+2020,Juventude,Cruzeiro,1,0
+2020,Juventude,CSA,1,0
+2020,Juventude,Cuiaba,1,1
+2020,Juventude,Figueirense,2,1
+2020,Juventude,Guarani,1,0
+2020,Juventude,Nautico,1,0
+2020,Juventude,Oeste,2,2
+2020,Juventude,Operário Ferroviário,1,0
+2020,Juventude,Parana,5,0
+2020,Juventude,Ponte Preta,2,1
+2020,Juventude,Sampaio Corrêa,2,3
+2020,Juventude,Vitoria,1,1
+2020,Nautico,America MG,0,0
+2020,Nautico,Avai,2,2
+2020,Nautico,Botafogo-SP,3,1
+2020,Nautico,Brasil de Pelotas,1,0
+2020,Nautico,Chapecoense-SC,1,1
+2020,Nautico,Confiança,0,1
+2020,Nautico,CRB,1,1
+2020,Nautico,Cruzeiro,1,1
+2020,Nautico,CSA,1,1
+2020,Nautico,Cuiaba,2,0
+2020,Nautico,Figueirense,1,0
+2020,Nautico,Guarani,2,0
+2020,Nautico,Juventude,3,3
+2020,Nautico,Oeste,4,1
+2020,Nautico,Operário Ferroviário,0,0
+2020,Nautico,Parana,2,1
+2020,Nautico,Ponte Preta,0,2
+2020,Nautico,Sampaio Corrêa,1,0
+2020,Nautico,Vitoria,0,0
+2020,Oeste,America MG,1,1
+2020,Oeste,Avai,0,2
+2020,Oeste,Botafogo-SP,0,1
+2020,Oeste,Brasil de Pelotas,2,1
+2020,Oeste,Chapecoense-SC,0,0
+2020,Oeste,Confiança,0,1
+2020,Oeste,CRB,1,2
+2020,Oeste,Cruzeiro,0,0
+2020,Oeste,CSA,2,1
+2020,Oeste,Cuiaba,0,2
+2020,Oeste,Figueirense,2,1
+2020,Oeste,Guarani,0,1
+2020,Oeste,Juventude,1,3
+2020,Oeste,Nautico,0,1
+2020,Oeste,Operário Ferroviário,0,1
+2020,Oeste,Parana,1,0
+2020,Oeste,Ponte Preta,1,3
+2020,Oeste,Sampaio Corrêa,0,3
+2020,Oeste,Vitoria,2,1
+2020,Operário Ferroviário,America MG,0,1
+2020,Operário Ferroviário,Avai,1,1
+2020,Operário Ferroviário,Botafogo-SP,0,0
+2020,Operário Ferroviário,Brasil de Pelotas,2,1
+2020,Operário Ferroviário,Chapecoense-SC,2,0
+2020,Operário Ferroviário,Confiança,1,1
+2020,Operário Ferroviário,CRB,3,2
+2020,Operário Ferroviário,Cruzeiro,0,1
+2020,Operário Ferroviário,CSA,3,0
+2020,Operário Ferroviário,Cuiaba,1,1
+2020,Operário Ferroviário,Figueirense,3,1
+2020,Operário Ferroviário,Guarani,1,2
+2020,Operário Ferroviário,Juventude,3,0
+2020,Operário Ferroviário,Nautico,3,1
+2020,Operário Ferroviário,Oeste,2,0
+2020,Operário Ferroviário,Parana,1,0
+2020,Operário Ferroviário,Ponte Preta,1,0
+2020,Operário Ferroviário,Sampaio Corrêa,1,1
+2020,Operário Ferroviário,Vitoria,1,1
+2020,Parana,America MG,0,1
+2020,Parana,Avai,1,0
+2020,Parana,Botafogo-SP,1,1
+2020,Parana,Brasil de Pelotas,0,1
+2020,Parana,Chapecoense-SC,1,1
+2020,Parana,Confiança,1,1
+2020,Parana,CRB,2,0
+2020,Parana,Cruzeiro,0,0
+2020,Parana,CSA,2,0
+2020,Parana,Cuiaba,0,2
+2020,Parana,Figueirense,0,2
+2020,Parana,Guarani,1,2
+2020,Parana,Juventude,3,1
+2020,Parana,Nautico,0,0
+2020,Parana,Oeste,4,0
+2020,Parana,Operário Ferroviário,0,0
+2020,Parana,Ponte Preta,2,1
+2020,Parana,Sampaio Corrêa,0,0
+2020,Parana,Vitoria,1,4
+2020,Ponte Preta,America MG,0,1
+2020,Ponte Preta,Avai,1,2
+2020,Ponte Preta,Botafogo-SP,1,0
+2020,Ponte Preta,Brasil de Pelotas,1,1
+2020,Ponte Preta,Chapecoense-SC,0,5
+2020,Ponte Preta,Confiança,2,1
+2020,Ponte Preta,CRB,3,1
+2020,Ponte Preta,Cruzeiro,2,1
+2020,Ponte Preta,CSA,2,1
+2020,Ponte Preta,Cuiaba,2,2
+2020,Ponte Preta,Figueirense,2,1
+2020,Ponte Preta,Guarani,2,0
+2020,Ponte Preta,Juventude,1,3
+2020,Ponte Preta,Nautico,2,0
+2020,Ponte Preta,Oeste,1,0
+2020,Ponte Preta,Operário Ferroviário,1,1
+2020,Ponte Preta,Parana,2,1
+2020,Ponte Preta,Sampaio Corrêa,1,1
+2020,Ponte Preta,Vitoria,3,3
+2020,Sampaio Corrêa,America MG,1,0
+2020,Sampaio Corrêa,Avai,0,1
+2020,Sampaio Corrêa,Botafogo-SP,2,0
+2020,Sampaio Corrêa,Brasil de Pelotas,0,1
+2020,Sampaio Corrêa,Chapecoense-SC,1,3
+2020,Sampaio Corrêa,Confiança,1,3
+2020,Sampaio Corrêa,CRB,3,0
+2020,Sampaio Corrêa,Cruzeiro,0,1
+2020,Sampaio Corrêa,CSA,1,0
+2020,Sampaio Corrêa,Cuiaba,3,0
+2020,Sampaio Corrêa,Figueirense,3,0
+2020,Sampaio Corrêa,Guarani,0,1
+2020,Sampaio Corrêa,Juventude,0,1
+2020,Sampaio Corrêa,Nautico,2,1
+2020,Sampaio Corrêa,Oeste,1,0
+2020,Sampaio Corrêa,Operário Ferroviário,0,1
+2020,Sampaio Corrêa,Parana,2,1
+2020,Sampaio Corrêa,Ponte Preta,1,2
+2020,Sampaio Corrêa,Vitoria,2,1
+2020,Vitoria,America MG,1,2
+2020,Vitoria,Avai,1,2
+2020,Vitoria,Botafogo-SP,1,0
+2020,Vitoria,Brasil de Pelotas,0,0
+2020,Vitoria,Chapecoense-SC,0,0
+2020,Vitoria,Confiança,2,3
+2020,Vitoria,CRB,2,1
+2020,Vitoria,Cruzeiro,0,1
+2020,Vitoria,CSA,0,1
+2020,Vitoria,Cuiaba,4,2
+2020,Vitoria,Figueirense,3,0
+2020,Vitoria,Guarani,1,1
+2020,Vitoria,Juventude,1,0
+2020,Vitoria,Nautico,0,0
+2020,Vitoria,Oeste,3,1
+2020,Vitoria,Operário Ferroviário,1,1
+2020,Vitoria,Parana,1,0
+2020,Vitoria,Ponte Preta,0,0
+2020,Vitoria,Sampaio Corrêa,1,0
+2021,Avai,Botafogo RJ,1,1
+2021,Avai,Brasil de Pelotas,1,1
+2021,Avai,Brusque,1,2
+2021,Avai,Confiança,2,1
+2021,Avai,Coritiba,1,2
+2021,Avai,CRB,1,0
+2021,Avai,Cruzeiro,1,0
+2021,Avai,CSA,1,1
+2021,Avai,Goias,1,0
+2021,Avai,Guarani,0,1
+2021,Avai,Londrina,2,0
+2021,Avai,Nautico,2,0
+2021,Avai,Operário Ferroviário,1,0
+2021,Avai,Ponte Preta,1,1
+2021,Avai,Remo,1,0
+2021,Avai,Sampaio Corrêa,2,1
+2021,Avai,Vasco,3,1
+2021,Avai,Vila Nova,1,1
+2021,Avai,Vitoria,1,1
+2021,Botafogo RJ,Avai,1,2
+2021,Botafogo RJ,Brasil de Pelotas,1,0
+2021,Botafogo RJ,Brusque,3,0
+2021,Botafogo RJ,Confiança,1,0
+2021,Botafogo RJ,Coritiba,2,0
+2021,Botafogo RJ,CRB,2,0
+2021,Botafogo RJ,Cruzeiro,3,3
+2021,Botafogo RJ,CSA,2,0
+2021,Botafogo RJ,Goias,0,2
+2021,Botafogo RJ,Guarani,2,2
+2021,Botafogo RJ,Londrina,4,0
+2021,Botafogo RJ,Nautico,3,1
+2021,Botafogo RJ,Operário Ferroviário,2,1
+2021,Botafogo RJ,Ponte Preta,2,0
+2021,Botafogo RJ,Remo,3,0
+2021,Botafogo RJ,Sampaio Corrêa,2,0
+2021,Botafogo RJ,Vasco,2,0
+2021,Botafogo RJ,Vila Nova,3,2
+2021,Botafogo RJ,Vitoria,1,0
+2021,Brasil de Pelotas,Avai,0,1
+2021,Brasil de Pelotas,Botafogo RJ,0,1
+2021,Brasil de Pelotas,Brusque,0,2
+2021,Brasil de Pelotas,Confiança,1,1
+2021,Brasil de Pelotas,Coritiba,0,2
+2021,Brasil de Pelotas,CRB,0,1
+2021,Brasil de Pelotas,Cruzeiro,0,0
+2021,Brasil de Pelotas,CSA,0,1
+2021,Brasil de Pelotas,Goias,2,1
+2021,Brasil de Pelotas,Guarani,0,1
+2021,Brasil de Pelotas,Londrina,0,0
+2021,Brasil de Pelotas,Nautico,3,2
+2021,Brasil de Pelotas,Operário Ferroviário,1,0
+2021,Brasil de Pelotas,Ponte Preta,1,1
+2021,Brasil de Pelotas,Remo,1,1
+2021,Brasil de Pelotas,Sampaio Corrêa,1,2
+2021,Brasil de Pelotas,Vasco,1,2
+2021,Brasil de Pelotas,Vila Nova,2,2
+2021,Brasil de Pelotas,Vitoria,1,0
+2021,Brusque,Avai,0,0
+2021,Brusque,Botafogo RJ,2,1
+2021,Brusque,Brasil de Pelotas,1,0
+2021,Brusque,Confiança,3,0
+2021,Brusque,Coritiba,0,0
+2021,Brusque,CRB,1,0
+2021,Brusque,Cruzeiro,1,2
+2021,Brusque,CSA,2,3
+2021,Brusque,Goias,0,1
+2021,Brusque,Guarani,2,0
+2021,Brusque,Londrina,0,0
+2021,Brusque,Nautico,4,3
+2021,Brusque,Operário Ferroviário,2,0
+2021,Brusque,Ponte Preta,2,1
+2021,Brusque,Remo,3,1
+2021,Brusque,Sampaio Corrêa,0,0
+2021,Brusque,Vasco,0,1
+2021,Brusque,Vila Nova,2,3
+2021,Brusque,Vitoria,0,0
+2021,Confiança,Avai,3,1
+2021,Confiança,Botafogo RJ,0,1
+2021,Confiança,Brasil de Pelotas,1,1
+2021,Confiança,Brusque,3,2
+2021,Confiança,Coritiba,0,1
+2021,Confiança,CRB,1,2
+2021,Confiança,Cruzeiro,3,1
+2021,Confiança,CSA,0,2
+2021,Confiança,Goias,1,2
+2021,Confiança,Guarani,1,4
+2021,Confiança,Londrina,0,2
+2021,Confiança,Nautico,0,0
+2021,Confiança,Operário Ferroviário,1,0
+2021,Confiança,Ponte Preta,0,1
+2021,Confiança,Remo,1,2
+2021,Confiança,Sampaio Corrêa,2,0
+2021,Confiança,Vasco,1,2
+2021,Confiança,Vila Nova,1,0
+2021,Confiança,Vitoria,1,1
+2021,Coritiba,Avai,2,0
+2021,Coritiba,Botafogo RJ,0,1
+2021,Coritiba,Brasil de Pelotas,2,1
+2021,Coritiba,Brusque,4,0
+2021,Coritiba,Confiança,1,1
+2021,Coritiba,CRB,1,1
+2021,Coritiba,Cruzeiro,0,3
+2021,Coritiba,CSA,0,1
+2021,Coritiba,Goias,1,1
+2021,Coritiba,Guarani,1,0
+2021,Coritiba,Londrina,1,1
+2021,Coritiba,Nautico,3,1
+2021,Coritiba,Operário Ferroviário,3,1
+2021,Coritiba,Ponte Preta,2,0
+2021,Coritiba,Remo,2,1
+2021,Coritiba,Sampaio Corrêa,3,0
+2021,Coritiba,Vasco,1,1
+2021,Coritiba,Vila Nova,1,0
+2021,Coritiba,Vitoria,1,0
+2021,CRB,Avai,1,2
+2021,CRB,Botafogo RJ,2,1
+2021,CRB,Brasil de Pelotas,2,1
+2021,CRB,Brusque,3,0
+2021,CRB,Confiança,3,2
+2021,CRB,Coritiba,1,1
+2021,CRB,Cruzeiro,0,0
+2021,CRB,CSA,0,0
+2021,CRB,Goias,0,1
+2021,CRB,Guarani,2,2
+2021,CRB,Londrina,1,0
+2021,CRB,Nautico,1,1
+2021,CRB,Operário Ferroviário,0,0
+2021,CRB,Ponte Preta,1,1
+2021,CRB,Remo,2,2
+2021,CRB,Sampaio Corrêa,1,0
+2021,CRB,Vasco,1,1
+2021,CRB,Vila Nova,2,1
+2021,CRB,Vitoria,3,1
+2021,Cruzeiro,Avai,0,3
+2021,Cruzeiro,Botafogo RJ,0,0
+2021,Cruzeiro,Brasil de Pelotas,2,0
+2021,Cruzeiro,Brusque,2,0
+2021,Cruzeiro,Confiança,1,0
+2021,Cruzeiro,Coritiba,0,0
+2021,Cruzeiro,CRB,3,4
+2021,Cruzeiro,CSA,1,2
+2021,Cruzeiro,Goias,1,1
+2021,Cruzeiro,Guarani,3,3
+2021,Cruzeiro,Londrina,2,2
+2021,Cruzeiro,Nautico,0,0
+2021,Cruzeiro,Operário Ferroviário,1,1
+2021,Cruzeiro,Ponte Preta,1,0
+2021,Cruzeiro,Remo,1,3
+2021,Cruzeiro,Sampaio Corrêa,1,1
+2021,Cruzeiro,Vasco,2,1
+2021,Cruzeiro,Vila Nova,1,1
+2021,Cruzeiro,Vitoria,2,2
+2021,CSA,Avai,0,0
+2021,CSA,Botafogo RJ,2,0
+2021,CSA,Brasil de Pelotas,4,0
+2021,CSA,Brusque,4,1
+2021,CSA,Confiança,0,0
+2021,CSA,Coritiba,3,0
+2021,CSA,CRB,0,1
+2021,CSA,Cruzeiro,2,1
+2021,CSA,Goias,0,1
+2021,CSA,Guarani,1,1
+2021,CSA,Londrina,1,0
+2021,CSA,Nautico,0,1
+2021,CSA,Operário Ferroviário,2,4
+2021,CSA,Ponte Preta,2,1
+2021,CSA,Remo,2,0
+2021,CSA,Sampaio Corrêa,0,0
+2021,CSA,Vasco,2,2
+2021,CSA,Vila Nova,1,1
+2021,CSA,Vitoria,2,1
+2021,Goias,Avai,3,0
+2021,Goias,Botafogo RJ,1,1
+2021,Goias,Brasil de Pelotas,2,1
+2021,Goias,Brusque,2,2
+2021,Goias,Confiança,2,0
+2021,Goias,Coritiba,2,1
+2021,Goias,CRB,1,0
+2021,Goias,Cruzeiro,1,1
+2021,Goias,CSA,3,1
+2021,Goias,Guarani,2,1
+2021,Goias,Londrina,0,0
+2021,Goias,Nautico,0,1
+2021,Goias,Operário Ferroviário,1,0
+2021,Goias,Ponte Preta,2,2
+2021,Goias,Remo,1,1
+2021,Goias,Sampaio Corrêa,2,2
+2021,Goias,Vasco,1,0
+2021,Goias,Vila Nova,1,2
+2021,Goias,Vitoria,3,0
+2021,Guarani,Avai,4,0
+2021,Guarani,Botafogo RJ,1,1
+2021,Guarani,Brasil de Pelotas,2,0
+2021,Guarani,Brusque,4,1
+2021,Guarani,Confiança,1,2
+2021,Guarani,Coritiba,0,2
+2021,Guarani,CRB,1,0
+2021,Guarani,Cruzeiro,1,1
+2021,Guarani,CSA,1,0
+2021,Guarani,Goias,0,2
+2021,Guarani,Londrina,3,0
+2021,Guarani,Nautico,1,3
+2021,Guarani,Operário Ferroviário,3,0
+2021,Guarani,Ponte Preta,1,0
+2021,Guarani,Remo,2,0
+2021,Guarani,Sampaio Corrêa,0,0
+2021,Guarani,Vasco,1,0
+2021,Guarani,Vila Nova,1,4
+2021,Guarani,Vitoria,1,1
+2021,Londrina,Avai,1,3
+2021,Londrina,Botafogo RJ,2,2
+2021,Londrina,Brasil de Pelotas,0,0
+2021,Londrina,Brusque,0,1
+2021,Londrina,Confiança,0,0
+2021,Londrina,Coritiba,2,3
+2021,Londrina,CRB,0,2
+2021,Londrina,Cruzeiro,0,1
+2021,Londrina,CSA,0,2
+2021,Londrina,Goias,0,0
+2021,Londrina,Guarani,0,1
+2021,Londrina,Nautico,0,0
+2021,Londrina,Operário Ferroviário,1,2
+2021,Londrina,Ponte Preta,2,1
+2021,Londrina,Remo,1,0
+2021,Londrina,Sampaio Corrêa,3,1
+2021,Londrina,Vasco,3,0
+2021,Londrina,Vila Nova,1,0
+2021,Londrina,Vitoria,1,0
+2021,Nautico,Avai,1,2
+2021,Nautico,Botafogo RJ,3,1
+2021,Nautico,Brasil de Pelotas,2,1
+2021,Nautico,Brusque,1,1
+2021,Nautico,Confiança,0,4
+2021,Nautico,Coritiba,2,1
+2021,Nautico,CRB,1,3
+2021,Nautico,Cruzeiro,0,1
+2021,Nautico,CSA,1,0
+2021,Nautico,Goias,3,2
+2021,Nautico,Guarani,1,1
+2021,Nautico,Londrina,1,2
+2021,Nautico,Operário Ferroviário,5,0
+2021,Nautico,Ponte Preta,1,1
+2021,Nautico,Remo,1,1
+2021,Nautico,Sampaio Corrêa,2,1
+2021,Nautico,Vasco,2,2
+2021,Nautico,Vila Nova,2,0
+2021,Nautico,Vitoria,1,1
+2021,Operário Ferroviário,Avai,2,1
+2021,Operário Ferroviário,Botafogo RJ,1,0
+2021,Operário Ferroviário,Brasil de Pelotas,2,1
+2021,Operário Ferroviário,Brusque,1,1
+2021,Operário Ferroviário,Confiança,0,0
+2021,Operário Ferroviário,Coritiba,1,0
+2021,Operário Ferroviário,CRB,2,1
+2021,Operário Ferroviário,Cruzeiro,2,1
+2021,Operário Ferroviário,CSA,0,2
+2021,Operário Ferroviário,Goias,1,1
+2021,Operário Ferroviário,Guarani,2,5
+2021,Operário Ferroviário,Londrina,0,0
+2021,Operário Ferroviário,Nautico,1,2
+2021,Operário Ferroviário,Ponte Preta,1,2
+2021,Operário Ferroviário,Remo,2,1
+2021,Operário Ferroviário,Sampaio Corrêa,1,0
+2021,Operário Ferroviário,Vasco,2,0
+2021,Operário Ferroviário,Vila Nova,1,2
+2021,Operário Ferroviário,Vitoria,0,1
+2021,Ponte Preta,Avai,0,0
+2021,Ponte Preta,Botafogo RJ,0,0
+2021,Ponte Preta,Brasil de Pelotas,1,0
+2021,Ponte Preta,Brusque,3,0
+2021,Ponte Preta,Confiança,4,2
+2021,Ponte Preta,Coritiba,3,2
+2021,Ponte Preta,CRB,1,0
+2021,Ponte Preta,Cruzeiro,0,1
+2021,Ponte Preta,CSA,2,1
+2021,Ponte Preta,Goias,2,1
+2021,Ponte Preta,Guarani,0,0
+2021,Ponte Preta,Londrina,2,1
+2021,Ponte Preta,Nautico,2,3
+2021,Ponte Preta,Operário Ferroviário,0,0
+2021,Ponte Preta,Remo,1,2
+2021,Ponte Preta,Sampaio Corrêa,3,2
+2021,Ponte Preta,Vasco,1,1
+2021,Ponte Preta,Vila Nova,1,1
+2021,Ponte Preta,Vitoria,0,0
+2021,Remo,Avai,2,1
+2021,Remo,Botafogo RJ,0,1
+2021,Remo,Brasil de Pelotas,1,0
+2021,Remo,Brusque,2,1
+2021,Remo,Confiança,0,0
+2021,Remo,Coritiba,0,0
+2021,Remo,CRB,1,2
+2021,Remo,Cruzeiro,1,0
+2021,Remo,CSA,1,0
+2021,Remo,Goias,0,1
+2021,Remo,Guarani,0,0
+2021,Remo,Londrina,0,1
+2021,Remo,Nautico,1,0
+2021,Remo,Operário Ferroviário,0,1
+2021,Remo,Ponte Preta,0,1
+2021,Remo,Sampaio Corrêa,0,2
+2021,Remo,Vasco,2,1
+2021,Remo,Vila Nova,0,1
+2021,Remo,Vitoria,0,0
+2021,Sampaio Corrêa,Avai,0,2
+2021,Sampaio Corrêa,Botafogo RJ,2,0
+2021,Sampaio Corrêa,Brasil de Pelotas,2,1
+2021,Sampaio Corrêa,Brusque,2,2
+2021,Sampaio Corrêa,Confiança,3,1
+2021,Sampaio Corrêa,Coritiba,2,3
+2021,Sampaio Corrêa,CRB,2,3
+2021,Sampaio Corrêa,Cruzeiro,1,1
+2021,Sampaio Corrêa,CSA,2,0
+2021,Sampaio Corrêa,Goias,0,0
+2021,Sampaio Corrêa,Guarani,0,1
+2021,Sampaio Corrêa,Londrina,1,0
+2021,Sampaio Corrêa,Nautico,2,0
+2021,Sampaio Corrêa,Operário Ferroviário,0,0
+2021,Sampaio Corrêa,Ponte Preta,1,0
+2021,Sampaio Corrêa,Remo,1,1
+2021,Sampaio Corrêa,Vasco,1,0
+2021,Sampaio Corrêa,Vila Nova,3,0
+2021,Sampaio Corrêa,Vitoria,0,1
+2021,Vasco,Avai,0,2
+2021,Vasco,Botafogo RJ,0,4
+2021,Vasco,Brasil de Pelotas,1,1
+2021,Vasco,Brusque,2,1
+2021,Vasco,Confiança,1,0
+2021,Vasco,Coritiba,2,1
+2021,Vasco,CRB,3,0
+2021,Vasco,Cruzeiro,1,1
+2021,Vasco,CSA,1,3
+2021,Vasco,Goias,2,0
+2021,Vasco,Guarani,4,1
+2021,Vasco,Londrina,1,2
+2021,Vasco,Nautico,1,1
+2021,Vasco,Operário Ferroviário,0,2
+2021,Vasco,Ponte Preta,2,0
+2021,Vasco,Remo,2,2
+2021,Vasco,Sampaio Corrêa,1,0
+2021,Vasco,Vila Nova,1,0
+2021,Vasco,Vitoria,0,3
+2021,Vila Nova,Avai,1,0
+2021,Vila Nova,Botafogo RJ,1,1
+2021,Vila Nova,Brasil de Pelotas,0,0
+2021,Vila Nova,Brusque,0,1
+2021,Vila Nova,Confiança,0,0
+2021,Vila Nova,Coritiba,0,1
+2021,Vila Nova,CRB,0,0
+2021,Vila Nova,Cruzeiro,0,0
+2021,Vila Nova,CSA,1,0
+2021,Vila Nova,Goias,0,0
+2021,Vila Nova,Guarani,2,2
+2021,Vila Nova,Londrina,2,1
+2021,Vila Nova,Nautico,1,0
+2021,Vila Nova,Operário Ferroviário,2,1
+2021,Vila Nova,Ponte Preta,0,0
+2021,Vila Nova,Remo,1,0
+2021,Vila Nova,Sampaio Corrêa,0,2
+2021,Vila Nova,Vasco,2,2
+2021,Vila Nova,Vitoria,0,0
+2021,Vitoria,Avai,0,0
+2021,Vitoria,Botafogo RJ,0,0
+2021,Vitoria,Brasil de Pelotas,4,0
+2021,Vitoria,Brusque,3,1
+2021,Vitoria,Confiança,0,1
+2021,Vitoria,Coritiba,0,0
+2021,Vitoria,CRB,1,1
+2021,Vitoria,Cruzeiro,3,0
+2021,Vitoria,CSA,0,1
+2021,Vitoria,Goias,1,1
+2021,Vitoria,Guarani,1,0
+2021,Vitoria,Londrina,1,2
+2021,Vitoria,Nautico,0,1
+2021,Vitoria,Operário Ferroviário,0,0
+2021,Vitoria,Ponte Preta,1,0
+2021,Vitoria,Remo,1,2
+2021,Vitoria,Sampaio Corrêa,2,2
+2021,Vitoria,Vasco,0,1
+2021,Vitoria,Vila Nova,0,1
+2022,Bahia,Brusque,1,0
+2022,Bahia,Chapecoense-SC,0,1
+2022,Bahia,CRB,1,1
+2022,Bahia,Criciuma,2,1
+2022,Bahia,Cruzeiro,2,0
+2022,Bahia,CSA,1,0
+2022,Bahia,Gremio,0,0
+2022,Bahia,Guarani,1,1
+2022,Bahia,Ituano,2,0
+2022,Bahia,Londrina,4,0
+2022,Bahia,Nautico,3,0
+2022,Bahia,Novorizontino,0,1
+2022,Bahia,Operário Ferroviário,2,2
+2022,Bahia,Ponte Preta,2,1
+2022,Bahia,Sampaio Corrêa,1,0
+2022,Bahia,Sport Recife,1,0
+2022,Bahia,Tombense,3,1
+2022,Bahia,Vasco,2,1
+2022,Bahia,Vila Nova,1,1
+2022,Brusque,Bahia,0,2
+2022,Brusque,Chapecoense-SC,0,0
+2022,Brusque,CRB,0,0
+2022,Brusque,Criciuma,0,2
+2022,Brusque,Cruzeiro,0,0
+2022,Brusque,CSA,2,0
+2022,Brusque,Gremio,1,1
+2022,Brusque,Guarani,1,0
+2022,Brusque,Ituano,0,1
+2022,Brusque,Londrina,0,1
+2022,Brusque,Nautico,1,2
+2022,Brusque,Novorizontino,2,2
+2022,Brusque,Operário Ferroviário,2,0
+2022,Brusque,Ponte Preta,2,1
+2022,Brusque,Sampaio Corrêa,1,1
+2022,Brusque,Sport Recife,0,1
+2022,Brusque,Tombense,1,0
+2022,Brusque,Vasco,1,0
+2022,Brusque,Vila Nova,0,1
+2022,Chapecoense-SC,Bahia,3,1
+2022,Chapecoense-SC,Brusque,1,0
+2022,Chapecoense-SC,CRB,1,2
+2022,Chapecoense-SC,Criciuma,2,3
+2022,Chapecoense-SC,Cruzeiro,0,2
+2022,Chapecoense-SC,CSA,1,0
+2022,Chapecoense-SC,Gremio,0,0
+2022,Chapecoense-SC,Guarani,0,0
+2022,Chapecoense-SC,Ituano,1,1
+2022,Chapecoense-SC,Londrina,0,3
+2022,Chapecoense-SC,Nautico,1,0
+2022,Chapecoense-SC,Novorizontino,2,2
+2022,Chapecoense-SC,Operário Ferroviário,1,1
+2022,Chapecoense-SC,Ponte Preta,3,0
+2022,Chapecoense-SC,Sampaio Corrêa,3,1
+2022,Chapecoense-SC,Sport Recife,0,1
+2022,Chapecoense-SC,Tombense,3,2
+2022,Chapecoense-SC,Vasco,0,0
+2022,Chapecoense-SC,Vila Nova,1,2
+2022,CRB,Bahia,1,2
+2022,CRB,Brusque,1,1
+2022,CRB,Chapecoense-SC,2,1
+2022,CRB,Criciuma,0,0
+2022,CRB,Cruzeiro,0,2
+2022,CRB,CSA,0,0
+2022,CRB,Gremio,2,0
+2022,CRB,Guarani,1,1
+2022,CRB,Ituano,1,1
+2022,CRB,Londrina,1,0
+2022,CRB,Nautico,1,2
+2022,CRB,Novorizontino,2,1
+2022,CRB,Operário Ferroviário,2,1
+2022,CRB,Ponte Preta,1,1
+2022,CRB,Sampaio Corrêa,2,1
+2022,CRB,Sport Recife,2,0
+2022,CRB,Tombense,0,0
+2022,CRB,Vasco,1,1
+2022,CRB,Vila Nova,1,0
+2022,Criciuma,Bahia,0,0
+2022,Criciuma,Brusque,0,1
+2022,Criciuma,Chapecoense-SC,2,0
+2022,Criciuma,CRB,3,0
+2022,Criciuma,Cruzeiro,0,1
+2022,Criciuma,CSA,2,1
+2022,Criciuma,Gremio,2,0
+2022,Criciuma,Guarani,0,0
+2022,Criciuma,Ituano,3,0
+2022,Criciuma,Londrina,1,0
+2022,Criciuma,Nautico,2,1
+2022,Criciuma,Novorizontino,1,1
+2022,Criciuma,Operário Ferroviário,2,0
+2022,Criciuma,Ponte Preta,1,1
+2022,Criciuma,Sampaio Corrêa,3,1
+2022,Criciuma,Sport Recife,1,1
+2022,Criciuma,Tombense,2,0
+2022,Criciuma,Vasco,0,1
+2022,Criciuma,Vila Nova,1,0
+2022,Cruzeiro,Bahia,1,0
+2022,Cruzeiro,Brusque,1,0
+2022,Cruzeiro,Chapecoense-SC,1,1
+2022,Cruzeiro,CRB,2,0
+2022,Cruzeiro,Criciuma,1,1
+2022,Cruzeiro,CSA,3,2
+2022,Cruzeiro,Gremio,1,0
+2022,Cruzeiro,Guarani,0,1
+2022,Cruzeiro,Ituano,1,1
+2022,Cruzeiro,Londrina,1,0
+2022,Cruzeiro,Nautico,4,0
+2022,Cruzeiro,Novorizontino,2,1
+2022,Cruzeiro,Operário Ferroviário,1,0
+2022,Cruzeiro,Ponte Preta,2,0
+2022,Cruzeiro,Sampaio Corrêa,2,0
+2022,Cruzeiro,Sport Recife,2,1
+2022,Cruzeiro,Tombense,2,0
+2022,Cruzeiro,Vasco,3,0
+2022,Cruzeiro,Vila Nova,2,0
+2022,CSA,Bahia,1,1
+2022,CSA,Brusque,1,0
+2022,CSA,Chapecoense-SC,1,1
+2022,CSA,CRB,1,1
+2022,CSA,Criciuma,1,1
+2022,CSA,Cruzeiro,1,1
+2022,CSA,Gremio,1,1
+2022,CSA,Guarani,1,2
+2022,CSA,Ituano,1,3
+2022,CSA,Londrina,0,1
+2022,CSA,Nautico,2,0
+2022,CSA,Novorizontino,2,1
+2022,CSA,Operário Ferroviário,0,0
+2022,CSA,Ponte Preta,0,1
+2022,CSA,Sampaio Corrêa,0,0
+2022,CSA,Sport Recife,1,0
+2022,CSA,Tombense,2,0
+2022,CSA,Vasco,2,0
+2022,CSA,Vila Nova,1,0
+2022,Gremio,Bahia,1,1
+2022,Gremio,Brusque,3,0
+2022,Gremio,Chapecoense-SC,0,1
+2022,Gremio,CRB,2,0
+2022,Gremio,Criciuma,0,0
+2022,Gremio,Cruzeiro,2,2
+2022,Gremio,CSA,2,0
+2022,Gremio,Guarani,3,1
+2022,Gremio,Ituano,0,1
+2022,Gremio,Londrina,1,0
+2022,Gremio,Nautico,2,0
+2022,Gremio,Novorizontino,2,0
+2022,Gremio,Operário Ferroviário,5,1
+2022,Gremio,Ponte Preta,2,1
+2022,Gremio,Sampaio Corrêa,2,0
+2022,Gremio,Sport Recife,3,0
+2022,Gremio,Tombense,3,0
+2022,Gremio,Vasco,2,1
+2022,Gremio,Vila Nova,2,1
+2022,Guarani,Bahia,0,2
+2022,Guarani,Brusque,1,1
+2022,Guarani,Chapecoense-SC,1,0
+2022,Guarani,CRB,1,0
+2022,Guarani,Criciuma,1,0
+2022,Guarani,Cruzeiro,1,0
+2022,Guarani,CSA,0,0
+2022,Guarani,Gremio,1,2
+2022,Guarani,Ituano,0,2
+2022,Guarani,Londrina,1,0
+2022,Guarani,Nautico,1,0
+2022,Guarani,Novorizontino,2,0
+2022,Guarani,Operário Ferroviário,0,3
+2022,Guarani,Ponte Preta,0,0
+2022,Guarani,Sampaio Corrêa,3,0
+2022,Guarani,Sport Recife,0,0
+2022,Guarani,Tombense,2,1
+2022,Guarani,Vasco,0,0
+2022,Guarani,Vila Nova,1,1
+2022,Ituano,Bahia,1,0
+2022,Ituano,Brusque,2,0
+2022,Ituano,Chapecoense-SC,1,0
+2022,Ituano,CRB,1,0
+2022,Ituano,Criciuma,1,2
+2022,Ituano,Cruzeiro,1,1
+2022,Ituano,CSA,0,0
+2022,Ituano,Gremio,1,1
+2022,Ituano,Guarani,2,1
+2022,Ituano,Londrina,0,0
+2022,Ituano,Nautico,0,0
+2022,Ituano,Novorizontino,1,0
+2022,Ituano,Operário Ferroviário,0,0
+2022,Ituano,Ponte Preta,1,2
+2022,Ituano,Sampaio Corrêa,1,0
+2022,Ituano,Sport Recife,4,1
+2022,Ituano,Tombense,3,0
+2022,Ituano,Vasco,0,1
+2022,Ituano,Vila Nova,3,1
+2022,Londrina,Bahia,1,1
+2022,Londrina,Brusque,2,1
+2022,Londrina,Chapecoense-SC,2,1
+2022,Londrina,CRB,1,0
+2022,Londrina,Criciuma,1,1
+2022,Londrina,Cruzeiro,1,2
+2022,Londrina,CSA,0,0
+2022,Londrina,Gremio,1,1
+2022,Londrina,Guarani,3,1
+2022,Londrina,Ituano,0,2
+2022,Londrina,Nautico,2,0
+2022,Londrina,Novorizontino,1,1
+2022,Londrina,Operário Ferroviário,2,1
+2022,Londrina,Ponte Preta,0,2
+2022,Londrina,Sampaio Corrêa,1,0
+2022,Londrina,Sport Recife,2,1
+2022,Londrina,Tombense,1,1
+2022,Londrina,Vasco,0,1
+2022,Londrina,Vila Nova,2,2
+2022,Nautico,Bahia,0,1
+2022,Nautico,Brusque,1,0
+2022,Nautico,Chapecoense-SC,1,2
+2022,Nautico,CRB,2,1
+2022,Nautico,Criciuma,1,1
+2022,Nautico,Cruzeiro,0,1
+2022,Nautico,CSA,1,1
+2022,Nautico,Gremio,0,3
+2022,Nautico,Guarani,1,1
+2022,Nautico,Ituano,2,0
+2022,Nautico,Londrina,1,2
+2022,Nautico,Novorizontino,3,1
+2022,Nautico,Operário Ferroviário,2,0
+2022,Nautico,Ponte Preta,0,1
+2022,Nautico,Sampaio Corrêa,1,3
+2022,Nautico,Sport Recife,1,1
+2022,Nautico,Tombense,4,3
+2022,Nautico,Vasco,2,3
+2022,Nautico,Vila Nova,1,2
+2022,Novorizontino,Bahia,1,1
+2022,Novorizontino,Brusque,1,0
+2022,Novorizontino,Chapecoense-SC,0,3
+2022,Novorizontino,CRB,3,1
+2022,Novorizontino,Criciuma,3,1
+2022,Novorizontino,Cruzeiro,1,4
+2022,Novorizontino,CSA,1,1
+2022,Novorizontino,Gremio,2,0
+2022,Novorizontino,Guarani,1,2
+2022,Novorizontino,Ituano,2,1
+2022,Novorizontino,Londrina,0,1
+2022,Novorizontino,Nautico,6,0
+2022,Novorizontino,Operário Ferroviário,2,1
+2022,Novorizontino,Ponte Preta,1,1
+2022,Novorizontino,Sampaio Corrêa,0,0
+2022,Novorizontino,Sport Recife,0,0
+2022,Novorizontino,Tombense,1,3
+2022,Novorizontino,Vasco,2,0
+2022,Novorizontino,Vila Nova,1,1
+2022,Operário Ferroviário,Bahia,0,1
+2022,Operário Ferroviário,Brusque,0,0
+2022,Operário Ferroviário,Chapecoense-SC,2,1
+2022,Operário Ferroviário,CRB,2,3
+2022,Operário Ferroviário,Criciuma,2,0
+2022,Operário Ferroviário,Cruzeiro,1,2
+2022,Operário Ferroviário,CSA,0,0
+2022,Operário Ferroviário,Gremio,0,1
+2022,Operário Ferroviário,Guarani,0,1
+2022,Operário Ferroviário,Ituano,3,2
+2022,Operário Ferroviário,Londrina,1,0
+2022,Operário Ferroviário,Nautico,1,0
+2022,Operário Ferroviário,Novorizontino,0,3
+2022,Operário Ferroviário,Ponte Preta,2,0
+2022,Operário Ferroviário,Sampaio Corrêa,1,1
+2022,Operário Ferroviário,Sport Recife,0,0
+2022,Operário Ferroviário,Tombense,0,0
+2022,Operário Ferroviário,Vasco,2,3
+2022,Operário Ferroviário,Vila Nova,1,1
+2022,Ponte Preta,Bahia,2,0
+2022,Ponte Preta,Brusque,2,0
+2022,Ponte Preta,Chapecoense-SC,0,0
+2022,Ponte Preta,CRB,1,0
+2022,Ponte Preta,Criciuma,1,1
+2022,Ponte Preta,Cruzeiro,1,4
+2022,Ponte Preta,CSA,0,2
+2022,Ponte Preta,Gremio,0,0
+2022,Ponte Preta,Guarani,1,0
+2022,Ponte Preta,Ituano,1,1
+2022,Ponte Preta,Londrina,1,2
+2022,Ponte Preta,Nautico,1,0
+2022,Ponte Preta,Novorizontino,0,1
+2022,Ponte Preta,Operário Ferroviário,3,0
+2022,Ponte Preta,Sampaio Corrêa,0,0
+2022,Ponte Preta,Sport Recife,1,0
+2022,Ponte Preta,Tombense,0,0
+2022,Ponte Preta,Vasco,3,1
+2022,Ponte Preta,Vila Nova,1,1
+2022,Sampaio Corrêa,Bahia,2,0
+2022,Sampaio Corrêa,Brusque,3,1
+2022,Sampaio Corrêa,Chapecoense-SC,2,1
+2022,Sampaio Corrêa,CRB,1,2
+2022,Sampaio Corrêa,Criciuma,1,1
+2022,Sampaio Corrêa,Cruzeiro,1,1
+2022,Sampaio Corrêa,CSA,2,0
+2022,Sampaio Corrêa,Gremio,2,1
+2022,Sampaio Corrêa,Guarani,2,1
+2022,Sampaio Corrêa,Ituano,2,0
+2022,Sampaio Corrêa,Londrina,2,1
+2022,Sampaio Corrêa,Nautico,2,0
+2022,Sampaio Corrêa,Novorizontino,2,1
+2022,Sampaio Corrêa,Operário Ferroviário,1,1
+2022,Sampaio Corrêa,Ponte Preta,2,1
+2022,Sampaio Corrêa,Sport Recife,4,1
+2022,Sampaio Corrêa,Tombense,1,1
+2022,Sampaio Corrêa,Vasco,3,1
+2022,Sampaio Corrêa,Vila Nova,2,0
+2022,Sport Recife,Bahia,1,0
+2022,Sport Recife,Brusque,0,0
+2022,Sport Recife,Chapecoense-SC,1,0
+2022,Sport Recife,CRB,0,1
+2022,Sport Recife,Criciuma,1,1
+2022,Sport Recife,Cruzeiro,3,1
+2022,Sport Recife,CSA,4,0
+2022,Sport Recife,Gremio,0,0
+2022,Sport Recife,Guarani,2,1
+2022,Sport Recife,Ituano,1,0
+2022,Sport Recife,Londrina,2,0
+2022,Sport Recife,Nautico,2,1
+2022,Sport Recife,Novorizontino,1,0
+2022,Sport Recife,Operário Ferroviário,5,1
+2022,Sport Recife,Ponte Preta,2,1
+2022,Sport Recife,Sampaio Corrêa,1,0
+2022,Sport Recife,Tombense,2,0
+2022,Sport Recife,Vasco,1,1
+2022,Sport Recife,Vila Nova,0,0
+2022,Tombense,Bahia,1,0
+2022,Tombense,Brusque,1,0
+2022,Tombense,Chapecoense-SC,2,1
+2022,Tombense,CRB,1,2
+2022,Tombense,Criciuma,1,0
+2022,Tombense,Cruzeiro,1,1
+2022,Tombense,CSA,2,1
+2022,Tombense,Gremio,2,2
+2022,Tombense,Guarani,1,1
+2022,Tombense,Ituano,2,1
+2022,Tombense,Londrina,1,1
+2022,Tombense,Nautico,1,1
+2022,Tombense,Novorizontino,2,0
+2022,Tombense,Operário Ferroviário,1,1
+2022,Tombense,Ponte Preta,0,0
+2022,Tombense,Sampaio Corrêa,3,0
+2022,Tombense,Sport Recife,1,0
+2022,Tombense,Vasco,1,1
+2022,Tombense,Vila Nova,0,0
+2022,Vasco,Bahia,1,0
+2022,Vasco,Brusque,2,0
+2022,Vasco,Chapecoense-SC,0,0
+2022,Vasco,CRB,4,0
+2022,Vasco,Criciuma,2,1
+2022,Vasco,Cruzeiro,1,0
+2022,Vasco,CSA,1,0
+2022,Vasco,Gremio,0,0
+2022,Vasco,Guarani,2,1
+2022,Vasco,Ituano,1,1
+2022,Vasco,Londrina,1,1
+2022,Vasco,Nautico,4,1
+2022,Vasco,Novorizontino,3,0
+2022,Vasco,Operário Ferroviário,3,0
+2022,Vasco,Ponte Preta,1,0
+2022,Vasco,Sampaio Corrêa,2,3
+2022,Vasco,Sport Recife,0,0
+2022,Vasco,Tombense,3,1
+2022,Vasco,Vila Nova,1,1
+2022,Vila Nova,Bahia,1,1
+2022,Vila Nova,Brusque,0,2
+2022,Vila Nova,Chapecoense-SC,0,0
+2022,Vila Nova,CRB,1,0
+2022,Vila Nova,Criciuma,1,0
+2022,Vila Nova,Cruzeiro,1,0
+2022,Vila Nova,CSA,1,2
+2022,Vila Nova,Gremio,0,0
+2022,Vila Nova,Guarani,2,1
+2022,Vila Nova,Ituano,1,1
+2022,Vila Nova,Londrina,0,0
+2022,Vila Nova,Nautico,2,0
+2022,Vila Nova,Novorizontino,0,0
+2022,Vila Nova,Operário Ferroviário,0,0
+2022,Vila Nova,Ponte Preta,1,1
+2022,Vila Nova,Sampaio Corrêa,0,0
+2022,Vila Nova,Sport Recife,0,0
+2022,Vila Nova,Tombense,1,1
+2022,Vila Nova,Vasco,1,0
+2023,ABC,Atletico GO,1,1
+2023,ABC,Avai,1,1
+2023,ABC,Botafogo-SP,1,2
+2023,ABC,Ceara,1,2
+2023,ABC,Chapecoense-SC,1,1
+2023,ABC,CRB,1,2
+2023,ABC,Criciuma,0,1
+2023,ABC,Guarani,0,1
+2023,ABC,Ituano,1,1
+2023,ABC,Juventude,0,0
+2023,ABC,Londrina,0,0
+2023,ABC,Mirassol,1,2
+2023,ABC,Novorizontino,0,1
+2023,ABC,Ponte Preta,2,0
+2023,ABC,Sampaio Corrêa,1,1
+2023,ABC,Sport Recife,0,1
+2023,ABC,Tombense,1,0
+2023,ABC,Vila Nova,3,2
+2023,ABC,Vitoria,0,3
+2023,Atletico GO,ABC,3,1
+2023,Atletico GO,Avai,0,0
+2023,Atletico GO,Botafogo-SP,1,1
+2023,Atletico GO,Ceara,0,3
+2023,Atletico GO,Chapecoense-SC,2,1
+2023,Atletico GO,CRB,2,1
+2023,Atletico GO,Criciuma,3,1
+2023,Atletico GO,Guarani,3,0
+2023,Atletico GO,Ituano,1,0
+2023,Atletico GO,Juventude,3,0
+2023,Atletico GO,Londrina,2,1
+2023,Atletico GO,Mirassol,2,2
+2023,Atletico GO,Novorizontino,2,2
+2023,Atletico GO,Ponte Preta,1,0
+2023,Atletico GO,Sampaio Corrêa,2,2
+2023,Atletico GO,Sport Recife,3,1
+2023,Atletico GO,Tombense,3,2
+2023,Atletico GO,Vila Nova,1,1
+2023,Atletico GO,Vitoria,0,0
+2023,Avai,ABC,0,2
+2023,Avai,Atletico GO,0,2
+2023,Avai,Botafogo-SP,1,1
+2023,Avai,Ceara,1,0
+2023,Avai,Chapecoense-SC,1,4
+2023,Avai,CRB,1,1
+2023,Avai,Criciuma,1,0
+2023,Avai,Guarani,1,2
+2023,Avai,Ituano,0,0
+2023,Avai,Juventude,0,2
+2023,Avai,Londrina,0,0
+2023,Avai,Mirassol,1,0
+2023,Avai,Novorizontino,1,0
+2023,Avai,Ponte Preta,0,1
+2023,Avai,Sampaio Corrêa,2,0
+2023,Avai,Sport Recife,2,2
+2023,Avai,Tombense,4,2
+2023,Avai,Vila Nova,0,3
+2023,Avai,Vitoria,1,1
+2023,Botafogo-SP,ABC,0,0
+2023,Botafogo-SP,Atletico GO,1,0
+2023,Botafogo-SP,Avai,0,1
+2023,Botafogo-SP,Ceara,2,2
+2023,Botafogo-SP,Chapecoense-SC,1,2
+2023,Botafogo-SP,CRB,2,0
+2023,Botafogo-SP,Criciuma,1,0
+2023,Botafogo-SP,Guarani,1,0
+2023,Botafogo-SP,Ituano,0,2
+2023,Botafogo-SP,Juventude,0,2
+2023,Botafogo-SP,Londrina,0,1
+2023,Botafogo-SP,Mirassol,1,0
+2023,Botafogo-SP,Novorizontino,2,0
+2023,Botafogo-SP,Ponte Preta,0,0
+2023,Botafogo-SP,Sampaio Corrêa,1,0
+2023,Botafogo-SP,Sport Recife,1,1
+2023,Botafogo-SP,Tombense,0,0
+2023,Botafogo-SP,Vila Nova,0,3
+2023,Botafogo-SP,Vitoria,0,3
+2023,Ceara,ABC,1,0
+2023,Ceara,Atletico GO,0,1
+2023,Ceara,Avai,0,0
+2023,Ceara,Botafogo-SP,3,0
+2023,Ceara,Chapecoense-SC,2,0
+2023,Ceara,CRB,1,3
+2023,Ceara,Criciuma,1,0
+2023,Ceara,Guarani,0,3
+2023,Ceara,Ituano,1,1
+2023,Ceara,Juventude,1,3
+2023,Ceara,Londrina,3,1
+2023,Ceara,Mirassol,2,0
+2023,Ceara,Novorizontino,0,3
+2023,Ceara,Ponte Preta,1,1
+2023,Ceara,Sampaio Corrêa,0,0
+2023,Ceara,Sport Recife,2,1
+2023,Ceara,Tombense,2,0
+2023,Ceara,Vila Nova,1,0
+2023,Ceara,Vitoria,0,2
+2023,Chapecoense-SC,ABC,0,0
+2023,Chapecoense-SC,Atletico GO,0,1
+2023,Chapecoense-SC,Avai,0,0
+2023,Chapecoense-SC,Botafogo-SP,2,0
+2023,Chapecoense-SC,Ceara,1,1
+2023,Chapecoense-SC,CRB,2,1
+2023,Chapecoense-SC,Criciuma,1,1
+2023,Chapecoense-SC,Guarani,0,1
+2023,Chapecoense-SC,Ituano,1,0
+2023,Chapecoense-SC,Juventude,0,2
+2023,Chapecoense-SC,Londrina,3,0
+2023,Chapecoense-SC,Mirassol,0,1
+2023,Chapecoense-SC,Novorizontino,1,1
+2023,Chapecoense-SC,Ponte Preta,1,1
+2023,Chapecoense-SC,Sampaio Corrêa,0,1
+2023,Chapecoense-SC,Sport Recife,1,1
+2023,Chapecoense-SC,Tombense,1,2
+2023,Chapecoense-SC,Vila Nova,0,1
+2023,Chapecoense-SC,Vitoria,3,1
+2023,CRB,ABC,1,1
+2023,CRB,Atletico GO,2,1
+2023,CRB,Avai,1,1
+2023,CRB,Botafogo-SP,0,0
+2023,CRB,Ceara,2,0
+2023,CRB,Chapecoense-SC,3,2
+2023,CRB,Criciuma,0,1
+2023,CRB,Guarani,1,0
+2023,CRB,Ituano,2,2
+2023,CRB,Juventude,1,2
+2023,CRB,Londrina,2,1
+2023,CRB,Mirassol,2,0
+2023,CRB,Novorizontino,1,0
+2023,CRB,Ponte Preta,1,0
+2023,CRB,Sampaio Corrêa,0,0
+2023,CRB,Sport Recife,2,0
+2023,CRB,Tombense,2,0
+2023,CRB,Vila Nova,0,3
+2023,CRB,Vitoria,6,0
+2023,Criciuma,ABC,1,0
+2023,Criciuma,Atletico GO,3,0
+2023,Criciuma,Avai,1,0
+2023,Criciuma,Botafogo-SP,3,0
+2023,Criciuma,Ceara,1,2
+2023,Criciuma,Chapecoense-SC,1,2
+2023,Criciuma,CRB,2,1
+2023,Criciuma,Guarani,1,1
+2023,Criciuma,Ituano,2,1
+2023,Criciuma,Juventude,0,1
+2023,Criciuma,Londrina,2,0
+2023,Criciuma,Mirassol,2,1
+2023,Criciuma,Novorizontino,0,1
+2023,Criciuma,Ponte Preta,2,1
+2023,Criciuma,Sampaio Corrêa,3,0
+2023,Criciuma,Sport Recife,1,0
+2023,Criciuma,Tombense,2,0
+2023,Criciuma,Vila Nova,1,0
+2023,Criciuma,Vitoria,1,0
+2023,Guarani,ABC,2,3
+2023,Guarani,Atletico GO,1,0
+2023,Guarani,Avai,4,1
+2023,Guarani,Botafogo-SP,0,1
+2023,Guarani,Ceara,0,0
+2023,Guarani,Chapecoense-SC,3,3
+2023,Guarani,CRB,0,1
+2023,Guarani,Criciuma,1,1
+2023,Guarani,Ituano,1,0
+2023,Guarani,Juventude,0,1
+2023,Guarani,Londrina,2,1
+2023,Guarani,Mirassol,2,1
+2023,Guarani,Novorizontino,2,1
+2023,Guarani,Ponte Preta,1,0
+2023,Guarani,Sampaio Corrêa,2,0
+2023,Guarani,Sport Recife,3,1
+2023,Guarani,Tombense,3,0
+2023,Guarani,Vila Nova,1,1
+2023,Guarani,Vitoria,2,0
+2023,Ituano,ABC,3,0
+2023,Ituano,Atletico GO,1,1
+2023,Ituano,Avai,0,1
+2023,Ituano,Botafogo-SP,1,1
+2023,Ituano,Ceara,2,0
+2023,Ituano,Chapecoense-SC,0,0
+2023,Ituano,CRB,0,0
+2023,Ituano,Criciuma,3,0
+2023,Ituano,Guarani,1,1
+2023,Ituano,Juventude,1,1
+2023,Ituano,Londrina,3,1
+2023,Ituano,Mirassol,0,0
+2023,Ituano,Novorizontino,0,2
+2023,Ituano,Ponte Preta,0,1
+2023,Ituano,Sampaio Corrêa,2,1
+2023,Ituano,Sport Recife,1,1
+2023,Ituano,Tombense,1,0
+2023,Ituano,Vila Nova,1,2
+2023,Ituano,Vitoria,0,2
+2023,Juventude,ABC,1,1
+2023,Juventude,Atletico GO,3,0
+2023,Juventude,Avai,3,2
+2023,Juventude,Botafogo-SP,1,2
+2023,Juventude,Ceara,1,0
+2023,Juventude,Chapecoense-SC,0,0
+2023,Juventude,CRB,3,1
+2023,Juventude,Criciuma,1,0
+2023,Juventude,Guarani,1,0
+2023,Juventude,Ituano,2,1
+2023,Juventude,Londrina,2,2
+2023,Juventude,Mirassol,0,1
+2023,Juventude,Novorizontino,1,0
+2023,Juventude,Ponte Preta,0,0
+2023,Juventude,Sampaio Corrêa,0,0
+2023,Juventude,Sport Recife,2,2
+2023,Juventude,Tombense,1,2
+2023,Juventude,Vila Nova,0,2
+2023,Juventude,Vitoria,1,0
+2023,Londrina,ABC,1,0
+2023,Londrina,Atletico GO,0,2
+2023,Londrina,Avai,1,1
+2023,Londrina,Botafogo-SP,1,2
+2023,Londrina,Ceara,1,3
+2023,Londrina,Chapecoense-SC,1,1
+2023,Londrina,CRB,1,1
+2023,Londrina,Criciuma,1,1
+2023,Londrina,Guarani,0,0
+2023,Londrina,Ituano,2,2
+2023,Londrina,Juventude,1,2
+2023,Londrina,Mirassol,1,2
+2023,Londrina,Novorizontino,0,1
+2023,Londrina,Ponte Preta,3,0
+2023,Londrina,Sampaio Corrêa,1,0
+2023,Londrina,Sport Recife,1,2
+2023,Londrina,Tombense,1,1
+2023,Londrina,Vila Nova,1,0
+2023,Londrina,Vitoria,2,0
+2023,Mirassol,ABC,3,2
+2023,Mirassol,Atletico GO,4,1
+2023,Mirassol,Avai,2,2
+2023,Mirassol,Botafogo-SP,1,0
+2023,Mirassol,Ceara,1,1
+2023,Mirassol,Chapecoense-SC,1,0
+2023,Mirassol,CRB,1,0
+2023,Mirassol,Criciuma,1,0
+2023,Mirassol,Guarani,0,0
+2023,Mirassol,Ituano,0,1
+2023,Mirassol,Juventude,0,1
+2023,Mirassol,Londrina,2,0
+2023,Mirassol,Novorizontino,0,2
+2023,Mirassol,Ponte Preta,1,0
+2023,Mirassol,Sampaio Corrêa,0,0
+2023,Mirassol,Sport Recife,2,1
+2023,Mirassol,Tombense,2,0
+2023,Mirassol,Vila Nova,1,1
+2023,Mirassol,Vitoria,2,0
+2023,Novorizontino,ABC,2,1
+2023,Novorizontino,Atletico GO,2,2
+2023,Novorizontino,Avai,2,0
+2023,Novorizontino,Botafogo-SP,0,1
+2023,Novorizontino,Ceara,4,1
+2023,Novorizontino,Chapecoense-SC,1,2
+2023,Novorizontino,CRB,0,1
+2023,Novorizontino,Criciuma,2,0
+2023,Novorizontino,Guarani,1,0
+2023,Novorizontino,Ituano,2,0
+2023,Novorizontino,Juventude,1,0
+2023,Novorizontino,Londrina,3,0
+2023,Novorizontino,Mirassol,2,1
+2023,Novorizontino,Ponte Preta,2,0
+2023,Novorizontino,Sampaio Corrêa,1,0
+2023,Novorizontino,Sport Recife,0,0
+2023,Novorizontino,Tombense,0,0
+2023,Novorizontino,Vila Nova,3,1
+2023,Novorizontino,Vitoria,1,2
+2023,Ponte Preta,ABC,0,0
+2023,Ponte Preta,Atletico GO,0,2
+2023,Ponte Preta,Avai,0,1
+2023,Ponte Preta,Botafogo-SP,2,0
+2023,Ponte Preta,Ceara,0,0
+2023,Ponte Preta,Chapecoense-SC,1,0
+2023,Ponte Preta,CRB,3,0
+2023,Ponte Preta,Criciuma,1,2
+2023,Ponte Preta,Guarani,1,1
+2023,Ponte Preta,Ituano,0,0
+2023,Ponte Preta,Juventude,0,0
+2023,Ponte Preta,Londrina,1,0
+2023,Ponte Preta,Mirassol,0,3
+2023,Ponte Preta,Novorizontino,1,0
+2023,Ponte Preta,Sampaio Corrêa,0,0
+2023,Ponte Preta,Sport Recife,1,1
+2023,Ponte Preta,Tombense,0,1
+2023,Ponte Preta,Vila Nova,1,0
+2023,Ponte Preta,Vitoria,2,2
+2023,Sampaio Corrêa,ABC,1,0
+2023,Sampaio Corrêa,Atletico GO,3,3
+2023,Sampaio Corrêa,Avai,4,0
+2023,Sampaio Corrêa,Botafogo-SP,0,0
+2023,Sampaio Corrêa,Ceara,1,1
+2023,Sampaio Corrêa,Chapecoense-SC,2,0
+2023,Sampaio Corrêa,CRB,1,1
+2023,Sampaio Corrêa,Criciuma,0,2
+2023,Sampaio Corrêa,Guarani,1,1
+2023,Sampaio Corrêa,Ituano,0,0
+2023,Sampaio Corrêa,Juventude,2,1
+2023,Sampaio Corrêa,Londrina,2,0
+2023,Sampaio Corrêa,Mirassol,1,3
+2023,Sampaio Corrêa,Novorizontino,1,1
+2023,Sampaio Corrêa,Ponte Preta,0,0
+2023,Sampaio Corrêa,Sport Recife,1,2
+2023,Sampaio Corrêa,Tombense,1,2
+2023,Sampaio Corrêa,Vila Nova,2,1
+2023,Sampaio Corrêa,Vitoria,0,1
+2023,Sport Recife,ABC,4,1
+2023,Sport Recife,Atletico GO,0,0
+2023,Sport Recife,Avai,2,1
+2023,Sport Recife,Botafogo-SP,3,0
+2023,Sport Recife,Ceara,2,0
+2023,Sport Recife,Chapecoense-SC,2,1
+2023,Sport Recife,CRB,2,0
+2023,Sport Recife,Criciuma,3,3
+2023,Sport Recife,Guarani,2,0
+2023,Sport Recife,Ituano,1,2
+2023,Sport Recife,Juventude,3,0
+2023,Sport Recife,Londrina,4,0
+2023,Sport Recife,Mirassol,0,0
+2023,Sport Recife,Novorizontino,1,0
+2023,Sport Recife,Ponte Preta,3,3
+2023,Sport Recife,Sampaio Corrêa,4,1
+2023,Sport Recife,Tombense,3,2
+2023,Sport Recife,Vila Nova,1,0
+2023,Sport Recife,Vitoria,1,2
+2023,Tombense,ABC,3,0
+2023,Tombense,Atletico GO,1,1
+2023,Tombense,Avai,0,1
+2023,Tombense,Botafogo-SP,0,0
+2023,Tombense,Ceara,2,2
+2023,Tombense,Chapecoense-SC,4,2
+2023,Tombense,CRB,2,1
+2023,Tombense,Criciuma,2,2
+2023,Tombense,Guarani,1,1
+2023,Tombense,Ituano,3,0
+2023,Tombense,Juventude,1,1
+2023,Tombense,Londrina,0,2
+2023,Tombense,Mirassol,0,1
+2023,Tombense,Novorizontino,1,2
+2023,Tombense,Ponte Preta,0,1
+2023,Tombense,Sampaio Corrêa,0,1
+2023,Tombense,Sport Recife,0,0
+2023,Tombense,Vila Nova,2,1
+2023,Tombense,Vitoria,1,2
+2023,Vila Nova,ABC,1,1
+2023,Vila Nova,Atletico GO,2,1
+2023,Vila Nova,Avai,1,1
+2023,Vila Nova,Botafogo-SP,3,1
+2023,Vila Nova,Ceara,3,1
+2023,Vila Nova,Chapecoense-SC,0,0
+2023,Vila Nova,CRB,0,1
+2023,Vila Nova,Criciuma,0,0
+2023,Vila Nova,Guarani,0,0
+2023,Vila Nova,Ituano,1,0
+2023,Vila Nova,Juventude,1,0
+2023,Vila Nova,Londrina,4,1
+2023,Vila Nova,Mirassol,2,0
+2023,Vila Nova,Novorizontino,2,1
+2023,Vila Nova,Ponte Preta,1,1
+2023,Vila Nova,Sampaio Corrêa,3,0
+2023,Vila Nova,Sport Recife,0,1
+2023,Vila Nova,Tombense,1,0
+2023,Vila Nova,Vitoria,1,0
+2023,Vitoria,ABC,2,0
+2023,Vitoria,Atletico GO,2,3
+2023,Vitoria,Avai,3,0
+2023,Vitoria,Botafogo-SP,2,0
+2023,Vitoria,Ceara,1,0
+2023,Vitoria,Chapecoense-SC,1,0
+2023,Vitoria,CRB,1,0
+2023,Vitoria,Criciuma,0,1
+2023,Vitoria,Guarani,2,0
+2023,Vitoria,Ituano,3,0
+2023,Vitoria,Juventude,0,0
+2023,Vitoria,Londrina,2,0
+2023,Vitoria,Mirassol,0,0
+2023,Vitoria,Novorizontino,2,1
+2023,Vitoria,Ponte Preta,3,0
+2023,Vitoria,Sampaio Corrêa,2,1
+2023,Vitoria,Sport Recife,1,0
+2023,Vitoria,Tombense,1,0
+2023,Vitoria,Vila Nova,1,1
+2024,Amazonas,America MG,1,0
+2024,Amazonas,Avai,2,1
+2024,Amazonas,Botafogo-SP,0,1
+2024,Amazonas,Brusque,2,1
+2024,Amazonas,Ceara,1,1
+2024,Amazonas,Chapecoense-SC,0,1
+2024,Amazonas,Coritiba,1,0
+2024,Amazonas,CRB,2,0
+2024,Amazonas,Goias,0,4
+2024,Amazonas,Guarani,1,1
+2024,Amazonas,Ituano,1,0
+2024,Amazonas,Mirassol,1,0
+2024,Amazonas,Novorizontino,1,0
+2024,Amazonas,Operário Ferroviário,2,1
+2024,Amazonas,Paysandu,1,1
+2024,Amazonas,Ponte Preta,2,1
+2024,Amazonas,Santos,1,0
+2024,Amazonas,Sport Recife,2,3
+2024,Amazonas,Vila Nova,1,2
+2024,America MG,Amazonas,0,0
+2024,America MG,Avai,1,1
+2024,America MG,Botafogo-SP,3,1
+2024,America MG,Brusque,3,0
+2024,America MG,Ceara,2,2
+2024,America MG,Chapecoense-SC,0,0
+2024,America MG,Coritiba,2,1
+2024,America MG,CRB,2,1
+2024,America MG,Goias,2,2
+2024,America MG,Guarani,3,0
+2024,America MG,Ituano,3,2
+2024,America MG,Mirassol,0,0
+2024,America MG,Novorizontino,2,0
+2024,America MG,Operário Ferroviário,2,0
+2024,America MG,Paysandu,2,0
+2024,America MG,Ponte Preta,2,0
+2024,America MG,Santos,2,1
+2024,America MG,Sport Recife,2,1
+2024,America MG,Vila Nova,3,1
+2024,Avai,Amazonas,1,1
+2024,Avai,America MG,2,2
+2024,Avai,Botafogo-SP,1,1
+2024,Avai,Brusque,0,0
+2024,Avai,Ceara,0,1
+2024,Avai,Chapecoense-SC,0,0
+2024,Avai,Coritiba,1,0
+2024,Avai,CRB,2,1
+2024,Avai,Goias,2,0
+2024,Avai,Guarani,3,2
+2024,Avai,Ituano,2,0
+2024,Avai,Mirassol,0,0
+2024,Avai,Novorizontino,0,1
+2024,Avai,Operário Ferroviário,1,0
+2024,Avai,Paysandu,1,0
+2024,Avai,Ponte Preta,2,1
+2024,Avai,Santos,0,2
+2024,Avai,Sport Recife,0,2
+2024,Avai,Vila Nova,3,0
+2024,Botafogo-SP,Amazonas,0,1
+2024,Botafogo-SP,America MG,1,1
+2024,Botafogo-SP,Avai,1,3
+2024,Botafogo-SP,Brusque,2,2
+2024,Botafogo-SP,Ceara,1,4
+2024,Botafogo-SP,Chapecoense-SC,0,0
+2024,Botafogo-SP,Coritiba,2,0
+2024,Botafogo-SP,CRB,0,0
+2024,Botafogo-SP,Goias,1,0
+2024,Botafogo-SP,Guarani,3,2
+2024,Botafogo-SP,Ituano,0,1
+2024,Botafogo-SP,Mirassol,0,0
+2024,Botafogo-SP,Novorizontino,0,1
+2024,Botafogo-SP,Operário Ferroviário,0,0
+2024,Botafogo-SP,Paysandu,1,1
+2024,Botafogo-SP,Ponte Preta,2,0
+2024,Botafogo-SP,Santos,0,1
+2024,Botafogo-SP,Sport Recife,1,1
+2024,Botafogo-SP,Vila Nova,1,0
+2024,Brusque,Amazonas,1,0
+2024,Brusque,America MG,0,0
+2024,Brusque,Avai,0,0
+2024,Brusque,Botafogo-SP,0,1
+2024,Brusque,Ceara,1,0
+2024,Brusque,Chapecoense-SC,0,1
+2024,Brusque,Coritiba,0,1
+2024,Brusque,CRB,1,2
+2024,Brusque,Goias,0,2
+2024,Brusque,Guarani,2,1
+2024,Brusque,Ituano,1,0
+2024,Brusque,Mirassol,3,1
+2024,Brusque,Novorizontino,0,0
+2024,Brusque,Operário Ferroviário,0,0
+2024,Brusque,Paysandu,1,0
+2024,Brusque,Ponte Preta,0,0
+2024,Brusque,Santos,0,1
+2024,Brusque,Sport Recife,1,0
+2024,Brusque,Vila Nova,3,1
+2024,Ceara,Amazonas,2,1
+2024,Ceara,America MG,1,0
+2024,Ceara,Avai,2,0
+2024,Ceara,Botafogo-SP,4,1
+2024,Ceara,Brusque,1,0
+2024,Ceara,Chapecoense-SC,2,1
+2024,Ceara,Coritiba,1,0
+2024,Ceara,CRB,2,2
+2024,Ceara,Goias,1,1
+2024,Ceara,Guarani,3,1
+2024,Ceara,Ituano,4,2
+2024,Ceara,Mirassol,1,2
+2024,Ceara,Novorizontino,1,0
+2024,Ceara,Operário Ferroviário,2,1
+2024,Ceara,Paysandu,2,1
+2024,Ceara,Ponte Preta,1,0
+2024,Ceara,Santos,0,1
+2024,Ceara,Sport Recife,0,0
+2024,Ceara,Vila Nova,4,0
+2024,Chapecoense-SC,Amazonas,2,0
+2024,Chapecoense-SC,America MG,2,2
+2024,Chapecoense-SC,Avai,1,0
+2024,Chapecoense-SC,Botafogo-SP,1,1
+2024,Chapecoense-SC,Brusque,1,1
+2024,Chapecoense-SC,Ceara,2,1
+2024,Chapecoense-SC,Coritiba,2,1
+2024,Chapecoense-SC,CRB,0,0
+2024,Chapecoense-SC,Goias,0,4
+2024,Chapecoense-SC,Guarani,0,4
+2024,Chapecoense-SC,Ituano,3,1
+2024,Chapecoense-SC,Mirassol,0,1
+2024,Chapecoense-SC,Novorizontino,0,2
+2024,Chapecoense-SC,Operário Ferroviário,0,1
+2024,Chapecoense-SC,Paysandu,1,2
+2024,Chapecoense-SC,Ponte Preta,0,0
+2024,Chapecoense-SC,Santos,3,2
+2024,Chapecoense-SC,Sport Recife,1,1
+2024,Chapecoense-SC,Vila Nova,1,1
+2024,Coritiba,Amazonas,3,1
+2024,Coritiba,America MG,1,0
+2024,Coritiba,Avai,1,0
+2024,Coritiba,Botafogo-SP,1,3
+2024,Coritiba,Brusque,1,0
+2024,Coritiba,Ceara,3,1
+2024,Coritiba,Chapecoense-SC,1,0
+2024,Coritiba,CRB,2,1
+2024,Coritiba,Goias,0,0
+2024,Coritiba,Guarani,1,0
+2024,Coritiba,Ituano,4,2
+2024,Coritiba,Mirassol,0,1
+2024,Coritiba,Novorizontino,2,2
+2024,Coritiba,Operário Ferroviário,3,0
+2024,Coritiba,Paysandu,1,1
+2024,Coritiba,Ponte Preta,1,1
+2024,Coritiba,Santos,0,2
+2024,Coritiba,Sport Recife,0,1
+2024,Coritiba,Vila Nova,1,1
+2024,CRB,Amazonas,0,0
+2024,CRB,America MG,2,1
+2024,CRB,Avai,1,2
+2024,CRB,Botafogo-SP,4,1
+2024,CRB,Brusque,1,1
+2024,CRB,Ceara,0,2
+2024,CRB,Chapecoense-SC,2,0
+2024,CRB,Coritiba,2,1
+2024,CRB,Goias,0,1
+2024,CRB,Guarani,1,0
+2024,CRB,Ituano,1,0
+2024,CRB,Mirassol,0,1
+2024,CRB,Novorizontino,0,1
+2024,CRB,Operário Ferroviário,1,1
+2024,CRB,Paysandu,3,2
+2024,CRB,Ponte Preta,0,1
+2024,CRB,Santos,1,1
+2024,CRB,Sport Recife,1,1
+2024,CRB,Vila Nova,1,0
+2024,Goias,Amazonas,1,0
+2024,Goias,America MG,2,1
+2024,Goias,Avai,2,1
+2024,Goias,Botafogo-SP,4,0
+2024,Goias,Brusque,4,1
+2024,Goias,Ceara,2,1
+2024,Goias,Chapecoense-SC,1,2
+2024,Goias,Coritiba,1,1
+2024,Goias,CRB,1,1
+2024,Goias,Guarani,1,0
+2024,Goias,Ituano,2,0
+2024,Goias,Mirassol,0,1
+2024,Goias,Novorizontino,1,0
+2024,Goias,Operário Ferroviário,3,0
+2024,Goias,Paysandu,1,1
+2024,Goias,Ponte Preta,3,0
+2024,Goias,Santos,3,1
+2024,Goias,Sport Recife,3,0
+2024,Goias,Vila Nova,0,1
+2024,Guarani,Amazonas,0,0
+2024,Guarani,America MG,1,2
+2024,Guarani,Avai,0,0
+2024,Guarani,Botafogo-SP,2,0
+2024,Guarani,Brusque,1,0
+2024,Guarani,Ceara,0,0
+2024,Guarani,Chapecoense-SC,0,1
+2024,Guarani,Coritiba,2,1
+2024,Guarani,CRB,2,1
+2024,Guarani,Goias,2,3
+2024,Guarani,Ituano,3,3
+2024,Guarani,Mirassol,1,0
+2024,Guarani,Novorizontino,0,2
+2024,Guarani,Operário Ferroviário,0,1
+2024,Guarani,Paysandu,0,0
+2024,Guarani,Ponte Preta,1,1
+2024,Guarani,Santos,1,1
+2024,Guarani,Sport Recife,0,1
+2024,Guarani,Vila Nova,2,0
+2024,Ituano,Amazonas,0,1
+2024,Ituano,America MG,0,0
+2024,Ituano,Avai,0,1
+2024,Ituano,Botafogo-SP,3,2
+2024,Ituano,Brusque,1,1
+2024,Ituano,Ceara,1,2
+2024,Ituano,Chapecoense-SC,2,1
+2024,Ituano,Coritiba,0,1
+2024,Ituano,CRB,1,2
+2024,Ituano,Goias,1,0
+2024,Ituano,Guarani,1,0
+2024,Ituano,Mirassol,3,2
+2024,Ituano,Novorizontino,1,3
+2024,Ituano,Operário Ferroviário,0,2
+2024,Ituano,Paysandu,3,5
+2024,Ituano,Ponte Preta,2,0
+2024,Ituano,Santos,0,2
+2024,Ituano,Sport Recife,1,0
+2024,Ituano,Vila Nova,0,0
+2024,Mirassol,Amazonas,0,0
+2024,Mirassol,America MG,1,0
+2024,Mirassol,Avai,0,0
+2024,Mirassol,Botafogo-SP,1,2
+2024,Mirassol,Brusque,2,0
+2024,Mirassol,Ceara,3,2
+2024,Mirassol,Chapecoense-SC,1,0
+2024,Mirassol,Coritiba,4,1
+2024,Mirassol,CRB,1,0
+2024,Mirassol,Goias,1,0
+2024,Mirassol,Guarani,3,0
+2024,Mirassol,Ituano,2,0
+2024,Mirassol,Novorizontino,1,0
+2024,Mirassol,Operário Ferroviário,1,0
+2024,Mirassol,Paysandu,2,1
+2024,Mirassol,Ponte Preta,3,0
+2024,Mirassol,Santos,0,0
+2024,Mirassol,Sport Recife,0,0
+2024,Mirassol,Vila Nova,1,0
+2024,Novorizontino,Amazonas,1,1
+2024,Novorizontino,America MG,1,1
+2024,Novorizontino,Avai,2,0
+2024,Novorizontino,Botafogo-SP,2,0
+2024,Novorizontino,Brusque,1,0
+2024,Novorizontino,Ceara,0,3
+2024,Novorizontino,Chapecoense-SC,1,0
+2024,Novorizontino,Coritiba,0,0
+2024,Novorizontino,CRB,2,1
+2024,Novorizontino,Goias,2,1
+2024,Novorizontino,Guarani,1,1
+2024,Novorizontino,Ituano,1,0
+2024,Novorizontino,Mirassol,1,1
+2024,Novorizontino,Operário Ferroviário,0,1
+2024,Novorizontino,Paysandu,1,1
+2024,Novorizontino,Ponte Preta,2,1
+2024,Novorizontino,Santos,3,1
+2024,Novorizontino,Sport Recife,1,3
+2024,Novorizontino,Vila Nova,2,0
+2024,Operário Ferroviário,Amazonas,1,0
+2024,Operário Ferroviário,America MG,1,0
+2024,Operário Ferroviário,Avai,1,0
+2024,Operário Ferroviário,Botafogo-SP,0,1
+2024,Operário Ferroviário,Brusque,0,0
+2024,Operário Ferroviário,Ceara,0,0
+2024,Operário Ferroviário,Chapecoense-SC,3,2
+2024,Operário Ferroviário,Coritiba,2,1
+2024,Operário Ferroviário,CRB,2,0
+2024,Operário Ferroviário,Goias,2,0
+2024,Operário Ferroviário,Guarani,1,0
+2024,Operário Ferroviário,Ituano,1,2
+2024,Operário Ferroviário,Mirassol,1,1
+2024,Operário Ferroviário,Novorizontino,0,0
+2024,Operário Ferroviário,Paysandu,1,1
+2024,Operário Ferroviário,Ponte Preta,1,1
+2024,Operário Ferroviário,Santos,1,0
+2024,Operário Ferroviário,Sport Recife,2,1
+2024,Operário Ferroviário,Vila Nova,2,3
+2024,Paysandu,Amazonas,0,1
+2024,Paysandu,America MG,2,0
+2024,Paysandu,Avai,0,0
+2024,Paysandu,Botafogo-SP,1,1
+2024,Paysandu,Brusque,1,0
+2024,Paysandu,Ceara,2,1
+2024,Paysandu,Chapecoense-SC,2,0
+2024,Paysandu,Coritiba,2,1
+2024,Paysandu,CRB,1,1
+2024,Paysandu,Goias,1,1
+2024,Paysandu,Guarani,2,1
+2024,Paysandu,Ituano,1,0
+2024,Paysandu,Mirassol,0,0
+2024,Paysandu,Novorizontino,1,3
+2024,Paysandu,Operário Ferroviário,1,1
+2024,Paysandu,Ponte Preta,1,0
+2024,Paysandu,Santos,0,3
+2024,Paysandu,Sport Recife,0,1
+2024,Paysandu,Vila Nova,2,1
+2024,Ponte Preta,Amazonas,3,0
+2024,Ponte Preta,America MG,0,2
+2024,Ponte Preta,Avai,1,0
+2024,Ponte Preta,Botafogo-SP,1,0
+2024,Ponte Preta,Brusque,2,0
+2024,Ponte Preta,Ceara,3,1
+2024,Ponte Preta,Chapecoense-SC,0,2
+2024,Ponte Preta,Coritiba,1,1
+2024,Ponte Preta,CRB,4,2
+2024,Ponte Preta,Goias,1,1
+2024,Ponte Preta,Guarani,0,1
+2024,Ponte Preta,Ituano,1,4
+2024,Ponte Preta,Mirassol,4,2
+2024,Ponte Preta,Novorizontino,1,0
+2024,Ponte Preta,Operário Ferroviário,0,1
+2024,Ponte Preta,Paysandu,1,2
+2024,Ponte Preta,Santos,1,2
+2024,Ponte Preta,Sport Recife,0,4
+2024,Ponte Preta,Vila Nova,2,0
+2024,Santos,Amazonas,0,0
+2024,Santos,America MG,2,1
+2024,Santos,Avai,0,1
+2024,Santos,Botafogo-SP,1,2
+2024,Santos,Brusque,4,0
+2024,Santos,Ceara,1,0
+2024,Santos,Chapecoense-SC,1,0
+2024,Santos,Coritiba,4,0
+2024,Santos,CRB,0,2
+2024,Santos,Goias,2,0
+2024,Santos,Guarani,4,1
+2024,Santos,Ituano,2,0
+2024,Santos,Mirassol,3,2
+2024,Santos,Novorizontino,1,1
+2024,Santos,Operário Ferroviário,1,0
+2024,Santos,Paysandu,2,0
+2024,Santos,Ponte Preta,2,2
+2024,Santos,Sport Recife,1,1
+2024,Santos,Vila Nova,3,0
+2024,Sport Recife,Amazonas,3,2
+2024,Sport Recife,America MG,1,1
+2024,Sport Recife,Avai,1,2
+2024,Sport Recife,Botafogo-SP,3,1
+2024,Sport Recife,Brusque,4,1
+2024,Sport Recife,Ceara,2,1
+2024,Sport Recife,Chapecoense-SC,1,1
+2024,Sport Recife,Coritiba,0,1
+2024,Sport Recife,CRB,2,0
+2024,Sport Recife,Goias,1,1
+2024,Sport Recife,Guarani,4,0
+2024,Sport Recife,Ituano,3,2
+2024,Sport Recife,Mirassol,1,0
+2024,Sport Recife,Novorizontino,1,2
+2024,Sport Recife,Operário Ferroviário,1,2
+2024,Sport Recife,Paysandu,1,0
+2024,Sport Recife,Ponte Preta,3,1
+2024,Sport Recife,Santos,2,1
+2024,Sport Recife,Vila Nova,2,0
+2024,Vila Nova,Amazonas,1,0
+2024,Vila Nova,America MG,1,0
+2024,Vila Nova,Avai,2,1
+2024,Vila Nova,Botafogo-SP,1,1
+2024,Vila Nova,Brusque,2,2
+2024,Vila Nova,Ceara,3,2
+2024,Vila Nova,Chapecoense-SC,3,2
+2024,Vila Nova,Coritiba,0,3
+2024,Vila Nova,CRB,1,0
+2024,Vila Nova,Goias,1,0
+2024,Vila Nova,Guarani,2,0
+2024,Vila Nova,Ituano,3,4
+2024,Vila Nova,Mirassol,1,0
+2024,Vila Nova,Novorizontino,2,1
+2024,Vila Nova,Operário Ferroviário,1,0
+2024,Vila Nova,Paysandu,2,2
+2024,Vila Nova,Ponte Preta,2,1
+2024,Vila Nova,Santos,1,1
+2024,Vila Nova,Sport Recife,2,0
+2025,Amazonas,America MG,2,2
+2025,Amazonas,Athletic,1,0
+2025,Amazonas,Athletico-PR,0,1
+2025,Amazonas,Atletico GO,1,1
+2025,Amazonas,Avai,0,2
+2025,Amazonas,Botafogo-SP,3,0
+2025,Amazonas,Chapecoense-SC,1,3
+2025,Amazonas,Coritiba,1,2
+2025,Amazonas,CRB,1,1
+2025,Amazonas,Criciuma,2,1
+2025,Amazonas,Cuiaba,2,0
+2025,Amazonas,Ferroviária,0,0
+2025,Amazonas,Goias,2,2
+2025,Amazonas,Novorizontino,0,0
+2025,Amazonas,Operário Ferroviário,2,0
+2025,Amazonas,Paysandu,1,1
+2025,Amazonas,Remo,1,3
+2025,Amazonas,Vila Nova,2,1
+2025,Amazonas,Volta Redonda,1,0
+2025,America MG,Amazonas,3,1
+2025,America MG,Athletic,0,1
+2025,America MG,Athletico-PR,2,2
+2025,America MG,Atletico GO,2,1
+2025,America MG,Avai,2,0
+2025,America MG,Botafogo-SP,1,0
+2025,America MG,Chapecoense-SC,0,1
+2025,America MG,Coritiba,1,0
+2025,America MG,CRB,1,1
+2025,America MG,Criciuma,1,1
+2025,America MG,Cuiaba,1,1
+2025,America MG,Ferroviária,1,2
+2025,America MG,Goias,1,0
+2025,America MG,Novorizontino,2,2
+2025,America MG,Operário Ferroviário,1,1
+2025,America MG,Paysandu,2,2
+2025,America MG,Remo,0,1
+2025,America MG,Vila Nova,1,1
+2025,America MG,Volta Redonda,2,1
+2025,Athletic,Amazonas,2,2
+2025,Athletic,America MG,0,2
+2025,Athletic,Athletico-PR,0,3
+2025,Athletic,Atletico GO,1,1
+2025,Athletic,Avai,4,0
+2025,Athletic,Botafogo-SP,2,0
+2025,Athletic,Chapecoense-SC,0,4
+2025,Athletic,Coritiba,1,1
+2025,Athletic,CRB,1,2
+2025,Athletic,Criciuma,1,1
+2025,Athletic,Cuiaba,0,2
+2025,Athletic,Ferroviária,2,1
+2025,Athletic,Goias,1,1
+2025,Athletic,Novorizontino,0,2
+2025,Athletic,Operário Ferroviário,2,1
+2025,Athletic,Paysandu,2,1
+2025,Athletic,Remo,1,2
+2025,Athletic,Vila Nova,0,1
+2025,Athletic,Volta Redonda,2,1
+2025,Athletico-PR,Amazonas,2,0
+2025,Athletico-PR,America MG,1,0
+2025,Athletico-PR,Athletic,1,0
+2025,Athletico-PR,Atletico GO,0,1
+2025,Athletico-PR,Avai,1,1
+2025,Athletico-PR,Botafogo-SP,1,4
+2025,Athletico-PR,Chapecoense-SC,1,1
+2025,Athletico-PR,Coritiba,0,1
+2025,Athletico-PR,CRB,2,0
+2025,Athletico-PR,Criciuma,2,1
+2025,Athletico-PR,Cuiaba,1,1
+2025,Athletico-PR,Ferroviária,1,1
+2025,Athletico-PR,Goias,0,1
+2025,Athletico-PR,Novorizontino,2,1
+2025,Athletico-PR,Operário Ferroviário,1,0
+2025,Athletico-PR,Paysandu,1,1
+2025,Athletico-PR,Remo,2,1
+2025,Athletico-PR,Vila Nova,2,0
+2025,Athletico-PR,Volta Redonda,2,0
+2025,Atletico GO,Amazonas,2,0
+2025,Atletico GO,America MG,1,0
+2025,Atletico GO,Athletic,4,2
+2025,Atletico GO,Athletico-PR,3,0
+2025,Atletico GO,Avai,2,1
+2025,Atletico GO,Botafogo-SP,2,0
+2025,Atletico GO,Chapecoense-SC,0,0
+2025,Atletico GO,Coritiba,0,0
+2025,Atletico GO,CRB,2,1
+2025,Atletico GO,Criciuma,0,1
+2025,Atletico GO,Cuiaba,1,1
+2025,Atletico GO,Ferroviária,1,3
+2025,Atletico GO,Goias,1,2
+2025,Atletico GO,Novorizontino,1,0
+2025,Atletico GO,Operário Ferroviário,0,0
+2025,Atletico GO,Paysandu,2,1
+2025,Atletico GO,Remo,1,1
+2025,Atletico GO,Vila Nova,1,0
+2025,Atletico GO,Volta Redonda,2,0
+2025,Avai,Amazonas,1,2
+2025,Avai,America MG,3,0
+2025,Avai,Athletic,2,1
+2025,Avai,Athletico-PR,1,2
+2025,Avai,Atletico GO,0,0
+2025,Avai,Botafogo-SP,5,0
+2025,Avai,Chapecoense-SC,2,1
+2025,Avai,Coritiba,0,2
+2025,Avai,CRB,1,0
+2025,Avai,Criciuma,1,1
+2025,Avai,Cuiaba,2,0
+2025,Avai,Ferroviária,2,2
+2025,Avai,Goias,2,1
+2025,Avai,Novorizontino,1,1
+2025,Avai,Operário Ferroviário,1,0
+2025,Avai,Paysandu,0,0
+2025,Avai,Remo,3,1
+2025,Avai,Vila Nova,1,1
+2025,Avai,Volta Redonda,3,0
+2025,Botafogo-SP,Amazonas,1,0
+2025,Botafogo-SP,America MG,2,1
+2025,Botafogo-SP,Athletic,0,3
+2025,Botafogo-SP,Athletico-PR,1,3
+2025,Botafogo-SP,Atletico GO,1,1
+2025,Botafogo-SP,Avai,0,0
+2025,Botafogo-SP,Chapecoense-SC,1,0
+2025,Botafogo-SP,Coritiba,0,0
+2025,Botafogo-SP,CRB,2,1
+2025,Botafogo-SP,Criciuma,0,2
+2025,Botafogo-SP,Cuiaba,2,2
+2025,Botafogo-SP,Ferroviária,1,2
+2025,Botafogo-SP,Goias,0,1
+2025,Botafogo-SP,Novorizontino,0,0
+2025,Botafogo-SP,Operário Ferroviário,1,1
+2025,Botafogo-SP,Paysandu,1,0
+2025,Botafogo-SP,Remo,2,2
+2025,Botafogo-SP,Vila Nova,2,0
+2025,Botafogo-SP,Volta Redonda,0,0
+2025,Chapecoense-SC,Amazonas,4,0
+2025,Chapecoense-SC,America MG,0,1
+2025,Chapecoense-SC,Athletic,1,0
+2025,Chapecoense-SC,Athletico-PR,2,3
+2025,Chapecoense-SC,Atletico GO,1,0
+2025,Chapecoense-SC,Avai,0,1
+2025,Chapecoense-SC,Botafogo-SP,1,1
+2025,Chapecoense-SC,Coritiba,1,2
+2025,Chapecoense-SC,CRB,3,2
+2025,Chapecoense-SC,Criciuma,2,1
+2025,Chapecoense-SC,Cuiaba,2,1
+2025,Chapecoense-SC,Ferroviária,2,1
+2025,Chapecoense-SC,Goias,1,2
+2025,Chapecoense-SC,Novorizontino,1,0
+2025,Chapecoense-SC,Operário Ferroviário,2,0
+2025,Chapecoense-SC,Paysandu,2,0
+2025,Chapecoense-SC,Remo,1,1
+2025,Chapecoense-SC,Vila Nova,2,2
+2025,Chapecoense-SC,Volta Redonda,4,2
+2025,Coritiba,Amazonas,1,1
+2025,Coritiba,America MG,1,0
+2025,Coritiba,Athletic,0,0
+2025,Coritiba,Athletico-PR,0,0
+2025,Coritiba,Atletico GO,2,1
+2025,Coritiba,Avai,2,1
+2025,Coritiba,Botafogo-SP,2,0
+2025,Coritiba,Chapecoense-SC,0,0
+2025,Coritiba,CRB,0,0
+2025,Coritiba,Criciuma,0,2
+2025,Coritiba,Cuiaba,2,0
+2025,Coritiba,Ferroviária,4,0
+2025,Coritiba,Goias,0,0
+2025,Coritiba,Novorizontino,0,0
+2025,Coritiba,Operário Ferroviário,2,0
+2025,Coritiba,Paysandu,2,5
+2025,Coritiba,Remo,0,0
+2025,Coritiba,Vila Nova,1,0
+2025,Coritiba,Volta Redonda,2,0
+2025,CRB,Amazonas,2,0
+2025,CRB,America MG,1,2
+2025,CRB,Athletic,1,0
+2025,CRB,Athletico-PR,0,1
+2025,CRB,Atletico GO,2,1
+2025,CRB,Avai,1,0
+2025,CRB,Botafogo-SP,3,2
+2025,CRB,Chapecoense-SC,1,0
+2025,CRB,Coritiba,0,1
+2025,CRB,Criciuma,1,0
+2025,CRB,Cuiaba,1,1
+2025,CRB,Ferroviária,2,2
+2025,CRB,Goias,2,0
+2025,CRB,Novorizontino,4,0
+2025,CRB,Operário Ferroviário,2,2
+2025,CRB,Paysandu,2,0
+2025,CRB,Remo,2,0
+2025,CRB,Vila Nova,2,0
+2025,CRB,Volta Redonda,1,0
+2025,Criciuma,Amazonas,3,2
+2025,Criciuma,America MG,2,1
+2025,Criciuma,Athletic,4,0
+2025,Criciuma,Athletico-PR,4,2
+2025,Criciuma,Atletico GO,1,0
+2025,Criciuma,Avai,1,2
+2025,Criciuma,Botafogo-SP,2,0
+2025,Criciuma,Chapecoense-SC,2,0
+2025,Criciuma,Coritiba,0,1
+2025,Criciuma,CRB,1,0
+2025,Criciuma,Cuiaba,1,0
+2025,Criciuma,Ferroviária,2,1
+2025,Criciuma,Goias,1,2
+2025,Criciuma,Novorizontino,2,0
+2025,Criciuma,Operário Ferroviário,1,2
+2025,Criciuma,Paysandu,2,4
+2025,Criciuma,Remo,1,1
+2025,Criciuma,Vila Nova,1,0
+2025,Criciuma,Volta Redonda,0,0
+2025,Cuiaba,Amazonas,3,1
+2025,Cuiaba,America MG,3,1
+2025,Cuiaba,Athletic,2,1
+2025,Cuiaba,Athletico-PR,2,1
+2025,Cuiaba,Atletico GO,2,2
+2025,Cuiaba,Avai,2,2
+2025,Cuiaba,Botafogo-SP,0,1
+2025,Cuiaba,Chapecoense-SC,1,0
+2025,Cuiaba,Coritiba,1,0
+2025,Cuiaba,CRB,1,0
+2025,Cuiaba,Criciuma,1,0
+2025,Cuiaba,Ferroviária,1,0
+2025,Cuiaba,Goias,0,1
+2025,Cuiaba,Novorizontino,0,1
+2025,Cuiaba,Operário Ferroviário,2,3
+2025,Cuiaba,Paysandu,1,0
+2025,Cuiaba,Remo,1,3
+2025,Cuiaba,Vila Nova,1,0
+2025,Cuiaba,Volta Redonda,2,0
+2025,Ferroviária,Amazonas,2,1
+2025,Ferroviária,America MG,1,3
+2025,Ferroviária,Athletic,1,2
+2025,Ferroviária,Athletico-PR,1,2
+2025,Ferroviária,Atletico GO,2,0
+2025,Ferroviária,Avai,1,1
+2025,Ferroviária,Botafogo-SP,1,1
+2025,Ferroviária,Chapecoense-SC,0,1
+2025,Ferroviária,Coritiba,2,1
+2025,Ferroviária,CRB,1,0
+2025,Ferroviária,Criciuma,0,0
+2025,Ferroviária,Cuiaba,2,2
+2025,Ferroviária,Goias,1,1
+2025,Ferroviária,Novorizontino,1,2
+2025,Ferroviária,Operário Ferroviário,0,0
+2025,Ferroviária,Paysandu,2,2
+2025,Ferroviária,Remo,1,1
+2025,Ferroviária,Vila Nova,1,3
+2025,Ferroviária,Volta Redonda,0,0
+2025,Goias,Amazonas,1,0
+2025,Goias,America MG,1,0
+2025,Goias,Athletic,1,2
+2025,Goias,Athletico-PR,0,1
+2025,Goias,Atletico GO,0,0
+2025,Goias,Avai,2,1
+2025,Goias,Botafogo-SP,2,3
+2025,Goias,Chapecoense-SC,1,3
+2025,Goias,Coritiba,1,0
+2025,Goias,CRB,1,2
+2025,Goias,Criciuma,1,1
+2025,Goias,Cuiaba,3,1
+2025,Goias,Ferroviária,2,0
+2025,Goias,Novorizontino,1,0
+2025,Goias,Operário Ferroviário,2,1
+2025,Goias,Paysandu,1,0
+2025,Goias,Remo,1,1
+2025,Goias,Vila Nova,2,2
+2025,Goias,Volta Redonda,2,0
+2025,Novorizontino,Amazonas,1,1
+2025,Novorizontino,America MG,3,1
+2025,Novorizontino,Athletic,1,0
+2025,Novorizontino,Athletico-PR,2,1
+2025,Novorizontino,Atletico GO,1,1
+2025,Novorizontino,Avai,1,1
+2025,Novorizontino,Botafogo-SP,1,1
+2025,Novorizontino,Chapecoense-SC,1,0
+2025,Novorizontino,Coritiba,1,2
+2025,Novorizontino,CRB,3,0
+2025,Novorizontino,Criciuma,1,1
+2025,Novorizontino,Cuiaba,3,0
+2025,Novorizontino,Ferroviária,2,2
+2025,Novorizontino,Goias,1,0
+2025,Novorizontino,Operário Ferroviário,3,0
+2025,Novorizontino,Paysandu,3,1
+2025,Novorizontino,Remo,1,1
+2025,Novorizontino,Vila Nova,1,1
+2025,Novorizontino,Volta Redonda,1,0
+2025,Operário Ferroviário,Amazonas,2,1
+2025,Operário Ferroviário,America MG,1,0
+2025,Operário Ferroviário,Athletic,1,4
+2025,Operário Ferroviário,Athletico-PR,2,2
+2025,Operário Ferroviário,Atletico GO,3,0
+2025,Operário Ferroviário,Avai,0,0
+2025,Operário Ferroviário,Botafogo-SP,3,0
+2025,Operário Ferroviário,Chapecoense-SC,1,2
+2025,Operário Ferroviário,Coritiba,1,0
+2025,Operário Ferroviário,CRB,1,1
+2025,Operário Ferroviário,Criciuma,1,0
+2025,Operário Ferroviário,Cuiaba,1,1
+2025,Operário Ferroviário,Ferroviária,2,1
+2025,Operário Ferroviário,Goias,1,2
+2025,Operário Ferroviário,Novorizontino,2,0
+2025,Operário Ferroviário,Paysandu,0,0
+2025,Operário Ferroviário,Remo,0,1
+2025,Operário Ferroviário,Vila Nova,2,2
+2025,Operário Ferroviário,Volta Redonda,2,1
+2025,Paysandu,Amazonas,2,2
+2025,Paysandu,America MG,0,0
+2025,Paysandu,Athletic,1,1
+2025,Paysandu,Athletico-PR,1,2
+2025,Paysandu,Atletico GO,2,2
+2025,Paysandu,Avai,1,2
+2025,Paysandu,Botafogo-SP,1,0
+2025,Paysandu,Chapecoense-SC,0,2
+2025,Paysandu,Coritiba,1,2
+2025,Paysandu,CRB,1,1
+2025,Paysandu,Criciuma,0,1
+2025,Paysandu,Cuiaba,1,1
+2025,Paysandu,Ferroviária,2,1
+2025,Paysandu,Goias,0,0
+2025,Paysandu,Novorizontino,0,1
+2025,Paysandu,Operário Ferroviário,1,2
+2025,Paysandu,Remo,2,3
+2025,Paysandu,Vila Nova,0,1
+2025,Paysandu,Volta Redonda,1,2
+2025,Remo,Amazonas,1,0
+2025,Remo,America MG,2,0
+2025,Remo,Athletic,3,1
+2025,Remo,Athletico-PR,2,1
+2025,Remo,Atletico GO,0,1
+2025,Remo,Avai,2,1
+2025,Remo,Botafogo-SP,1,1
+2025,Remo,Chapecoense-SC,1,1
+2025,Remo,Coritiba,1,0
+2025,Remo,CRB,4,2
+2025,Remo,Criciuma,0,1
+2025,Remo,Cuiaba,0,0
+2025,Remo,Ferroviária,0,2
+2025,Remo,Goias,3,1
+2025,Remo,Novorizontino,1,1
+2025,Remo,Operário Ferroviário,2,1
+2025,Remo,Paysandu,0,1
+2025,Remo,Vila Nova,2,0
+2025,Remo,Volta Redonda,1,1
+2025,Vila Nova,Amazonas,1,0
+2025,Vila Nova,America MG,0,3
+2025,Vila Nova,Athletic,1,1
+2025,Vila Nova,Athletico-PR,2,1
+2025,Vila Nova,Atletico GO,1,0
+2025,Vila Nova,Avai,2,2
+2025,Vila Nova,Botafogo-SP,2,0
+2025,Vila Nova,Chapecoense-SC,1,0
+2025,Vila Nova,Coritiba,1,2
+2025,Vila Nova,CRB,2,0
+2025,Vila Nova,Criciuma,1,1
+2025,Vila Nova,Cuiaba,2,2
+2025,Vila Nova,Ferroviária,2,2
+2025,Vila Nova,Goias,2,0
+2025,Vila Nova,Novorizontino,0,1
+2025,Vila Nova,Operário Ferroviário,0,0
+2025,Vila Nova,Paysandu,1,0
+2025,Vila Nova,Remo,1,1
+2025,Vila Nova,Volta Redonda,2,2
+2025,Volta Redonda,Amazonas,1,1
+2025,Volta Redonda,America MG,1,0
+2025,Volta Redonda,Athletic,0,2
+2025,Volta Redonda,Athletico-PR,3,2
+2025,Volta Redonda,Atletico GO,3,0
+2025,Volta Redonda,Avai,1,1
+2025,Volta Redonda,Botafogo-SP,0,1
+2025,Volta Redonda,Chapecoense-SC,1,1
+2025,Volta Redonda,Coritiba,0,1
+2025,Volta Redonda,CRB,0,1
+2025,Volta Redonda,Criciuma,0,0
+2025,Volta Redonda,Cuiaba,0,1
+2025,Volta Redonda,Ferroviária,0,0
+2025,Volta Redonda,Goias,0,0
+2025,Volta Redonda,Novorizontino,0,0
+2025,Volta Redonda,Operário Ferroviário,1,0
+2025,Volta Redonda,Paysandu,1,0
+2025,Volta Redonda,Remo,2,1
+2025,Volta Redonda,Vila Nova,2,1
+2026,America MG,Athletic,1,3
+2026,America MG,Atletico GO,1,2
+2026,America MG,Avai,0,2
+2026,America MG,Botafogo-SP,1,2
+2026,America MG,Ceara,1,1
+2026,America MG,CRB,1,2
+2026,America MG,Criciuma,0,1
+2026,America MG,Cuiaba,1,0
+2026,America MG,Fortaleza,0,1
+2026,America MG,Goias,1,0
+2026,America MG,Juventude,0,1
+2026,America MG,Londrina,1,1
+2026,America MG,Nautico,2,1
+2026,America MG,Novorizontino,0,3
+2026,America MG,Operário Ferroviário,1,0
+2026,America MG,Ponte Preta,2,0
+2026,America MG,São Bernardo,0,2
+2026,America MG,Sport Recife,0,0
+2026,America MG,Vila Nova,1,2
+2026,Athletic,America MG,1,1
+2026,Athletic,Atletico GO,2,3
+2026,Athletic,Avai,1,0
+2026,Athletic,Botafogo-SP,1,1
+2026,Athletic,Ceara,2,1
+2026,Athletic,CRB,0,2
+2026,Athletic,Criciuma,2,0
+2026,Athletic,Cuiaba,0,0
+2026,Athletic,Fortaleza,1,0
+2026,Athletic,Goias,1,1
+2026,Athletic,Juventude,1,1
+2026,Athletic,Londrina,2,2
+2026,Athletic,Nautico,0,1
+2026,Athletic,Novorizontino,1,4
+2026,Athletic,Operário Ferroviário,0,1
+2026,Athletic,Ponte Preta,2,1
+2026,Athletic,São Bernardo,2,1
+2026,Athletic,Sport Recife,1,2
+2026,Athletic,Vila Nova,5,0
+2026,Atletico GO,America MG,2,0
+2026,Atletico GO,Athletic,0,0
+2026,Atletico GO,Avai,2,1
+2026,Atletico GO,Botafogo-SP,3,0
+2026,Atletico GO,Ceara,2,1
+2026,Atletico GO,CRB,3,3
+2026,Atletico GO,Criciuma,4,0
+2026,Atletico GO,Cuiaba,1,0
+2026,Atletico GO,Fortaleza,1,0
+2026,Atletico GO,Goias,1,1
+2026,Atletico GO,Juventude,0,0
+2026,Atletico GO,Londrina,2,1
+2026,Atletico GO,Nautico,1,2
+2026,Atletico GO,Novorizontino,0,1
+2026,Atletico GO,Operário Ferroviário,3,1
+2026,Atletico GO,Ponte Preta,2,0
+2026,Atletico GO,São Bernardo,0,1
+2026,Atletico GO,Sport Recife,1,1
+2026,Atletico GO,Vila Nova,0,2
+2026,Avai,America MG,2,1
+2026,Avai,Athletic,0,0
+2026,Avai,Atletico GO,0,1
+2026,Avai,Botafogo-SP,0,2
+2026,Avai,Ceara,0,1
+2026,Avai,CRB,0,1
+2026,Avai,Criciuma,1,2
+2026,Avai,Cuiaba,1,0
+2026,Avai,Fortaleza,0,0
+2026,Avai,Goias,0,2
+2026,Avai,Juventude,2,0
+2026,Avai,Londrina,2,1
+2026,Avai,Nautico,2,0
+2026,Avai,Novorizontino,3,3
+2026,Avai,Operário Ferroviário,0,0
+2026,Avai,Ponte Preta,1,2
+2026,Avai,São Bernardo,2,1
+2026,Avai,Sport Recife,2,1
+2026,Avai,Vila Nova,1,1
+2026,Botafogo-SP,America MG,2,1
+2026,Botafogo-SP,Athletic,1,2
+2026,Botafogo-SP,Atletico GO,1,1
+2026,Botafogo-SP,Avai,3,1
+2026,Botafogo-SP,Ceara,1,0
+2026,Botafogo-SP,CRB,0,1
+2026,Botafogo-SP,Criciuma,1,1
+2026,Botafogo-SP,Cuiaba,1,2
+2026,Botafogo-SP,Fortaleza,4,0
+2026,Botafogo-SP,Goias,1,3
+2026,Botafogo-SP,Juventude,4,2
+2026,Botafogo-SP,Londrina,4,0
+2026,Botafogo-SP,Nautico,1,1
+2026,Botafogo-SP,Novorizontino,1,3
+2026,Botafogo-SP,Operário Ferroviário,2,1
+2026,Botafogo-SP,Ponte Preta,2,0
+2026,Botafogo-SP,São Bernardo,1,2
+2026,Botafogo-SP,Sport Recife,1,1
+2026,Botafogo-SP,Vila Nova,0,1
+2026,Ceara,America MG,0,1
+2026,Ceara,Athletic,0,0
+2026,Ceara,Atletico GO,0,1
+2026,Ceara,Avai,2,1
+2026,Ceara,Botafogo-SP,0,1
+2026,Ceara,CRB,0,1
+2026,Ceara,Criciuma,1,0
+2026,Ceara,Cuiaba,1,3
+2026,Ceara,Fortaleza,2,1
+2026,Ceara,Goias,0,2
+2026,Ceara,Juventude,2,2
+2026,Ceara,Londrina,2,1
+2026,Ceara,Nautico,1,0
+2026,Ceara,Novorizontino,2,1
+2026,Ceara,Operário Ferroviário,1,2
+2026,Ceara,Ponte Preta,2,0
+2026,Ceara,São Bernardo,1,1
+2026,Ceara,Sport Recife,2,1
+2026,Ceara,Vila Nova,3,3
+2026,CRB,America MG,3,1
+2026,CRB,Athletic,2,3
+2026,CRB,Atletico GO,3,1
+2026,CRB,Avai,0,1
+2026,CRB,Botafogo-SP,0,1
+2026,CRB,Ceara,1,1
+2026,CRB,Criciuma,2,1
+2026,CRB,Cuiaba,3,0
+2026,CRB,Fortaleza,1,1
+2026,CRB,Goias,2,2
+2026,CRB,Juventude,0,1
+2026,CRB,Londrina,2,1
+2026,CRB,Nautico,2,1
+2026,CRB,Novorizontino,0,0
+2026,CRB,Operário Ferroviário,3,0
+2026,CRB,Ponte Preta,4,2
+2026,CRB,São Bernardo,2,3
+2026,CRB,Sport Recife,2,1
+2026,CRB,Vila Nova,2,0
+2026,Criciuma,America MG,1,0
+2026,Criciuma,Athletic,1,1
+2026,Criciuma,Atletico GO,1,1
+2026,Criciuma,Avai,3,0
+2026,Criciuma,Botafogo-SP,1,0
+2026,Criciuma,Ceara,1,1
+2026,Criciuma,CRB,3,1
+2026,Criciuma,Cuiaba,2,0
+2026,Criciuma,Fortaleza,0,2
+2026,Criciuma,Goias,1,0
+2026,Criciuma,Juventude,0,2
+2026,Criciuma,Londrina,1,0
+2026,Criciuma,Nautico,0,0
+2026,Criciuma,Novorizontino,0,1
+2026,Criciuma,Operário Ferroviário,0,2
+2026,Criciuma,Ponte Preta,2,0
+2026,Criciuma,São Bernardo,1,0
+2026,Criciuma,Sport Recife,1,0
+2026,Criciuma,Vila Nova,2,0
+2026,Cuiaba,America MG,1,0
+2026,Cuiaba,Athletic,3,0
+2026,Cuiaba,Atletico GO,0,1
+2026,Cuiaba,Avai,0,1
+2026,Cuiaba,Botafogo-SP,1,1
+2026,Cuiaba,Ceara,0,2
+2026,Cuiaba,CRB,2,0
+2026,Cuiaba,Criciuma,1,1
+2026,Cuiaba,Fortaleza,1,1
+2026,Cuiaba,Goias,1,1
+2026,Cuiaba,Juventude,1,2
+2026,Cuiaba,Londrina,2,2
+2026,Cuiaba,Nautico,3,0
+2026,Cuiaba,Novorizontino,0,0
+2026,Cuiaba,Operário Ferroviário,1,0
+2026,Cuiaba,Ponte Preta,2,0
+2026,Cuiaba,São Bernardo,1,2
+2026,Cuiaba,Sport Recife,0,0
+2026,Cuiaba,Vila Nova,1,0
+2026,Fortaleza,America MG,0,3
+2026,Fortaleza,Athletic,2,2
+2026,Fortaleza,Atletico GO,0,0
+2026,Fortaleza,Avai,1,0
+2026,Fortaleza,Botafogo-SP,1,0
+2026,Fortaleza,Ceara,1,1
+2026,Fortaleza,CRB,2,2
+2026,Fortaleza,Criciuma,3,2
+2026,Fortaleza,Cuiaba,0,0
+2026,Fortaleza,Goias,4,1
+2026,Fortaleza,Juventude,2,1
+2026,Fortaleza,Londrina,3,0
+2026,Fortaleza,Nautico,1,1
+2026,Fortaleza,Novorizontino,1,0
+2026,Fortaleza,Operário Ferroviário,1,1
+2026,Fortaleza,Ponte Preta,2,0
+2026,Fortaleza,São Bernardo,1,1
+2026,Fortaleza,Sport Recife,2,1
+2026,Fortaleza,Vila Nova,1,0
+2026,Goias,America MG,3,1
+2026,Goias,Athletic,2,1
+2026,Goias,Atletico GO,0,1
+2026,Goias,Avai,2,1
+2026,Goias,Botafogo-SP,1,0
+2026,Goias,Ceara,2,0
+2026,Goias,CRB,2,1
+2026,Goias,Criciuma,1,0
+2026,Goias,Cuiaba,0,2
+2026,Goias,Fortaleza,0,1
+2026,Goias,Juventude,0,1
+2026,Goias,Londrina,1,0
+2026,Goias,Nautico,0,0
+2026,Goias,Novorizontino,0,4
+2026,Goias,Operário Ferroviário,0,3
+2026,Goias,Ponte Preta,1,0
+2026,Goias,São Bernardo,2,1
+2026,Goias,Sport Recife,1,1
+2026,Goias,Vila Nova,1,0
+2026,Juventude,America MG,3,0
+2026,Juventude,Athletic,0,2
+2026,Juventude,Atletico GO,2,2
+2026,Juventude,Avai,1,0
+2026,Juventude,Botafogo-SP,2,0
+2026,Juventude,Ceara,2,0
+2026,Juventude,CRB,2,1
+2026,Juventude,Criciuma,0,0
+2026,Juventude,Cuiaba,2,0
+2026,Juventude,Fortaleza,0,0
+2026,Juventude,Goias,2,0
+2026,Juventude,Londrina,1,0
+2026,Juventude,Nautico,4,0
+2026,Juventude,Novorizontino,0,0
+2026,Juventude,Operário Ferroviário,3,0
+2026,Juventude,Ponte Preta,3,0
+2026,Juventude,São Bernardo,2,2
+2026,Juventude,Sport Recife,0,1
+2026,Juventude,Vila Nova,1,0
+2026,Londrina,America MG,1,3
+2026,Londrina,Athletic,2,0
+2026,Londrina,Atletico GO,0,0
+2026,Londrina,Avai,3,2
+2026,Londrina,Botafogo-SP,0,0
+2026,Londrina,Ceara,0,0
+2026,Londrina,CRB,5,0
+2026,Londrina,Criciuma,0,2
+2026,Londrina,Cuiaba,1,0
+2026,Londrina,Fortaleza,1,2
+2026,Londrina,Goias,2,2
+2026,Londrina,Juventude,0,0
+2026,Londrina,Nautico,2,1
+2026,Londrina,Novorizontino,1,4
+2026,Londrina,Operário Ferroviário,1,2
+2026,Londrina,Ponte Preta,6,0
+2026,Londrina,São Bernardo,1,3
+2026,Londrina,Sport Recife,1,2
+2026,Londrina,Vila Nova,0,1
+2026,Nautico,America MG,4,0
+2026,Nautico,Athletic,2,1
+2026,Nautico,Atletico GO,1,1
+2026,Nautico,Avai,1,0
+2026,Nautico,Botafogo-SP,1,0
+2026,Nautico,Ceara,1,0
+2026,Nautico,CRB,0,3
+2026,Nautico,Criciuma,0,1
+2026,Nautico,Cuiaba,1,0
+2026,Nautico,Fortaleza,0,1
+2026,Nautico,Goias,0,1
+2026,Nautico,Juventude,0,0
+2026,Nautico,Londrina,2,1
+2026,Nautico,Novorizontino,0,2
+2026,Nautico,Operário Ferroviário,3,3
+2026,Nautico,Ponte Preta,1,0
+2026,Nautico,São Bernardo,0,3
+2026,Nautico,Sport Recife,3,1
+2026,Nautico,Vila Nova,0,2
+2026,Novorizontino,America MG,3,0
+2026,Novorizontino,Athletic,2,1
+2026,Novorizontino,Atletico GO,3,0
+2026,Novorizontino,Avai,3,1
+2026,Novorizontino,Botafogo-SP,1,0
+2026,Novorizontino,Ceara,2,1
+2026,Novorizontino,CRB,1,1
+2026,Novorizontino,Criciuma,0,1
+2026,Novorizontino,Cuiaba,1,1
+2026,Novorizontino,Fortaleza,2,1
+2026,Novorizontino,Goias,3,0
+2026,Novorizontino,Juventude,0,1
+2026,Novorizontino,Londrina,1,3
+2026,Novorizontino,Nautico,2,2
+2026,Novorizontino,Operário Ferroviário,2,1
+2026,Novorizontino,Ponte Preta,5,1
+2026,Novorizontino,São Bernardo,0,0
+2026,Novorizontino,Sport Recife,2,1
+2026,Novorizontino,Vila Nova,2,1
+2026,Operário Ferroviário,America MG,1,0
+2026,Operário Ferroviário,Athletic,1,0
+2026,Operário Ferroviário,Atletico GO,1,0
+2026,Operário Ferroviário,Avai,1,2
+2026,Operário Ferroviário,Botafogo-SP,1,2
+2026,Operário Ferroviário,Ceara,2,2
+2026,Operário Ferroviário,CRB,3,0
+2026,Operário Ferroviário,Criciuma,1,1
+2026,Operário Ferroviário,Cuiaba,0,0
+2026,Operário Ferroviário,Fortaleza,0,0
+2026,Operário Ferroviário,Goias,0,2
+2026,Operário Ferroviário,Juventude,2,1
+2026,Operário Ferroviário,Londrina,3,0
+2026,Operário Ferroviário,Nautico,2,6
+2026,Operário Ferroviário,Novorizontino,2,1
+2026,Operário Ferroviário,Ponte Preta,3,2
+2026,Operário Ferroviário,São Bernardo,1,3
+2026,Operário Ferroviário,Sport Recife,3,2
+2026,Operário Ferroviário,Vila Nova,0,0
+2026,Ponte Preta,America MG,1,0
+2026,Ponte Preta,Athletic,1,1
+2026,Ponte Preta,Atletico GO,1,1
+2026,Ponte Preta,Avai,0,2
+2026,Ponte Preta,Botafogo-SP,0,0
+2026,Ponte Preta,Ceara,1,1
+2026,Ponte Preta,CRB,1,0
+2026,Ponte Preta,Criciuma,1,2
+2026,Ponte Preta,Cuiaba,1,2
+2026,Ponte Preta,Fortaleza,2,2
+2026,Ponte Preta,Goias,1,2
+2026,Ponte Preta,Juventude,0,2
+2026,Ponte Preta,Londrina,1,4
+2026,Ponte Preta,Nautico,1,1
+2026,Ponte Preta,Novorizontino,0,2
+2026,Ponte Preta,Operário Ferroviário,0,2
+2026,Ponte Preta,São Bernardo,0,2
+2026,Ponte Preta,Sport Recife,1,3
+2026,Ponte Preta,Vila Nova,0,1
+2026,São Bernardo,America MG,1,1
+2026,São Bernardo,Athletic,2,2
+2026,São Bernardo,Atletico GO,1,0
+2026,São Bernardo,Avai,1,1
+2026,São Bernardo,Botafogo-SP,0,1
+2026,São Bernardo,Ceara,3,4
+2026,São Bernardo,CRB,3,1
+2026,São Bernardo,Criciuma,0,1
+2026,São Bernardo,Cuiaba,2,2
+2026,São Bernardo,Fortaleza,0,1
+2026,São Bernardo,Goias,1,0
+2026,São Bernardo,Juventude,0,1
+2026,São Bernardo,Londrina,1,2
+2026,São Bernardo,Nautico,1,1
+2026,São Bernardo,Novorizontino,1,1
+2026,São Bernardo,Operário Ferroviário,1,2
+2026,São Bernardo,Ponte Preta,3,0
+2026,São Bernardo,Sport Recife,0,0
+2026,São Bernardo,Vila Nova,3,2
+2026,Sport Recife,America MG,3,0
+2026,Sport Recife,Athletic,1,1
+2026,Sport Recife,Atletico GO,1,1
+2026,Sport Recife,Avai,2,2
+2026,Sport Recife,Botafogo-SP,3,3
+2026,Sport Recife,Ceara,2,0
+2026,Sport Recife,CRB,1,2
+2026,Sport Recife,Criciuma,2,1
+2026,Sport Recife,Cuiaba,1,1
+2026,Sport Recife,Fortaleza,0,2
+2026,Sport Recife,Goias,3,0
+2026,Sport Recife,Juventude,2,1
+2026,Sport Recife,Londrina,2,1
+2026,Sport Recife,Nautico,2,0
+2026,Sport Recife,Novorizontino,1,0
+2026,Sport Recife,Operário Ferroviário,2,2
+2026,Sport Recife,Ponte Preta,2,0
+2026,Sport Recife,São Bernardo,2,1
+2026,Sport Recife,Vila Nova,1,1
+2026,Vila Nova,America MG,1,0
+2026,Vila Nova,Athletic,1,1
+2026,Vila Nova,Atletico GO,2,1
+2026,Vila Nova,Avai,2,0
+2026,Vila Nova,Botafogo-SP,1,0
+2026,Vila Nova,Ceara,2,0
+2026,Vila Nova,CRB,2,2
+2026,Vila Nova,Criciuma,1,0
+2026,Vila Nova,Cuiaba,0,0
+2026,Vila Nova,Fortaleza,2,1
+2026,Vila Nova,Goias,2,0
+2026,Vila Nova,Juventude,2,2
+2026,Vila Nova,Londrina,2,0
+2026,Vila Nova,Nautico,4,3
+2026,Vila Nova,Novorizontino,2,2
+2026,Vila Nova,Operário Ferroviário,2,1
+2026,Vila Nova,Ponte Preta,6,0
+2026,Vila Nova,São Bernardo,2,1
+2026,Vila Nova,Sport Recife,0,1
