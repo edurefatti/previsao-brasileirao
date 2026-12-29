@@ -3,12 +3,29 @@
 Uso: python -m streamlit run painel.py
 """
 import sqlite3
+import sys
 import time
 from pathlib import Path
 
 import altair as alt
 import pandas as pd
 import streamlit as st
+
+
+@st.cache_resource(max_entries=1)
+def esquecer_codigo_antigo(alterado_em: float) -> None:
+    """Quando chega código novo do GitHub, o site continua com os módulos antigos na memória.
+
+    Aqui eles saem da memória, e os imports logo abaixo leem os arquivos novos. O cache faz
+    isso acontecer só uma vez para cada mudança.
+    """
+    for arquivo in Path(__file__).parent.glob("*.py"):
+        if not arquivo.stem.startswith("test_"):
+            sys.modules.pop(arquivo.stem, None)
+
+
+CODIGO = max(arquivo.stat().st_mtime for arquivo in Path(__file__).parent.glob("*.py"))
+esquecer_codigo_antigo(CODIGO)  # precisa vir antes dos imports do projeto
 
 import atualizar
 from evolucao import calcular_evolucao
@@ -313,7 +330,7 @@ def main() -> None:
     if not atualizado:
         st.warning("Não consegui buscar jogos novos agora. Mostrando os últimos que tenho.")
 
-    versao = max(arquivo.stat().st_mtime for arquivo in [BANCO, *Path(".").glob("*.py")])
+    versao = max(BANCO.stat().st_mtime, CODIGO)
     jogos = carregar_jogos(versao)
     previsao, cenario, evolucao, jogo, mando = st.tabs(
         ["Previsão", "E se?", "Evolução", "Jogo a jogo", "Mando de campo"])
