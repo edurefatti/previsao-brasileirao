@@ -39,11 +39,12 @@ def test_versao_rapida_faz_a_mesma_conta():
 def test_so_faltam_os_jogos_depois_do_corte():
     jogos = pd.DataFrame(
         [
-            (2019, "2019-05-01", "X", "Y", "H"), (2019, "2019-05-08", "Y", "X", "D"),
-            (2019, "2019-05-15", "X", "Y", "A"),
-            (2020, "2020-05-01", "X", "Y", "H"), (2020, "2020-05-08", "Y", "X", "H"),
+            (2019, "2019-05-01", "X", "Y", 1, 0, "H"), (2019, "2019-05-08", "Y", "X", 1, 1, "D"),
+            (2019, "2019-05-15", "X", "Y", 0, 1, "A"),
+            (2020, "2020-05-01", "X", "Y", 1, 0, "H"), (2020, "2020-05-08", "Y", "X", 1, 0, "H"),
         ],
-        columns=["temporada", "data", "mandante", "visitante", "resultado"],
+        columns=["temporada", "data", "mandante", "visitante",
+                 "gols_mandante", "gols_visitante", "resultado"],
     )
     pontos, faltam, prob, _ = preparar(jogos, 2020, "2020-05-05")
     assert pontos == {"X": 3, "Y": 0}  # o jogo do dia 8 ainda não aconteceu

@@ -4,6 +4,7 @@ Regra de ouro: cada variável só pode usar jogos ANTERIORES à partida.
 
 Uso: python variaveis.py
 """
+import math
 import random
 import sqlite3
 
@@ -13,7 +14,7 @@ JANELA = 10  # quantos jogos anteriores contam como "forma recente"
 
 # Elo: a nota de força de cada time
 ELO_INICIAL = 1500  # nota de quem aparece pela primeira vez
-K = 20              # quanto a nota muda a cada jogo (maior = reage mais rápido)
+K = 15              # quanto a nota muda a cada jogo (maior = reage mais rápido)
 ELO_SERIE_B = 1450  # nota de quem aparece pela primeira vez na Série B
 VANTAGEM_CASA = 60  # pontos somados ao mandante na hora de calcular o esperado
 
@@ -66,10 +67,21 @@ def ler_serie_b(con: sqlite3.Connection) -> pd.DataFrame | None:
     return tabela[completa]
 
 
-def nova_nota(mandante: float, visitante: float, resultado: float) -> tuple[float, float]:
-    """Atualiza as duas notas. resultado: 1 (mandante venceu), 0.5 (empate) ou 0."""
+def peso_do_placar(saldo: int) -> float:
+    """Goleada muda mais a nota: 1 gol de diferença vale 1, 2 gols valem 1,58 e 3 valem 2.
+
+    O logaritmo faz cada gol a mais pesar menos: 7 x 0 não vale sete vezes 1 x 0.
+    """
+    return math.log2(max(abs(saldo), 1) + 1)
+
+
+def nova_nota(mandante: float, visitante: float, gols_mandante: int,
+              gols_visitante: int) -> tuple[float, float]:
+    """Atualiza as duas notas depois de um jogo."""
+    saldo = gols_mandante - gols_visitante
+    resultado = 1 if saldo > 0 else 0.5 if saldo == 0 else 0
     esperado = 1 / (1 + 10 ** (-(mandante + VANTAGEM_CASA - visitante) / 400))
-    mudanca = K * (resultado - esperado)
+    mudanca = K * peso_do_placar(saldo) * (resultado - esperado)
     return mandante + mudanca, visitante - mudanca
 
 
@@ -80,15 +92,14 @@ def jogar_serie_b(notas: dict[str, float], jogos: pd.DataFrame, repeticoes: int 
     temos as datas, embaralhamos a ordem dos jogos algumas vezes e tiramos a média.
     """
     inicio = {time: notas.get(time, ELO_SERIE_B) for time in sorted(set(jogos.mandante))}
-    placares = [(m, v, 1 if gm > gv else 0.5 if gm == gv else 0) for m, v, gm, gv in zip(
-        jogos.mandante, jogos.visitante, jogos.gols_mandante, jogos.gols_visitante)]
+    placares = list(zip(jogos.mandante, jogos.visitante, jogos.gols_mandante, jogos.gols_visitante))
     soma = dict.fromkeys(inicio, 0.0)
     sorteio = random.Random(42)
     for _ in range(repeticoes):
         atual = inicio.copy()
         sorteio.shuffle(placares)
-        for m, v, resultado in placares:
-            atual[m], atual[v] = nova_nota(atual[m], atual[v], resultado)
+        for m, v, gols_m, gols_v in placares:
+            atual[m], atual[v] = nova_nota(atual[m], atual[v], gols_m, gols_v)
         for time in soma:
             soma[time] += atual[time]
     notas.update({time: total / repeticoes for time, total in soma.items()})
@@ -98,9 +109,10 @@ def calcular_elo(jogos: pd.DataFrame, serie_b: pd.DataFrame | None = None,
                  proxima: int | None = None) -> tuple[pd.DataFrame, dict[str, float]]:
     """Devolve as notas dos dois times ANTES de cada jogo e as notas finais.
 
-    Depois de cada partida, o time ganha K * (resultado - esperado) pontos, e o
-    adversário perde a mesma quantia. Vencer um time forte rende mais, porque o
-    esperado era baixo. A nota continua de uma temporada para a outra.
+    Depois de cada partida, o time ganha K * peso do placar * (resultado - esperado)
+    pontos, e o adversário perde a mesma quantia. Vencer um time forte rende mais,
+    porque o esperado era baixo, e golear também. A nota continua de uma temporada
+    para a outra.
 
     Os jogos precisam estar em ordem de data (carregar.py já faz isso).
 
@@ -119,8 +131,8 @@ def calcular_elo(jogos: pd.DataFrame, serie_b: pd.DataFrame | None = None,
         visitante = notas.get(jogo.visitante, ELO_INICIAL)
         antes.append((mandante, visitante))  # guarda antes de ver o resultado
 
-        resultado = {"H": 1, "D": 0.5, "A": 0}[jogo.resultado]
-        notas[jogo.mandante], notas[jogo.visitante] = nova_nota(mandante, visitante, resultado)
+        notas[jogo.mandante], notas[jogo.visitante] = nova_nota(
+            mandante, visitante, jogo.gols_mandante, jogo.gols_visitante)
 
     if proxima is not None and temporada is not None and proxima > temporada and temporada in por_ano:
         jogar_serie_b(notas, por_ano[temporada])

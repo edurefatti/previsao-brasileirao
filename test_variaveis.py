@@ -1,7 +1,7 @@
 """Testes das variáveis. Uso: python -m pytest"""
 import pandas as pd
 
-from variaveis import calcular_elo, criar_variaveis
+from variaveis import calcular_elo, criar_variaveis, nova_nota
 
 
 def exemplo() -> pd.DataFrame:
@@ -53,7 +53,7 @@ def test_elo_usa_so_jogos_anteriores():
     jogos = exemplo()
     antes = criar_variaveis(jogos)
     assert antes.dif_elo[0] == 0  # os dois começam com a mesma nota
-    jogos.loc[2, "resultado"] = "H"
+    jogos.loc[2, ["gols_mandante", "resultado"]] = [2, "H"]
     depois = criar_variaveis(jogos)
     assert antes.dif_elo[2] == depois.dif_elo[2]  # o próprio jogo não conta
     assert antes.dif_elo[3] != depois.dif_elo[3]  # mas o jogo seguinte já enxerga
@@ -63,6 +63,13 @@ def test_elo_o_que_um_ganha_o_outro_perde():
     _, notas = calcular_elo(exemplo())
     assert notas["X"] > notas["Y"]  # X venceu Y duas vezes
     assert abs(sum(notas.values()) - 3 * 1500) < 1e-9
+
+
+def test_goleada_rende_mais_mas_nao_na_mesma_proporcao():
+    ganho = [nova_nota(1500, 1500, gols, 0)[0] - 1500 for gols in (1, 2, 3, 7)]
+    assert ganho == sorted(ganho)
+    assert abs(ganho[2] - 2 * ganho[0]) < 1e-9  # 3 x 0 vale o dobro de 1 x 0
+    assert abs(ganho[3] - 3 * ganho[0]) < 1e-9  # 7 x 0 vale só o triplo
 
 
 def test_descanso_conta_os_dias_desde_o_ultimo_jogo():
