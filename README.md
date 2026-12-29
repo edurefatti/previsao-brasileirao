@@ -1,5 +1,7 @@
 # Previsão do Brasileirão
 
+**[Abrir o painel](https://previsao-do-brasileirao.streamlit.app)** (se ele estiver dormindo, clique no botão para acordar e espere um pouco)
+
 Quem vai ser campeão? Quem vai cair? Este projeto estima as chances de cada resultado nos jogos da Série A e simula o campeonato inteiro milhares de vezes.
 
 ![Evolução das chances de título em 2024](imagens/painel.png)
@@ -22,6 +24,34 @@ Avaliação em 760 jogos de 2025 e 2026, que não foram usados para escolher o m
 | Casas de apostas | 0,9791 | 0,5845 | 53,0% |
 
 No log loss e no Brier, menor é melhor. As casas continuam na frente, o que é esperado: elas sabem de lesões, escalações e contratações, e o modelo só conhece placares.
+
+## Comparação com outras fontes
+
+**Título de 2027.** Previsão do modelo e odds do [OddsJet](https://www.oddsjet.com/en/brazil/serie-a/outright-winner/odds) em 28/12/2026, já sem a margem das casas:
+
+| Time | Modelo | Casas de apostas |
+|---|---|---|
+| Flamengo | 38,0% | 26,8% |
+| Palmeiras | 18,9% | 17,9% |
+| Cruzeiro | 16,9% | 13,4% |
+| Fluminense | 5,5% | 8,9% |
+| Bahia | 3,8% | 6,2% |
+| Santos | 3,3% | 4,2% |
+
+A ordem é a mesma, mas o modelo confia mais no Flamengo.
+
+**Rebaixamento de 2026.** Previsão refeita só com os jogos anteriores a cada publicação:
+
+| Time | Modelo (14/09) | [UFMG](https://www.opinanews.com.br/noticia/quem-leva-e-quem-cai-veja-as-probabilidades-do-brasileirao-a-11-rodadas-do-fim) | Modelo (05/11) | [Opta](https://www.terra.com.br/esportes/futebol/opta-aponta-favoritos-ao-rebaixamento-no-brasileirao-veja-lista,a037ebb5648ceb544e0b4e5d7f8b627bim30myjx.html) |
+|---|---|---|---|---|
+| Remo | 93,0% | 84,6% | 99,9% | 99,8% |
+| Internacional | 52,3% | 57,4% | 38,3% | 41,8% |
+| Grêmio | 53,0% | 46,1% | 57,6% | 61,5% |
+| Vasco | 38,5% | 39,3% | 2,6% | 1,4% |
+| Corinthians | 16,8% | 14,6% | 53,4% | 45,0% |
+| Botafogo | 1,6% | 7,0% | 7,6% | 2,5% |
+
+Caíram Remo, Internacional, Botafogo e Chapecoense. Nenhum dos três modelos dava grande chance à queda do Botafogo.
 
 ## Como funciona
 
