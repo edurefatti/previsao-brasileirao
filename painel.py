@@ -1,4 +1,4 @@
-"""Painel do Brasileirão: previsão, evolução das chances, jogo a jogo e mando.
+"""Painel do Brasileirão: previsão, cenários, evolução das chances, jogo a jogo e mando.
 
 Uso: python -m streamlit run painel.py
 """
@@ -38,7 +38,7 @@ def nome(time: str) -> str:
 
 # ---------- dados ----------
 # O Streamlit roda o arquivo inteiro a cada clique. O cache guarda as contas
-# demoradas; `versao` muda quando o banco é atualizado, e aí elas são refeitas.
+# demoradas; `versao` muda quando o banco ou o código muda, e aí elas são refeitas.
 
 @st.cache_resource(ttl=UM_DIA / 2, show_spinner="Buscando os jogos mais recentes...")
 def garantir_dados() -> bool:
@@ -68,6 +68,11 @@ def carregar_serie_b(versao: float) -> pd.DataFrame | None:
 @st.cache_data(show_spinner="Simulando o campeonato...")
 def carregar_previsao(versao: float):
     return prever_temporada(carregar_jogos(versao), carregar_serie_b(versao))
+
+
+@st.cache_data(show_spinner="Simulando o seu cenário...", max_entries=50)
+def carregar_cenario(versao: float, time: str, ajuste: int) -> pd.DataFrame:
+    return prever_temporada(carregar_jogos(versao), carregar_serie_b(versao), {time: ajuste})[3]
 
 
 @st.cache_data(show_spinner="Calculando a evolução rodada a rodada...")
@@ -134,6 +139,50 @@ def aba_previsao(versao: float) -> None:
             "rebaixado_%": st.column_config.ProgressColumn("Rebaixamento", **barra),
         },
     )
+
+
+def aba_cenario(versao: float) -> None:
+    temporada, _, _, original = carregar_previsao(versao)
+    notas, _ = carregar_forcas(versao)
+    st.subheader("E se um time for mais forte ou mais fraco do que o modelo pensa?")
+    st.caption("O modelo só conhece placares. Aqui você testa a sua opinião, como um elenco que "
+               "perdeu jogadores, sem mudar a previsão original.")
+
+    times = sorted(original.index, key=nome)
+    padrao = times.index("Mirassol") if "Mirassol" in times else 0
+    c1, c2 = st.columns(2)
+    time = c1.selectbox("Time", times, index=padrao, format_func=nome)
+    ajuste = c2.slider("Mudança na força (pontos de Elo)", -100, 100, 0, step=10, format="%+d")
+    tabela = carregar_cenario(versao, time, ajuste) if ajuste else original
+
+    antes, depois = original.loc[time], tabela.loc[time]
+    medidas = [("Título", "titulo_%", "%", "normal"), ("Rebaixamento", "rebaixado_%", "%", "inverse"),
+               ("Pontos no fim (média)", "pontos_final", "", "normal")]
+    for coluna, (rotulo, campo, unidade, cor) in zip(st.columns(3), medidas):
+        diferenca = f"{depois[campo] - antes[campo]:+.1f}".replace(".", ",") if ajuste else None
+        coluna.metric(rotulo, f"{depois[campo]:.1f}{unidade}".replace(".", ","), diferenca, delta_color=cor)
+
+    nota = notas.get(time, ELO_INICIAL)
+    parecido = min((t for t in times if t != time), key=lambda t: abs(notas.get(t, ELO_INICIAL) - nota - ajuste))
+    st.caption(f"Nota no modelo: {nota:.0f}. No seu cenário: {nota + ajuste:.0f}. "
+               f"Time com a nota mais próxima: {nome(parecido)} ({notas.get(parecido, ELO_INICIAL):.0f}).")
+
+    with st.expander(f"Ver o efeito nos 20 times em {temporada}"):
+        campos = ["titulo_%", "rebaixado_%"]
+        juntas = original[campos].join(tabela[campos], rsuffix="_cenario").rename_axis("time").reset_index()
+        juntas["time"] = juntas.time.map(nome)
+        numero = {"format": "%.1f%%"}
+        st.dataframe(
+            juntas[["time", "titulo_%", "titulo_%_cenario", "rebaixado_%", "rebaixado_%_cenario"]],
+            hide_index=True, width="stretch", height=740,
+            column_config={
+                "time": "Time",
+                "titulo_%": st.column_config.NumberColumn("Título (modelo)", **numero),
+                "titulo_%_cenario": st.column_config.NumberColumn("Título (cenário)", **numero),
+                "rebaixado_%": st.column_config.NumberColumn("Queda (modelo)", **numero),
+                "rebaixado_%_cenario": st.column_config.NumberColumn("Queda (cenário)", **numero),
+            },
+        )
 
 
 def cores_dos_times(times: list[str]) -> list[str]:
@@ -264,11 +313,14 @@ def main() -> None:
     if not atualizado:
         st.warning("Não consegui buscar jogos novos agora. Mostrando os últimos que tenho.")
 
-    versao = BANCO.stat().st_mtime
+    versao = max(arquivo.stat().st_mtime for arquivo in [BANCO, *Path(".").glob("*.py")])
     jogos = carregar_jogos(versao)
-    previsao, evolucao, jogo, mando = st.tabs(["Previsão", "Evolução", "Jogo a jogo", "Mando de campo"])
+    previsao, cenario, evolucao, jogo, mando = st.tabs(
+        ["Previsão", "E se?", "Evolução", "Jogo a jogo", "Mando de campo"])
     with previsao:
         aba_previsao(versao)
+    with cenario:
+        aba_cenario(versao)
     with evolucao:
         aba_evolucao(jogos, versao)
     with jogo:
@@ -278,7 +330,7 @@ def main() -> None:
 
     with st.expander("Como funciona e quais são os limites"):
         st.markdown(
-            "Cada time tem uma nota de força (Elo), que muda a cada jogo conforme o resultado e o "
+            "Cada time tem uma nota de força (Elo), que muda a cada jogo conforme o placar e o "
             "adversário. Um modelo transforma a diferença entre as notas em chances de vitória, "
             "empate e derrota, e o campeonato é simulado milhares de vezes.\n\n"
             "O modelo só conhece os placares das Séries A e B. Ele não sabe de reforços, lesões ou "

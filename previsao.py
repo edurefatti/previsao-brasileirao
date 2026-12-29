@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 from simulacao import preparar, resumir, simular_muitas, somar_pontos
-from variaveis import ler_serie_b
+from variaveis import ELO_INICIAL, ler_serie_b
 
 SIMULACOES = 10000
 
@@ -56,17 +56,24 @@ def temporada_a_prever(jogos: pd.DataFrame) -> int:
     return ultima + 1 if (jogos.temporada == ultima).sum() >= 380 else ultima
 
 
-def prever_temporada(jogos: pd.DataFrame, serie_b: pd.DataFrame | None = None) -> tuple[int, pd.Timestamp, int, pd.DataFrame]:
-    """Devolve a temporada prevista, a data do último jogo, quantos faltam e a tabela."""
+def prever_temporada(jogos: pd.DataFrame, serie_b: pd.DataFrame | None = None,
+                     ajustes: dict[str, float] | None = None) -> tuple[int, pd.Timestamp, int, pd.DataFrame]:
+    """Devolve a temporada prevista, a data do último jogo, quantos faltam e a tabela.
+
+    ajustes: pontos de Elo a somar em cada time, para simular um cenário ("E se?").
+    """
     temporada = temporada_a_prever(jogos)
     times = participantes(jogos, temporada)
     # corte logo depois do último jogo que temos: usa tudo o que já aconteceu
     ultimo = pd.to_datetime(jogos.data).max()
     corte = (ultimo + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
 
-    pontos, faltam, prob, forcas = preparar(jogos, temporada, corte, times, serie_b)
+    pontos, faltam, prob, (notas, curva) = preparar(jogos, temporada, corte, times, serie_b)
+    notas = notas.copy()
+    for time, ajuste in (ajustes or {}).items():
+        notas[time] = notas.get(time, ELO_INICIAL) + ajuste
     sorteio = np.random.default_rng(42)
-    finais = simular_muitas(pontos, faltam, prob, sorteio, SIMULACOES, forcas)
+    finais = simular_muitas(pontos, faltam, prob, sorteio, SIMULACOES, (notas, curva))
     return temporada, ultimo, len(faltam), resumir(pontos, finais, sorteio)
 
 
